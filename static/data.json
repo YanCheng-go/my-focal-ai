@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-06T02:36:23.515219+00:00",
+  "exported_at": "2026-12-06T05:09:16.611507+00:00",
   "period_hours": 168,
-  "total": 120,
+  "total": 121,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1810,6 +1810,26 @@
       "author": "geminiapp",
       "published_at": "2026-12-06T02:12:34Z",
       "fetched_at": "2026-12-06T02:36:17.393077Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "24ddf4516c204968",
+      "url": "https://x.com/dani_avila7/status/2129422269030240274",
+      "title": "Been playing around with this today\u2026 \n\ntomorrow I\u2019ll share what I built and a quick guide to getting...",
+      "summary": "Been playing around with this today\u2026 \n\ntomorrow I\u2019ll share what I built and a quick guide to getting started\n\nhttps://t.co/p0LI8ZyKVF",
+      "content": "Been playing around with this today\u2026 \n\ntomorrow I\u2019ll share what I built and a quick guide to getting started\n\nhttps://t.co/p0LI8ZyKVF",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-06T03:46:46Z",
+      "fetched_at": "2026-12-06T05:09:07.886884Z",
       "score": null,
       "score_reason": "",
       "tier": "",
