@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-06T00:21:25.441262+00:00",
+  "exported_at": "2026-12-06T02:36:23.515219+00:00",
   "period_hours": 168,
-  "total": 119,
+  "total": 120,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1789,6 +1789,27 @@
       "author": "steipete",
       "published_at": "2026-12-05T22:38:55Z",
       "fetched_at": "2026-12-06T00:21:23.981787Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "63fd7ef38bf417a9",
+      "url": "https://x.com/GeminiApp/status/2129398562987585669",
+      "title": "RT @joshwoodward: \u2705 Papercut fixed: Gemini iOS app has faster message loading, smoother animations, ...",
+      "summary": "RT @joshwoodward: \u2705 Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time\u2026",
+      "content": "RT @joshwoodward: \u2705 Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-06T02:12:34Z",
+      "fetched_at": "2026-12-06T02:36:17.393077Z",
       "score": null,
       "score_reason": "",
       "tier": "",
