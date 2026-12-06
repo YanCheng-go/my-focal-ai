@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-05T22:13:38.938430+00:00",
+  "exported_at": "2026-12-06T00:21:25.441262+00:00",
   "period_hours": 168,
-  "total": 115,
+  "total": 119,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1708,6 +1708,87 @@
       "author": "trq212",
       "published_at": "2026-11-29T19:06:39Z",
       "fetched_at": "2026-12-05T22:13:24.514899Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8c88ac6f07376c8a",
+      "url": "https://x.com/simonw/status/2129367277577662902",
+      "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
+      "summary": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts https://t.co/nmmKzS32rn",
+      "content": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts https://t.co/nmmKzS32rn",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-06T00:08:15Z",
+      "fetched_at": "2026-12-06T00:21:15.554307Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "397b89fc0a45e0c9",
+      "url": "https://x.com/steipete/status/2129360906899632244",
+      "title": "RT @obviyus: Been hunting every single cache break on our \ud835\udff7\ud835\udff6\ud835\ude71+ tok/day OpenClaw instance\n\n\u2192 Went fro...",
+      "summary": "RT @obviyus: Been hunting every single cache break on our \ud835\udff7\ud835\udff6\ud835\ude71+ tok/day OpenClaw instance\n\n\u2192 Went from \ud835\udfff\ud835\udffa% to \ud835\udfff\ud835\udffe%\n\u2192 \ud835\udff9\u00d7 fewer cache rebuilds\u2026",
+      "content": "RT @obviyus: Been hunting every single cache break on our \ud835\udff7\ud835\udff6\ud835\ude71+ tok/day OpenClaw instance\n\n\u2192 Went from \ud835\udfff\ud835\udffa% to \ud835\udfff\ud835\udffe%\n\u2192 \ud835\udff9\u00d7 fewer cache rebuilds\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-05T23:42:56Z",
+      "fetched_at": "2026-12-06T00:21:23.981711Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b812486995dafec9",
+      "url": "https://x.com/dani_avila7/status/2129354682984452218",
+      "title": "New Claude Code Mod, Component Gallery\n\nEvery new release gives me more ways to customize the Claude...",
+      "summary": "New Claude Code Mod, Component Gallery\n\nEvery new release gives me more ways to customize the Claude Code interface. Version 2.1.337 introduces some nice improvements:\n\n- Clickable image cards with keyboard navigation.\n- Scrollable containers with fixed headers and tabs.\n- Native https://t.co/1s1V7qGih4",
+      "content": "New Claude Code Mod, Component Gallery\n\nEvery new release gives me more ways to customize the Claude Code interface. Version 2.1.337 introduces some nice improvements:\n\n- Clickable image cards with keyboard navigation.\n- Scrollable containers with fixed headers and tabs.\n- Native https://t.co/1s1V7qGih4",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-05T23:18:12Z",
+      "fetched_at": "2026-12-06T00:21:16.764290Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bc0fe14e9a2af9c0",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "title": "bitter lesson strikes again. Latest gen models don\u2019t need my clis anymore, they just crack open sqli...",
+      "summary": "bitter lesson strikes again. Latest gen models don\u2019t need my clis anymore, they just crack open sqlite without issues.",
+      "content": "bitter lesson strikes again. Latest gen models don\u2019t need my clis anymore, they just crack open sqlite without issues.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-05T22:38:55Z",
+      "fetched_at": "2026-12-06T00:21:23.981787Z",
       "score": null,
       "score_reason": "",
       "tier": "",
