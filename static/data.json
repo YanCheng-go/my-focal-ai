@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-06T17:22:22.836865+00:00",
+  "exported_at": "2026-12-06T19:54:50.109279+00:00",
   "period_hours": 168,
-  "total": 121,
+  "total": 123,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1693,27 +1693,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "0e2eea959d2591a8",
-      "url": "https://x.com/trq212/status/2127117052590891357",
-      "title": "videos like this but for explaining a legacy codebase",
-      "summary": "videos like this but for explaining a legacy codebase",
-      "content": "videos like this but for explaining a legacy codebase",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-11-29T19:06:39Z",
-      "fetched_at": "2026-12-05T22:13:24.514899Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1830,6 +1809,67 @@
       "author": "dani_avila7",
       "published_at": "2026-12-06T03:46:46Z",
       "fetched_at": "2026-12-06T05:09:07.886884Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "08cf189a4a81d27e",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "title": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subsc...",
+      "summary": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "content": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-06T18:29:46Z",
+      "fetched_at": "2026-12-06T19:54:39.983054Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9d6b5fd026f94eee",
+      "url": "https://x.com/dani_avila7/status/2129639572283769094",
+      "title": "MCP Events changes the paradigm of how agents communicate with external applications\n\nInstead of con...",
+      "summary": "MCP Events changes the paradigm of how agents communicate with external applications\n\nInstead of constantly asking for information, agents can subscribe to events and react when something changes\n\nAt https://t.co/eQDBth4fJI, one of the biggest challenges is notifying agents when https://t.co/q5s6lddNDy",
+      "content": "MCP Events changes the paradigm of how agents communicate with external applications\n\nInstead of constantly asking for information, agents can subscribe to events and react when something changes\n\nAt https://t.co/eQDBth4fJI, one of the biggest challenges is notifying agents when https://t.co/q5s6lddNDy",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-06T18:10:15Z",
+      "fetched_at": "2026-12-06T19:54:37.903389Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0e2eea959d2591a8",
+      "url": "https://x.com/trq212/status/2127117052590891357",
+      "title": "videos like this but for explaining a legacy codebase",
+      "summary": "videos like this but for explaining a legacy codebase",
+      "content": "videos like this but for explaining a legacy codebase",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-11-29T19:06:39Z",
+      "fetched_at": "2026-12-05T22:13:24.514899Z",
       "score": null,
       "score_reason": "",
       "tier": "",
