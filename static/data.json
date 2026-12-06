@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-06T19:54:50.109279+00:00",
+  "exported_at": "2026-12-06T22:10:08.758253+00:00",
   "period_hours": 168,
-  "total": 123,
+  "total": 125,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1849,6 +1849,48 @@
       "author": "dani_avila7",
       "published_at": "2026-12-06T18:10:15Z",
       "fetched_at": "2026-12-06T19:54:37.903389Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cac208c74deff816",
+      "url": "https://x.com/simonw/status/2129697569190363368",
+      "title": "RT @tafphorisms: The average person's experience of AI is so wildly different from the tech enthusia...",
+      "summary": "RT @tafphorisms: The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into wo\u2026",
+      "content": "RT @tafphorisms: The average person's experience of AI is so wildly different from the tech enthusiast's that it's difficult to put into wo\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-06T22:00:43Z",
+      "fetched_at": "2026-12-06T22:09:44.243728Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8d54ec1571122c79",
+      "url": "https://x.com/simonw/status/2129697003789779187",
+      "title": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTM...",
+      "summary": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://t.co/XBuKddoIoO",
+      "content": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://t.co/XBuKddoIoO",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-06T21:58:28Z",
+      "fetched_at": "2026-12-06T22:09:44.243915Z",
       "score": null,
       "score_reason": "",
       "tier": "",
