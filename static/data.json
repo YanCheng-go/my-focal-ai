@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-07T19:55:56.075159+00:00",
+  "exported_at": "2026-12-07T22:14:52.676848+00:00",
   "period_hours": 168,
-  "total": 130,
+  "total": 132,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1768,6 +1768,46 @@
       "author": "dani_avila7",
       "published_at": "2026-12-07T17:34:49Z",
       "fetched_at": "2026-12-07T19:55:46.558667Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fddee1c3f1f9dc77",
+      "url": "https://x.com/steipete/status/2130046133175280051",
+      "title": "RT @vince_chow1: New: MiniMax has begun restricting model access and delayed open-sourcing amid grow...",
+      "summary": "RT @vince_chow1: New: MiniMax has begun restricting model access and delayed open-sourcing amid growing concerns that AI could compromise a\u2026",
+      "content": "RT @vince_chow1: New: MiniMax has begun restricting model access and delayed open-sourcing amid growing concerns that AI could compromise a\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T21:05:47Z",
+      "fetched_at": "2026-12-07T22:14:50.878138Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "660606c6cdc2bdf0",
+      "url": "https://x.com/steipete/status/2130042206698553414",
+      "title": "RT @johnnyrodgersis: Every few months I try one of the Apple Intelligence features to see how it\u2019s g...",
+      "summary": "RT @johnnyrodgersis: Every few months I try one of the Apple Intelligence features to see how it\u2019s going over in Cupertino https://t.co/l7n\u2026",
+      "content": "RT @johnnyrodgersis: Every few months I try one of the Apple Intelligence features to see how it\u2019s going over in Cupertino https://t.co/l7n\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T20:50:11Z",
+      "fetched_at": "2026-12-07T22:14:50.878253Z",
       "score": null,
       "score_reason": "",
       "tier": "",
