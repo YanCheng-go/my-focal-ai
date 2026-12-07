@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-06T22:10:08.758253+00:00",
+  "exported_at": "2026-12-07T10:50:36.325027+00:00",
   "period_hours": 168,
-  "total": 125,
+  "total": 127,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -64,26 +64,6 @@
       "author": "",
       "published_at": "2026-12-08T00:00:00Z",
       "fetched_at": "2026-10-27T20:43:06.123280Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "33262cc8ac1fb45e",
-      "url": "https://www.anthropic.com/events/anthropic-at-aws-re-invent-2026",
-      "title": "Anthropic at AWS re:Invent 2026",
-      "summary": "Type: Enterprise. Venue: \u30fbThe Venetian Resort. Date: Nov 30, 2026",
-      "content": "",
-      "source_name": "Anthropic Events",
-      "source_type": "events",
-      "tags": [
-        "ai",
-        "anthropic"
-      ],
-      "author": "",
-      "published_at": "2026-11-30T00:00:00Z",
-      "fetched_at": "2026-10-27T07:53:39.231970Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -1630,69 +1610,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "bba6f7703c4b9090",
-      "url": "https://x.com/GeminiApp/status/2127247336627909008",
-      "title": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how m...",
-      "summary": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We\u2019ve seen the co\u2026",
-      "content": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We\u2019ve seen the co\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-11-30T03:44:22Z",
-      "fetched_at": "2026-12-05T22:13:32.604772Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "93eba4c0207aa7ef",
-      "url": "https://x.com/simonw/status/2127200535380197852",
-      "title": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easie...",
-      "summary": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easier. I\u2019m finding the exact opposite.\n\nI'v\u2026",
-      "content": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easier. I\u2019m finding the exact opposite.\n\nI'v\u2026",
-      "source_name": "@simonw",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "tooling",
-        "open-source"
-      ],
-      "author": "simonw",
-      "published_at": "2026-11-30T00:38:23Z",
-      "fetched_at": "2026-12-05T22:13:27.787281Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "1f358659655065d3",
-      "url": "https://x.com/simonw/status/2127200261739618540",
-      "title": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-as...",
-      "summary": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on k\u0101k\u0101p\u014d breeding season",
-      "content": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on k\u0101k\u0101p\u014d breeding season",
-      "source_name": "@simonw",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "tooling",
-        "open-source"
-      ],
-      "author": "simonw",
-      "published_at": "2026-11-30T00:37:18Z",
-      "fetched_at": "2026-12-05T22:13:27.787289Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1891,6 +1808,129 @@
       "author": "simonw",
       "published_at": "2026-12-06T21:58:28Z",
       "fetched_at": "2026-12-06T22:09:44.243915Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e01c497cc7ac5fc7",
+      "url": "https://x.com/steipete/status/2129842615386509773",
+      "title": "RT @Gegam245074: I was wrong about GPT-6.2 Astra. This model is really awesome. A guide to working w...",
+      "summary": "RT @Gegam245074: I was wrong about GPT-6.2 Astra. This model is really awesome. A guide to working with it properly\n\nAfter Opus 5.5 got ner\u2026",
+      "content": "RT @Gegam245074: I was wrong about GPT-6.2 Astra. This model is really awesome. A guide to working with it properly\n\nAfter Opus 5.5 got ner\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T07:37:04Z",
+      "fetched_at": "2026-12-07T10:50:33.775639Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4bb32f908622c64f",
+      "url": "https://x.com/steipete/status/2129834977819046123",
+      "title": "RT @obviyus: I ported this to OpenClaw and use it ALL the time now\n\n\u2192 One click in the composer\n\u2192 Re...",
+      "summary": "RT @obviyus: I ported this to OpenClaw and use it ALL the time now\n\n\u2192 One click in the composer\n\u2192 Reads your code and chat first\n\u2192 Forked c\u2026",
+      "content": "RT @obviyus: I ported this to OpenClaw and use it ALL the time now\n\n\u2192 One click in the composer\n\u2192 Reads your code and chat first\n\u2192 Forked c\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T07:06:43Z",
+      "fetched_at": "2026-12-07T10:50:33.775764Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b8566ce594a74fa3",
+      "url": "https://x.com/dani_avila7/status/2129769704906793077",
+      "title": "Claude Code still doesn\u2019t support MCP Events as of v2.1.337, the latest version I checked\n\nIn the me...",
+      "summary": "Claude Code still doesn\u2019t support MCP Events as of v2.1.337, the latest version I checked\n\nIn the meantime, you can get your MCP server ready by following the guide below \ud83d\udc47 https://t.co/lw1rs4NKKX",
+      "content": "Claude Code still doesn\u2019t support MCP Events as of v2.1.337, the latest version I checked\n\nIn the meantime, you can get your MCP server ready by following the guide below \ud83d\udc47 https://t.co/lw1rs4NKKX",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-07T02:47:21Z",
+      "fetched_at": "2026-12-07T10:50:26.041217Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bba6f7703c4b9090",
+      "url": "https://x.com/GeminiApp/status/2127247336627909008",
+      "title": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how m...",
+      "summary": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We\u2019ve seen the co\u2026",
+      "content": "RT @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We\u2019ve seen the co\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-11-30T03:44:22Z",
+      "fetched_at": "2026-12-05T22:13:32.604772Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "93eba4c0207aa7ef",
+      "url": "https://x.com/simonw/status/2127200535380197852",
+      "title": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easie...",
+      "summary": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easier. I\u2019m finding the exact opposite.\n\nI'v\u2026",
+      "content": "RT @lennysan: \"These tools are giving me jetpacks. You\u2019d have thought they\u2019d be making my work easier. I\u2019m finding the exact opposite.\n\nI'v\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-11-30T00:38:23Z",
+      "fetched_at": "2026-12-05T22:13:27.787281Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1f358659655065d3",
+      "url": "https://x.com/simonw/status/2127200261739618540",
+      "title": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-as...",
+      "summary": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on k\u0101k\u0101p\u014d breeding season",
+      "content": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on k\u0101k\u0101p\u014d breeding season",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-11-30T00:37:18Z",
+      "fetched_at": "2026-12-05T22:13:27.787289Z",
       "score": null,
       "score_reason": "",
       "tier": "",
