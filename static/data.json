@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-07T17:33:53.053933+00:00",
+  "exported_at": "2026-12-07T19:55:56.075159+00:00",
   "period_hours": 168,
-  "total": 128,
+  "total": 130,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1449,146 +1449,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "fd6797770d4fbef8",
-      "url": "https://x.com/sama/status/2127487728308846721",
-      "title": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first ...",
-      "summary": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first time our baby walked independently arou\u2026",
-      "content": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first time our baby walked independently arou\u2026",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-11-30T19:39:35Z",
-      "fetched_at": "2026-12-05T22:13:31.485158Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e4367c95dcdc5e67",
-      "url": "https://x.com/sama/status/2127487668191908027",
-      "title": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
-      "summary": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
-      "content": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-11-30T19:39:21Z",
-      "fetched_at": "2026-12-05T22:13:31.485210Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5921c63ca80cb32d",
-      "url": "https://x.com/sama/status/2127482054468386835",
-      "title": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
-      "summary": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
-      "content": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-11-30T19:17:03Z",
-      "fetched_at": "2026-12-05T22:13:31.485257Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fd17696fecacf74f",
-      "url": "https://x.com/sama/status/2127481816756216165",
-      "title": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview....",
-      "summary": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
-      "content": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-11-30T19:16:06Z",
-      "fetched_at": "2026-12-05T22:13:31.485299Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5b2433a5a156c977",
-      "url": "https://x.com/sama/status/2127475421830852976",
-      "title": "We need limits on how smart superintelligence can get relative to people; these limits can increase ...",
-      "summary": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems",
-      "content": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-11-30T18:50:41Z",
-      "fetched_at": "2026-12-05T22:13:31.485340Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8a4df221b38f8a83",
-      "url": "https://x.com/OpenAI/status/2127474840118702200",
-      "title": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not dimin...",
-      "summary": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that",
-      "content": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-11-30T18:48:23Z",
-      "fetched_at": "2026-12-05T22:13:33.631926Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9516a497ad8285b6",
-      "url": "https://x.com/OpenAI/status/2127471650421854615",
-      "title": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
-      "summary": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
-      "content": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-11-30T18:35:42Z",
-      "fetched_at": "2026-12-05T22:13:33.631957Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1867,6 +1727,187 @@
       "author": "dani_avila7",
       "published_at": "2026-12-07T16:42:01Z",
       "fetched_at": "2026-12-07T17:33:43.947065Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3b76fd7550bd1a48",
+      "url": "https://x.com/simonw/status/2130008832923570687",
+      "title": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it ...",
+      "summary": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to support claims it is making about the document!\n\nDirect quotes are the best defense against hallucination",
+      "content": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to support claims it is making about the document!\n\nDirect quotes are the best defense against hallucination",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-07T18:37:34Z",
+      "fetched_at": "2026-12-07T19:55:45.442811Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3a8fa0972006b9f0",
+      "url": "https://x.com/dani_avila7/status/2129993042090410085",
+      "title": "My Instagram is about to hit 1 million views\n\nIt\u2019s mostly me recording my screen. No fancy edits, no...",
+      "summary": "My Instagram is about to hit 1 million views\n\nIt\u2019s mostly me recording my screen. No fancy edits, no AI avatars, no big animations\n\nWith so much AI-generated content out there, I think there\u2019s more value in seeing how someone actually works\n\nThat\u2019s what\u2019s worked best for me, https://t.co/EWWUn6kQri",
+      "content": "My Instagram is about to hit 1 million views\n\nIt\u2019s mostly me recording my screen. No fancy edits, no AI avatars, no big animations\n\nWith so much AI-generated content out there, I think there\u2019s more value in seeing how someone actually works\n\nThat\u2019s what\u2019s worked best for me, https://t.co/EWWUn6kQri",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-07T17:34:49Z",
+      "fetched_at": "2026-12-07T19:55:46.558667Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fd6797770d4fbef8",
+      "url": "https://x.com/sama/status/2127487728308846721",
+      "title": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first ...",
+      "summary": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first time our baby walked independently arou\u2026",
+      "content": "RT @michpokrass: there are so many mundane moments of profound joy while raising a child. the first time our baby walked independently arou\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-11-30T19:39:35Z",
+      "fetched_at": "2026-12-05T22:13:31.485158Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e4367c95dcdc5e67",
+      "url": "https://x.com/sama/status/2127487668191908027",
+      "title": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
+      "summary": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
+      "content": "RT @arunv30: It's been 4 years since the most ridiculous night of my life. Happy birthday @ChatGPT !",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-11-30T19:39:21Z",
+      "fetched_at": "2026-12-05T22:13:31.485210Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5921c63ca80cb32d",
+      "url": "https://x.com/sama/status/2127482054468386835",
+      "title": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "summary": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "content": "(For example, I don't really know how to make a prediction like this for the next 4 years.)",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-11-30T19:17:03Z",
+      "fetched_at": "2026-12-05T22:13:31.485257Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fd17696fecacf74f",
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "title": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview....",
+      "summary": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+      "content": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control.",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-11-30T19:16:06Z",
+      "fetched_at": "2026-12-05T22:13:31.485299Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5b2433a5a156c977",
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "title": "We need limits on how smart superintelligence can get relative to people; these limits can increase ...",
+      "summary": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems",
+      "content": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-11-30T18:50:41Z",
+      "fetched_at": "2026-12-05T22:13:31.485340Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8a4df221b38f8a83",
+      "url": "https://x.com/OpenAI/status/2127474840118702200",
+      "title": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not dimin...",
+      "summary": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that",
+      "content": "People must remain in control of the future.\n\nWe believe AI should expand human potential, not diminish human agency. That belief is both the reason to keep building smarter AI and the reason to place limits on superintelligence.\n\nWe propose two principles to help chart that",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-11-30T18:48:23Z",
+      "fetched_at": "2026-12-05T22:13:33.631926Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9516a497ad8285b6",
+      "url": "https://x.com/OpenAI/status/2127471650421854615",
+      "title": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
+      "summary": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
+      "content": "RT @ChatGPT: 4 years. https://t.co/bxOG5U4Bna",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-11-30T18:35:42Z",
+      "fetched_at": "2026-12-05T22:13:33.631957Z",
       "score": null,
       "score_reason": "",
       "tier": "",
