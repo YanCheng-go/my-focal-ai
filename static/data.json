@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-07T14:51:43.993383+00:00",
+  "exported_at": "2026-12-07T17:33:53.053933+00:00",
   "period_hours": 168,
-  "total": 127,
+  "total": 128,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1589,27 +1589,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "bd8812e8b69939f8",
-      "url": "https://x.com/karpathy/status/2127439959070277764",
-      "title": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress...",
-      "summary": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I\u2019ve now\u2026",
-      "content": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I\u2019ve now\u2026",
-      "source_name": "@karpathy",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "research",
-        "deep-learning"
-      ],
-      "author": "karpathy",
-      "published_at": "2026-11-30T16:29:46Z",
-      "fetched_at": "2026-12-05T22:13:25.639730Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1868,6 +1847,47 @@
       "author": "dani_avila7",
       "published_at": "2026-12-07T02:47:21Z",
       "fetched_at": "2026-12-07T10:50:26.041217Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4c5fb9ac48e9d748",
+      "url": "https://x.com/dani_avila7/status/2129979755638259847",
+      "title": "Manus 2.0 Slides just hit #1 on DesignArena\u2019s Slides leaderboard (1315 Elo)\n\nI'm constantly looking ...",
+      "summary": "Manus 2.0 Slides just hit #1 on DesignArena\u2019s Slides leaderboard (1315 Elo)\n\nI'm constantly looking for new skills to create better presentations \n\nTurning complex ideas into diagrams, charts, and slides that are actually easy to present is still a challenge\n\nDefinitely worth",
+      "content": "Manus 2.0 Slides just hit #1 on DesignArena\u2019s Slides leaderboard (1315 Elo)\n\nI'm constantly looking for new skills to create better presentations \n\nTurning complex ideas into diagrams, charts, and slides that are actually easy to present is still a challenge\n\nDefinitely worth",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-07T16:42:01Z",
+      "fetched_at": "2026-12-07T17:33:43.947065Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bd8812e8b69939f8",
+      "url": "https://x.com/karpathy/status/2127439959070277764",
+      "title": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress...",
+      "summary": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I\u2019ve now\u2026",
+      "content": "RT @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I\u2019ve now\u2026",
+      "source_name": "@karpathy",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "research",
+        "deep-learning"
+      ],
+      "author": "karpathy",
+      "published_at": "2026-11-30T16:29:46Z",
+      "fetched_at": "2026-12-05T22:13:25.639730Z",
       "score": null,
       "score_reason": "",
       "tier": "",
