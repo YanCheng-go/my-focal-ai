@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-07T22:14:52.676848+00:00",
+  "exported_at": "2026-12-08T09:47:01.464714+00:00",
   "period_hours": 168,
-  "total": 132,
+  "total": 141,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1428,27 +1428,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "cdde1d67fc36a8ae",
-      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-      "title": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data w...",
-      "summary": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making",
-      "content": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making",
-      "source_name": "@anthropicai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "anthropic",
-        "company"
-      ],
-      "author": "anthropicai",
-      "published_at": "2026-11-30T23:01:32Z",
-      "fetched_at": "2026-12-05T22:13:35.931842Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1808,6 +1787,208 @@
       "author": "steipete",
       "published_at": "2026-12-07T20:50:11Z",
       "fetched_at": "2026-12-07T22:14:50.878253Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a7e71145ece9b46d",
+      "url": "https://x.com/steipete/status/2130162654786494507",
+      "title": "RT @openclaw: Long agent runs tend to drift when nobody is watching, and you usually only notice aft...",
+      "summary": "RT @openclaw: Long agent runs tend to drift when nobody is watching, and you usually only notice after they burn a bunch of time and tokens\u2026",
+      "content": "RT @openclaw: Long agent runs tend to drift when nobody is watching, and you usually only notice after they burn a bunch of time and tokens\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-08T04:48:48Z",
+      "fetched_at": "2026-12-08T09:47:00.007089Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "60b40485ef65fa77",
+      "url": "https://x.com/dani_avila7/status/2130150475974705338",
+      "title": "This is the Rex mobile app connected over Tailscale\u2026 my computer basically never shuts down anymore\n...",
+      "summary": "This is the Rex mobile app connected over Tailscale\u2026 my computer basically never shuts down anymore\n\nFull tutorial here \ud83d\udc47\n https://t.co/Ay1jlkms6F https://t.co/SxNk8yhwP4",
+      "content": "This is the Rex mobile app connected over Tailscale\u2026 my computer basically never shuts down anymore\n\nFull tutorial here \ud83d\udc47\n https://t.co/Ay1jlkms6F https://t.co/SxNk8yhwP4",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T04:00:24Z",
+      "fetched_at": "2026-12-08T09:46:51.698856Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a625f82af9017b23",
+      "url": "https://x.com/dani_avila7/status/2130119019000946864",
+      "title": "The rate of MCP submissions to https://t.co/eQDBth4Nzg is accelerating\n\nWithout a standardized way t...",
+      "summary": "The rate of MCP submissions to https://t.co/eQDBth4Nzg is accelerating\n\nWithout a standardized way to verify MCP servers and inspect their tools and skills, keeping the ecosystem secure is becoming increasingly difficult\n\nThere\u2019s still a lot of work to do https://t.co/hkCKkQYGn1",
+      "content": "The rate of MCP submissions to https://t.co/eQDBth4Nzg is accelerating\n\nWithout a standardized way to verify MCP servers and inspect their tools and skills, keeping the ecosystem secure is becoming increasingly difficult\n\nThere\u2019s still a lot of work to do https://t.co/hkCKkQYGn1",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T01:55:24Z",
+      "fetched_at": "2026-12-08T09:46:51.698911Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5429098ecfcf8f1d",
+      "url": "https://x.com/simonw/status/2130114071387369931",
+      "title": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, a...",
+      "summary": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette https://t.co/OjrnKzieTB",
+      "content": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette https://t.co/OjrnKzieTB",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-08T01:35:44Z",
+      "fetched_at": "2026-12-08T09:46:50.510177Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b8f822120d0b651d",
+      "url": "https://x.com/dani_avila7/status/2130104174029193491",
+      "title": "If you're using Rex with Claude Code\n\ntry enabling these two options under Settings, Integrations:\n\n...",
+      "summary": "If you're using Rex with Claude Code\n\ntry enabling these two options under Settings, Integrations:\n\n- Integrate with available agents: installs a skill that teaches your agents how to open tabs, split panes, run commands and read output from other terminals\n\n- Let agents name https://t.co/ukZIspAX62",
+      "content": "If you're using Rex with Claude Code\n\ntry enabling these two options under Settings, Integrations:\n\n- Integrate with available agents: installs a skill that teaches your agents how to open tabs, split panes, run commands and read output from other terminals\n\n- Let agents name https://t.co/ukZIspAX62",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T00:56:25Z",
+      "fetched_at": "2026-12-08T09:46:51.698940Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9e279228f0030d36",
+      "url": "https://x.com/dani_avila7/status/2130082754620506444",
+      "title": "MCP servers should expose a sandbox environment with test credentials so we can independently evalua...",
+      "summary": "MCP servers should expose a sandbox environment with test credentials so we can independently evaluate their security\n\nI've been reviewing the MCP servers submitted to aitmpl, and with more coming in every day, I've noticed a security gap we need to address\n\nSome MCP servers only",
+      "content": "MCP servers should expose a sandbox environment with test credentials so we can independently evaluate their security\n\nI've been reviewing the MCP servers submitted to aitmpl, and with more coming in every day, I've noticed a security gap we need to address\n\nSome MCP servers only",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-07T23:31:18Z",
+      "fetched_at": "2026-12-08T09:46:51.698965Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3adc57425d6dba72",
+      "url": "https://x.com/steipete/status/2130075151295521214",
+      "title": "RT @sysxplore: SQLite's creator says its last release will be the last one written entirely by human...",
+      "summary": "RT @sysxplore: SQLite's creator says its last release will be the last one written entirely by humans.\n\n\"SQLite version 3.54.1, which is th\u2026",
+      "content": "RT @sysxplore: SQLite's creator says its last release will be the last one written entirely by humans.\n\n\"SQLite version 3.54.1, which is th\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T23:01:05Z",
+      "fetched_at": "2026-12-08T09:47:00.007151Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f9dc3f96fae7fb59",
+      "url": "https://x.com/steipete/status/2130068735490961800",
+      "title": "RT @adam_karvonen: Seems like a major difference in OpenAI vs Ant comms:\n\nJacob Pachocki: \u201cWe must e...",
+      "summary": "RT @adam_karvonen: Seems like a major difference in OpenAI vs Ant comms:\n\nJacob Pachocki: \u201cWe must establish a stopping point\u2026 And that is\u2026",
+      "content": "RT @adam_karvonen: Seems like a major difference in OpenAI vs Ant comms:\n\nJacob Pachocki: \u201cWe must establish a stopping point\u2026 And that is\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-07T22:35:35Z",
+      "fetched_at": "2026-12-08T09:47:00.007180Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4ec0f8425025d229",
+      "url": "https://x.com/dani_avila7/status/2128702277955314020",
+      "title": "post-quantum-cryptography-check is a SKILL I built after spending time reviewing all the security co...",
+      "summary": "post-quantum-cryptography-check is a SKILL I built after spending time reviewing all the security configurations of my own project\n\nI turned all that work into a skill so you just need to install and run it... everything is read only\n\nHere's what it does:\n\n- Automatically",
+      "content": "post-quantum-cryptography-check is a SKILL I built after spending time reviewing all the security configurations of my own project\n\nI turned all that work into a skill so you just need to install and run it... everything is read only\n\nHere's what it does:\n\n- Automatically",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-04T04:05:47Z",
+      "fetched_at": "2026-12-08T09:46:51.699227Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cdde1d67fc36a8ae",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "title": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data w...",
+      "summary": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making",
+      "content": "Today, we released a set of theoretical papers on lattice cryptography\u2014a method of protecting data with extremely complex encryption, using math problems thought to be unsolvable even by quantum computers. This is part of our ongoing work on evaluating our models and on making",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-11-30T23:01:32Z",
+      "fetched_at": "2026-12-05T22:13:35.931842Z",
       "score": null,
       "score_reason": "",
       "tier": "",
