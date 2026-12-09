@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-09T12:59:10.305210+00:00",
+  "exported_at": "2026-12-09T14:59:28.000608+00:00",
   "period_hours": 168,
-  "total": 175,
+  "total": 176,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -2600,6 +2600,27 @@
       "author": "steipete",
       "published_at": "2026-12-09T11:45:20Z",
       "fetched_at": "2026-12-09T12:59:08.812859Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "afb52195eb4df075",
+      "url": "https://x.com/simonw/status/2130668383368818898",
+      "title": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, Cal...",
+      "summary": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December https://t.co/GyqzAiM4x9",
+      "content": "Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December https://t.co/GyqzAiM4x9",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-09T14:18:23Z",
+      "fetched_at": "2026-12-09T14:59:17.727900Z",
       "score": null,
       "score_reason": "",
       "tier": "",
