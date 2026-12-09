@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-09T14:59:28.000608+00:00",
+  "exported_at": "2026-12-09T17:44:35.308180+00:00",
   "period_hours": 168,
-  "total": 176,
+  "total": 179,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1327,46 +1327,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "7cb3b78dd7e960b4",
-      "url": "https://x.com/steipete/status/2128166940443394176",
-      "title": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined ...",
-      "summary": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined OpenAI, and the thing I'm proudest of,\u2026",
-      "content": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined OpenAI, and the thing I'm proudest of,\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-02T16:38:32Z",
-      "fetched_at": "2026-12-05T22:13:37.221099Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "1eb803ef5fdc269e",
-      "url": "https://x.com/claudeai/status/2128148913991397700",
-      "title": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what...",
-      "summary": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
-      "content": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
-      "source_name": "@claudeai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "company"
-      ],
-      "author": "claudeai",
-      "published_at": "2026-12-02T15:26:54Z",
-      "fetched_at": "2026-12-05T22:13:30.249399Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -2621,6 +2581,107 @@
       "author": "simonw",
       "published_at": "2026-12-09T14:18:23Z",
       "fetched_at": "2026-12-09T14:59:17.727900Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e0f1e1f8dc67c33f",
+      "url": "https://x.com/steipete/status/2130695085381841108",
+      "title": "RT @0x_Osprey: Deeply reflecting on the words of @willdepue today https://t.co/u5dTDdimNr",
+      "summary": "RT @0x_Osprey: Deeply reflecting on the words of @willdepue today https://t.co/u5dTDdimNr",
+      "content": "RT @0x_Osprey: Deeply reflecting on the words of @willdepue today https://t.co/u5dTDdimNr",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T16:04:29Z",
+      "fetched_at": "2026-12-09T17:44:33.522966Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e59441784123bfc4",
+      "url": "https://x.com/GeminiApp/status/2130694066488889425",
+      "title": "RT @GeminiApp: Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image cr...",
+      "summary": "RT @GeminiApp: Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience \ud83c\udf4c \n\nHere\u2019\u2026",
+      "content": "RT @GeminiApp: Nano Banana 3 is rolling out in the Gemini app today, alongside a redesigned image creation and editing experience \ud83c\udf4c \n\nHere\u2019\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-09T16:00:26Z",
+      "fetched_at": "2026-12-09T17:44:28.258701Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "651d159fbbc7bb0d",
+      "url": "https://x.com/dani_avila7/status/2130691537461821801",
+      "title": "Whenever I\u2019m in San Francisco, New York, or Santiago, I go for a run around the city\u2026 \n\nbut running ...",
+      "summary": "Whenever I\u2019m in San Francisco, New York, or Santiago, I go for a run around the city\u2026 \n\nbut running in Michigan is something else \ud83e\udd29 https://t.co/JYA8BMpChz",
+      "content": "Whenever I\u2019m in San Francisco, New York, or Santiago, I go for a run around the city\u2026 \n\nbut running in Michigan is something else \ud83e\udd29 https://t.co/JYA8BMpChz",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T15:50:23Z",
+      "fetched_at": "2026-12-09T17:44:24.677635Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7cb3b78dd7e960b4",
+      "url": "https://x.com/steipete/status/2128166940443394176",
+      "title": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined ...",
+      "summary": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined OpenAI, and the thing I'm proudest of,\u2026",
+      "content": "RT @Houda_nait: Free users aren't a cost center. They're the mission. \n\nOne of the reasons I joined OpenAI, and the thing I'm proudest of,\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-02T16:38:32Z",
+      "fetched_at": "2026-12-05T22:13:37.221099Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1eb803ef5fdc269e",
+      "url": "https://x.com/claudeai/status/2128148913991397700",
+      "title": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what...",
+      "summary": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
+      "content": "A look inside Sydney\u2019s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-02T15:26:54Z",
+      "fetched_at": "2026-12-05T22:13:30.249399Z",
       "score": null,
       "score_reason": "",
       "tier": "",
