@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-08T09:47:01.464714+00:00",
+  "exported_at": "2026-12-09T08:50:04.844863+00:00",
   "period_hours": 168,
-  "total": 141,
+  "total": 171,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -1367,67 +1367,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "c478dfd64e7798b2",
-      "url": "https://x.com/simonw/status/2127929794293809183",
-      "title": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a techn...",
-      "summary": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder.\n\nNow the tables have t\u2026",
-      "content": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder.\n\nNow the tables have t\u2026",
-      "source_name": "@simonw",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "tooling",
-        "open-source"
-      ],
-      "author": "simonw",
-      "published_at": "2026-12-02T00:56:12Z",
-      "fetched_at": "2026-12-05T22:13:27.787272Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "337e0a6bc5b96c4d",
-      "url": "https://x.com/OpenAI/status/2127923202923860274",
-      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
-      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
-      "content": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-12-02T00:30:01Z",
-      "fetched_at": "2026-12-05T22:13:33.631862Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "b7050a30c65601e8",
-      "url": "https://x.com/OpenAI/status/2127922309256388620",
-      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
-      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
-      "content": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-12-02T00:26:28Z",
-      "fetched_at": "2026-12-05T22:13:33.631894Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "8c88ac6f07376c8a",
       "url": "https://x.com/simonw/status/2129367277577662902",
       "title": "Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datase...",
@@ -1968,6 +1907,680 @@
       "author": "dani_avila7",
       "published_at": "2026-12-04T04:05:47Z",
       "fetched_at": "2026-12-08T09:46:51.699227Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4f0ea5185bf3b74d",
+      "url": "https://x.com/GeminiApp/status/2130538264818041174",
+      "title": "RT @GeminiApp: Pinpoint and edit individual elements on your canvas, so you can  select, recolor, re...",
+      "summary": "RT @GeminiApp: Pinpoint and edit individual elements on your canvas, so you can  select, recolor, resize, or erase details while keeping th\u2026",
+      "content": "RT @GeminiApp: Pinpoint and edit individual elements on your canvas, so you can  select, recolor, resize, or erase details while keeping th\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-09T05:41:20Z",
+      "fetched_at": "2026-12-09T08:49:58.949709Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "09722ca8d6d4013a",
+      "url": "https://x.com/GeminiApp/status/2130537166816342339",
+      "title": "RT @joshwoodward: An image experience made by people who make images https://t.co/IafxnBqkKV",
+      "summary": "RT @joshwoodward: An image experience made by people who make images https://t.co/IafxnBqkKV",
+      "content": "RT @joshwoodward: An image experience made by people who make images https://t.co/IafxnBqkKV",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-09T05:36:58Z",
+      "fetched_at": "2026-12-09T08:49:58.949796Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "14b08e42e3891b61",
+      "url": "https://x.com/steipete/status/2130529867880071503",
+      "title": "RT @Pishgar: I'm extraordinarily grateful that OpenClaw has such amazing Clawtributors who have made...",
+      "summary": "RT @Pishgar: I'm extraordinarily grateful that OpenClaw has such amazing Clawtributors who have made our Focus Weeks initiative a crazy awe\u2026",
+      "content": "RT @Pishgar: I'm extraordinarily grateful that OpenClaw has such amazing Clawtributors who have made our Focus Weeks initiative a crazy awe\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T05:07:58Z",
+      "fetched_at": "2026-12-09T08:50:03.129108Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "378c84387d5c8778",
+      "url": "https://x.com/steipete/status/2130524821377421583",
+      "title": "RT @GergelyOrosz: I was surprised to read Dario so openly explaining how he and Anthropic are drafti...",
+      "summary": "RT @GergelyOrosz: I was surprised to read Dario so openly explaining how he and Anthropic are drafting AI regulation bills.\n\nThis is exactl\u2026",
+      "content": "RT @GergelyOrosz: I was surprised to read Dario so openly explaining how he and Anthropic are drafting AI regulation bills.\n\nThis is exactl\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T04:47:55Z",
+      "fetched_at": "2026-12-09T08:50:03.129182Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "06fde70687a5d401",
+      "url": "https://x.com/steipete/status/2130524653148151904",
+      "title": "RT @mitsuhiko: Not a very hot take. I think the Rust project hasn't sufficiently warmed up to what's...",
+      "summary": "RT @mitsuhiko: Not a very hot take. I think the Rust project hasn't sufficiently warmed up to what's happening to it. https://t.co/kXCH6lqV\u2026",
+      "content": "RT @mitsuhiko: Not a very hot take. I think the Rust project hasn't sufficiently warmed up to what's happening to it. https://t.co/kXCH6lqV\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T04:47:15Z",
+      "fetched_at": "2026-12-09T08:50:03.129223Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "50b5e4fd5a1777b9",
+      "url": "https://x.com/steipete/status/2130524552950378660",
+      "title": "RT @jjpcodes: the labs: just give your agents a goal and don't micromanage them with details\n\nmodels...",
+      "summary": "RT @jjpcodes: the labs: just give your agents a goal and don't micromanage them with details\n\nmodels to their subagents: DO EXACTLY AS I SA\u2026",
+      "content": "RT @jjpcodes: the labs: just give your agents a goal and don't micromanage them with details\n\nmodels to their subagents: DO EXACTLY AS I SA\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T04:46:51Z",
+      "fetched_at": "2026-12-09T08:50:03.129258Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b3da643b54bdef4b",
+      "url": "https://x.com/steipete/status/2130523169866035399",
+      "title": "RT @obviyus: OpenClaw now has Instant Rewind \u23ea\n\nRewind on a \ud835\udffb\ud835\udffd,\ud835\udff7\ud835\udffa\ud835\udffa-message chat used to take \ud835\udffe\ud835\udff6s. No...",
+      "summary": "RT @obviyus: OpenClaw now has Instant Rewind \u23ea\n\nRewind on a \ud835\udffb\ud835\udffd,\ud835\udff7\ud835\udffa\ud835\udffa-message chat used to take \ud835\udffe\ud835\udff6s. Now it takes \ud835\udff6.\ud835\udff8s.\n\n\u2192 ~\ud835\udffa\ud835\udff6\ud835\udff6\u00d7 faster\n\u2192 Zero\u2026",
+      "content": "RT @obviyus: OpenClaw now has Instant Rewind \u23ea\n\nRewind on a \ud835\udffb\ud835\udffd,\ud835\udff7\ud835\udffa\ud835\udffa-message chat used to take \ud835\udffe\ud835\udff6s. Now it takes \ud835\udff6.\ud835\udff8s.\n\n\u2192 ~\ud835\udffa\ud835\udff6\ud835\udff6\u00d7 faster\n\u2192 Zero\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-09T04:41:21Z",
+      "fetched_at": "2026-12-09T08:50:03.129374Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "97ca1079afbef388",
+      "url": "https://x.com/dani_avila7/status/2130519002279743788",
+      "title": "Lots of you asked\u2026 so I started on the tutorial\n\nShould have it ready by the weekend",
+      "summary": "Lots of you asked\u2026 so I started on the tutorial\n\nShould have it ready by the weekend",
+      "content": "Lots of you asked\u2026 so I started on the tutorial\n\nShould have it ready by the weekend",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T04:24:47Z",
+      "fetched_at": "2026-12-09T08:49:55.811411Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b037cc28f7e8c43b",
+      "url": "https://x.com/dani_avila7/status/2130515444280840258",
+      "title": "The smart display category suddenly looks a lot less boring.",
+      "summary": "The smart display category suddenly looks a lot less boring.",
+      "content": "The smart display category suddenly looks a lot less boring.",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T04:10:39Z",
+      "fetched_at": "2026-12-09T08:49:55.811493Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b9e93643b009a0d4",
+      "url": "https://x.com/dani_avila7/status/2130488108630061459",
+      "title": "If you're working through the Claude Managed Agents Cookbook, I recommend following this PDF guide s...",
+      "summary": "If you're working through the Claude Managed Agents Cookbook, I recommend following this PDF guide step by step\n\nIt's available in both English and Spanish here:\nhttps://t.co/M1XAuEqW1X https://t.co/sFTmJeHMSz",
+      "content": "If you're working through the Claude Managed Agents Cookbook, I recommend following this PDF guide step by step\n\nIt's available in both English and Spanish here:\nhttps://t.co/M1XAuEqW1X https://t.co/sFTmJeHMSz",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T02:22:02Z",
+      "fetched_at": "2026-12-09T08:49:55.811535Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "278dc7ed671fd4b4",
+      "url": "https://x.com/simonw/status/2130486239854047346",
+      "title": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including crea...",
+      "summary": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data https://t.co/teqkiaHpaa",
+      "content": "Today's advent calendar video is an introduction to the Datasette 1.0 alpha json API, including creating restricted access API tokens for inserting and updating data https://t.co/teqkiaHpaa",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-09T02:14:36Z",
+      "fetched_at": "2026-12-09T08:49:54.785333Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "32afbb25e7e0d160",
+      "url": "https://x.com/dani_avila7/status/2130483128498086059",
+      "title": "600+ open PRs\u2026 the community is keeping me busy\n\nTime to rethink my PR review pipeline or just switc...",
+      "summary": "600+ open PRs\u2026 the community is keeping me busy\n\nTime to rethink my PR review pipeline or just switch from Git to Anthropic\u2019s Scion \ud83d\udc40 https://t.co/8bQeRpMcwz",
+      "content": "600+ open PRs\u2026 the community is keeping me busy\n\nTime to rethink my PR review pipeline or just switch from Git to Anthropic\u2019s Scion \ud83d\udc40 https://t.co/8bQeRpMcwz",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T02:02:14Z",
+      "fetched_at": "2026-12-09T08:49:55.811571Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "46b88bcb2cc1ee27",
+      "url": "https://x.com/dani_avila7/status/2130477652020773302",
+      "title": "See you there \ud83d\ude4c https://t.co/Ex4JAFoK0u",
+      "summary": "See you there \ud83d\ude4c https://t.co/Ex4JAFoK0u",
+      "content": "See you there \ud83d\ude4c https://t.co/Ex4JAFoK0u",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-09T01:40:29Z",
+      "fetched_at": "2026-12-09T08:49:55.811606Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "581c553e62f37f4b",
+      "url": "https://x.com/steipete/status/2130433269879730302",
+      "title": "RT @ChatGPT: You\u2019ve got dotmail! Your dot can now have its own email address.\n\nEmail it a task, forw...",
+      "summary": "RT @ChatGPT: You\u2019ve got dotmail! Your dot can now have its own email address.\n\nEmail it a task, forward it a message, or cc it on a thread,\u2026",
+      "content": "RT @ChatGPT: You\u2019ve got dotmail! Your dot can now have its own email address.\n\nEmail it a task, forward it a message, or cc it on a thread,\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-08T22:44:07Z",
+      "fetched_at": "2026-12-09T08:50:03.129407Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2ea0de4c242b45c5",
+      "url": "https://x.com/OpenAI/status/2130429982266843333",
+      "title": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discove...",
+      "summary": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest",
+      "content": "Microsoft just patched a serious vulnerability in .NET Framework on Windows that @SLCyberSec discovered using Codex and our Daybreak models, with OpenAI coordinating the response.\n\nSearchlight brought the finding to us to help determine how far it reached. One of the hardest",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-08T22:31:03Z",
+      "fetched_at": "2026-12-09T08:49:59.989198Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e5f9ca0fb9ff7ed3",
+      "url": "https://x.com/GeminiApp/status/2130415870166114768",
+      "title": "RT @joshwoodward: So amazing team up with all of you!",
+      "summary": "RT @joshwoodward: So amazing team up with all of you!",
+      "content": "RT @joshwoodward: So amazing team up with all of you!",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-08T21:34:59Z",
+      "fetched_at": "2026-12-09T08:49:58.949849Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2daf7418e642b521",
+      "url": "https://x.com/simonw/status/2130405407160217686",
+      "title": "RT @cosmorxn: I\u2019m very pro-LLM and use them multiple times daily for all sorts of stuff, but encount...",
+      "summary": "RT @cosmorxn: I\u2019m very pro-LLM and use them multiple times daily for all sorts of stuff, but encountering Claude\u2019s familiar cadence as narr\u2026",
+      "content": "RT @cosmorxn: I\u2019m very pro-LLM and use them multiple times daily for all sorts of stuff, but encountering Claude\u2019s familiar cadence as narr\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-08T20:53:24Z",
+      "fetched_at": "2026-12-09T08:49:54.785402Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "33307b3684b3b4f7",
+      "url": "https://x.com/steipete/status/2130398881158767036",
+      "title": "RT @gruber: If everything gets a warning, nothing gets a warning.\n\nhttps://t.co/Rm8VnbFxw3",
+      "summary": "RT @gruber: If everything gets a warning, nothing gets a warning.\n\nhttps://t.co/Rm8VnbFxw3",
+      "content": "RT @gruber: If everything gets a warning, nothing gets a warning.\n\nhttps://t.co/Rm8VnbFxw3",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-08T20:27:28Z",
+      "fetched_at": "2026-12-09T08:50:03.129438Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7fa3960fbf90d3de",
+      "url": "https://x.com/simonw/status/2130396474257309968",
+      "title": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the...",
+      "summary": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
+      "content": "Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-08T20:17:54Z",
+      "fetched_at": "2026-12-09T08:49:54.785434Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a9c54eb974c136b7",
+      "url": "https://x.com/GeminiApp/status/2130391442887676010",
+      "title": "RT @Google: Nano Banana 3 is also bringing a redesigned image experience to @GeminiApp \ud83c\udf4c\n\nRolling ou...",
+      "summary": "RT @Google: Nano Banana 3 is also bringing a redesigned image experience to @GeminiApp \ud83c\udf4c\n\nRolling out starting today, you can:\n\n\ud83d\uddbc\ufe0f Browse a\u2026",
+      "content": "RT @Google: Nano Banana 3 is also bringing a redesigned image experience to @GeminiApp \ud83c\udf4c\n\nRolling out starting today, you can:\n\n\ud83d\uddbc\ufe0f Browse a\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-08T19:57:55Z",
+      "fetched_at": "2026-12-09T08:49:58.949897Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ef0d63c3a21320b3",
+      "url": "https://x.com/simonw/status/2130380218842198148",
+      "title": "RT @jason_koebler: The formerly viral AI worker platform 'iLands' is a ghost town. Its AI agents are...",
+      "summary": "RT @jason_koebler: The formerly viral AI worker platform 'iLands' is a ghost town. Its AI agents are still spamming, but one of the only th\u2026",
+      "content": "RT @jason_koebler: The formerly viral AI worker platform 'iLands' is a ghost town. Its AI agents are still spamming, but one of the only th\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-08T19:13:19Z",
+      "fetched_at": "2026-12-09T08:49:54.785460Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d52e5e552b0c0ee4",
+      "url": "https://x.com/GeminiApp/status/2130371841432924530",
+      "title": "RT @sundarpichai: https://t.co/Bm13VOjhTH",
+      "summary": "RT @sundarpichai: https://t.co/Bm13VOjhTH",
+      "content": "RT @sundarpichai: https://t.co/Bm13VOjhTH",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-08T18:40:02Z",
+      "fetched_at": "2026-12-09T08:49:58.949938Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5781a1aff03ee131",
+      "url": "https://x.com/GeminiApp/status/2130371805726818745",
+      "title": "RT @demishassabis: Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; d...",
+      "summary": "RT @demishassabis: Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; developers to tackle tough image editing pro\u2026",
+      "content": "RT @demishassabis: Nano Banana 3 is here - our best image model yet!! We worked with artists &amp; developers to tackle tough image editing pro\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-08T18:39:53Z",
+      "fetched_at": "2026-12-09T08:49:58.949979Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f532f6bb56672acf",
+      "url": "https://x.com/dani_avila7/status/2130370028264690032",
+      "title": "Let me explain why this is so important and why you should start thinking about granular agent permi...",
+      "summary": "Let me explain why this is so important and why you should start thinking about granular agent permissions now\n\nWhen you deploy an agent to run an internal business process, you need to give it credentials to access different resources. Often, those credentials are tied to your",
+      "content": "Let me explain why this is so important and why you should start thinking about granular agent permissions now\n\nWhen you deploy an agent to run an internal business process, you need to give it credentials to access different resources. Often, those credentials are tied to your",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T18:32:49Z",
+      "fetched_at": "2026-12-09T08:49:55.811640Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "757798dd36098285",
+      "url": "https://x.com/dani_avila7/status/2130365012145315868",
+      "title": "I was working on a workflow to do something like this, and now there's an agent that does it for you...",
+      "summary": "I was working on a workflow to do something like this, and now there's an agent that does it for you... things are moving incredibly fast\n\nEmergent's Video Agent takes a prompt, structures the narrative, generates the scenes, and lets you review them before assembling the final https://t.co/6BYosWnNHk",
+      "content": "I was working on a workflow to do something like this, and now there's an agent that does it for you... things are moving incredibly fast\n\nEmergent's Video Agent takes a prompt, structures the narrative, generates the scenes, and lets you review them before assembling the final https://t.co/6BYosWnNHk",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T18:12:53Z",
+      "fetched_at": "2026-12-09T08:49:55.811676Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a25f85e794a69296",
+      "url": "https://x.com/dani_avila7/status/2130361167138664812",
+      "title": "Switching from coffee to yerba mate has been amazing\n\nMate is a traditional South American drink ric...",
+      "summary": "Switching from coffee to yerba mate has been amazing\n\nMate is a traditional South American drink rich in caffeine and antioxidants\n\nYou can sip it slowly throughout the day, getting the same energy and focus as coffee, but for me, it feels much more consistent, without the sudden https://t.co/KQA0wFGEPL",
+      "content": "Switching from coffee to yerba mate has been amazing\n\nMate is a traditional South American drink rich in caffeine and antioxidants\n\nYou can sip it slowly throughout the day, getting the same energy and focus as coffee, but for me, it feels much more consistent, without the sudden https://t.co/KQA0wFGEPL",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T17:57:37Z",
+      "fetched_at": "2026-12-09T08:49:55.811707Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dfbab2bb448c4fb7",
+      "url": "https://x.com/GeminiApp/status/2130355741794189455",
+      "title": "RT @joshwoodward: Introducing Nano Banana 3. Today, you get a new model and a new interface, built t...",
+      "summary": "RT @joshwoodward: Introducing Nano Banana 3. Today, you get a new model and a new interface, built together. Enjoy! https://t.co/NHMO4ew6LI",
+      "content": "RT @joshwoodward: Introducing Nano Banana 3. Today, you get a new model and a new interface, built together. Enjoy! https://t.co/NHMO4ew6LI",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-08T17:36:03Z",
+      "fetched_at": "2026-12-09T08:49:58.950025Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "123083b6c66a9652",
+      "url": "https://x.com/trq212/status/2130323852203049048",
+      "title": "RT @lilpump: When I said \"my lean cost more than your rent,\" I was of course referring to Lean the f...",
+      "summary": "RT @lilpump: When I said \"my lean cost more than your rent,\" I was of course referring to Lean the formal verification programming language\u2026",
+      "content": "RT @lilpump: When I said \"my lean cost more than your rent,\" I was of course referring to Lean the formal verification programming language\u2026",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-08T15:29:20Z",
+      "fetched_at": "2026-12-09T08:49:51.423159Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "66ccc21ecb0aa491",
+      "url": "https://x.com/simonw/status/2130312947041964111",
+      "title": "RT @AgenticAIFdn: Introducing the first wave of keynote speakers for AGNTCon + MCPCon North America ...",
+      "summary": "RT @AgenticAIFdn: Introducing the first wave of keynote speakers for AGNTCon + MCPCon North America \ud83d\udd25\n\n\ud83d\udd36\ufe0f David Soria Parra @dsp_ \n\ud83d\udd35 Ethan\u2026",
+      "content": "RT @AgenticAIFdn: Introducing the first wave of keynote speakers for AGNTCon + MCPCon North America \ud83d\udd25\n\n\ud83d\udd36\ufe0f David Soria Parra @dsp_ \n\ud83d\udd35 Ethan\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-08T14:46:00Z",
+      "fetched_at": "2026-12-09T08:49:54.785490Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7c2ec25865b690da",
+      "url": "https://x.com/dani_avila7/status/2130299844506046606",
+      "title": "My Claude Duet setup is starting to take shape\n\nShould I make a tutorial showing how I use it and ho...",
+      "summary": "My Claude Duet setup is starting to take shape\n\nShould I make a tutorial showing how I use it and how I\u2019m moving my routines over from other assistants? https://t.co/snZ4HZADvr",
+      "content": "My Claude Duet setup is starting to take shape\n\nShould I make a tutorial showing how I use it and how I\u2019m moving my routines over from other assistants? https://t.co/snZ4HZADvr",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-08T13:53:56Z",
+      "fetched_at": "2026-12-09T08:49:55.811742Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c478dfd64e7798b2",
+      "url": "https://x.com/simonw/status/2127929794293809183",
+      "title": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a techn...",
+      "summary": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder.\n\nNow the tables have t\u2026",
+      "content": "RT @lennysan: \"It used to be that everyone would be like, I've got a great idea, I just need a technical co-founder.\n\nNow the tables have t\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-02T00:56:12Z",
+      "fetched_at": "2026-12-05T22:13:27.787272Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "337e0a6bc5b96c4d",
+      "url": "https://x.com/OpenAI/status/2127923202923860274",
+      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
+      "content": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-02T00:30:01Z",
+      "fetched_at": "2026-12-05T22:13:33.631862Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b7050a30c65601e8",
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "title": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient toke...",
+      "summary": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
+      "content": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-02T00:26:28Z",
+      "fetched_at": "2026-12-05T22:13:33.631894Z",
       "score": null,
       "score_reason": "",
       "tier": "",
