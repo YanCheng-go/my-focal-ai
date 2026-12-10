@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-10T15:19:59.529959+00:00",
+  "exported_at": "2026-12-10T22:36:50.946788+00:00",
   "period_hours": 168,
-  "total": 206,
+  "total": 221,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -633,186 +633,6 @@
       "author": "dani_avila7",
       "published_at": "2026-12-03T22:46:53Z",
       "fetched_at": "2026-12-05T22:13:29.125424Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5e4e0723d3ef6abc",
-      "url": "https://x.com/dani_avila7/status/2128589436577325137",
-      "title": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a...",
-      "summary": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a problem that already has a fix somewhere on GitHub\n\nNEEDLE generates new queries about breaking news every hour. Epochal came first on 32 out of 35 days, which is pretty",
-      "content": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a problem that already has a fix somewhere on GitHub\n\nNEEDLE generates new queries about breaking news every hour. Epochal came first on 32 out of 35 days, which is pretty",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-03T20:37:23Z",
-      "fetched_at": "2026-12-05T22:13:29.125454Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "15c40b5fd6f5b0c8",
-      "url": "https://x.com/OpenAI/status/2128580034936087028",
-      "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI...",
-      "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and",
-      "content": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-12-03T20:00:02Z",
-      "fetched_at": "2026-12-05T22:13:33.631614Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "7a583f702462a022",
-      "url": "https://x.com/dani_avila7/status/2128567822985146737",
-      "title": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harne...",
-      "summary": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harness to:\n\n- Identify code designed for older models\n- Review loop limits, subagents, and context management\n- Detect unnecessary workarounds and injected reminders\n- Identify https://t.co/YYPghKOamE",
-      "content": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harness to:\n\n- Identify code designed for older models\n- Review loop limits, subagents, and context management\n- Detect unnecessary workarounds and injected reminders\n- Identify https://t.co/YYPghKOamE",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-03T19:11:30Z",
-      "fetched_at": "2026-12-05T22:13:29.125484Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "033b1e675e4a40ff",
-      "url": "https://x.com/claudeai/status/2128554320027066723",
-      "title": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US...",
-      "summary": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
-      "content": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
-      "source_name": "@claudeai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "company"
-      ],
-      "author": "claudeai",
-      "published_at": "2026-12-03T18:17:51Z",
-      "fetched_at": "2026-12-05T22:13:30.249296Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "900c0400d189008c",
-      "url": "https://x.com/OpenAI/status/2128551052429635794",
-      "title": "Measuring alignment is difficult. We want to know whether models will behave as intended across far ...",
-      "summary": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.\n\nAt OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit",
-      "content": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.\n\nAt OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-12-03T18:04:52Z",
-      "fetched_at": "2026-12-05T22:13:33.631674Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e85d79c36192a7f2",
-      "url": "https://x.com/steipete/status/2128530896605348290",
-      "title": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://...",
-      "summary": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
-      "content": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-03T16:44:46Z",
-      "fetched_at": "2026-12-05T22:13:37.220924Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "226bea26c8b989e4",
-      "url": "https://x.com/steipete/status/2128527861959303619",
-      "title": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography...",
-      "summary": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography in its Secure Connections architecture\u2026",
-      "content": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography in its Secure Connections architecture\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-03T16:32:43Z",
-      "fetched_at": "2026-12-05T22:13:37.220946Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "639b17c6de3d83a5",
-      "url": "https://x.com/steipete/status/2128527693348208664",
-      "title": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
-      "summary": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
-      "content": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-03T16:32:02Z",
-      "fetched_at": "2026-12-05T22:13:37.220968Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "f6ae702925ac23d7",
-      "url": "https://x.com/dani_avila7/status/2128514820924170308",
-      "title": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claud...",
-      "summary": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claude Code session\n\nHere\u2019s a simple explanation \ud83d\udc47 https://t.co/tNKasb3GmM",
-      "content": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claude Code session\n\nHere\u2019s a simple explanation \ud83d\udc47 https://t.co/tNKasb3GmM",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-03T15:40:53Z",
-      "fetched_at": "2026-12-05T22:13:29.125513Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -2685,6 +2505,491 @@
       "author": "simonw",
       "published_at": "2026-12-10T14:30:59Z",
       "fetched_at": "2026-12-10T15:19:47.171662Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c71e2454f54c4d0e",
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "title": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of...",
+      "summary": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours\u2014an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the https://t.co/xPrggYL7jx",
+      "content": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours\u2014an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the https://t.co/xPrggYL7jx",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-10T20:49:56Z",
+      "fetched_at": "2026-12-10T22:36:45.016487Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e369585241473b9a",
+      "url": "https://x.com/dani_avila7/status/2131121230786814299",
+      "title": "One thing I really like about Claude Duet is that I can pull in things I\u2019ve made in Claude Desktop w...",
+      "summary": "One thing I really like about Claude Duet is that I can pull in things I\u2019ve made in Claude Desktop whenever I need to carry context over\n\nThink carefully about which channels you create in Duet\n\nGiving each one a clear purpose keeps your sessions focused https://t.co/iPrM1uutVt",
+      "content": "One thing I really like about Claude Duet is that I can pull in things I\u2019ve made in Claude Desktop whenever I need to carry context over\n\nThink carefully about which channels you create in Duet\n\nGiving each one a clear purpose keeps your sessions focused https://t.co/iPrM1uutVt",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-10T20:17:50Z",
+      "fetched_at": "2026-12-10T22:36:39.847490Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bdb398a874ec95ee",
+      "url": "https://x.com/GeminiApp/status/2131117606405042246",
+      "title": "RT @Google: Less app switching, more getting things done.\n\nWe've launched over 70 connected apps in ...",
+      "summary": "RT @Google: Less app switching, more getting things done.\n\nWe've launched over 70 connected apps in @GeminiApp to help you delegate everyda\u2026",
+      "content": "RT @Google: Less app switching, more getting things done.\n\nWe've launched over 70 connected apps in @GeminiApp to help you delegate everyda\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-10T20:03:26Z",
+      "fetched_at": "2026-12-10T22:36:43.783710Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "837c4c100c1a610f",
+      "url": "https://x.com/steipete/status/2131112129155789230",
+      "title": "RT @griswold: I'm excited to be an early investor in Perfect.\n\nWhen this incredible team told me how...",
+      "summary": "RT @griswold: I'm excited to be an early investor in Perfect.\n\nWhen this incredible team told me how they planned to defend America against\u2026",
+      "content": "RT @griswold: I'm excited to be an early investor in Perfect.\n\nWhen this incredible team told me how they planned to defend America against\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-10T19:41:40Z",
+      "fetched_at": "2026-12-10T22:36:48.498761Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ea3c2e36958f7bc5",
+      "url": "https://x.com/steipete/status/2131108617780899866",
+      "title": "RT @Baconbrix: Liquid Glass widget backgrounds in default home screens can be enabled with the priva...",
+      "summary": "RT @Baconbrix: Liquid Glass widget backgrounds in default home screens can be enabled with the private Apple class `_TtCC9WidgetKit24Widget\u2026",
+      "content": "RT @Baconbrix: Liquid Glass widget backgrounds in default home screens can be enabled with the private Apple class `_TtCC9WidgetKit24Widget\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-10T19:27:43Z",
+      "fetched_at": "2026-12-10T22:36:48.498833Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c99c78af76607a4e",
+      "url": "https://x.com/bcherny/status/2131105499487887415",
+      "title": "I talk through my to-do list with Duet on walks, and by the time I\u2019m back Claude either has a workin...",
+      "summary": "I talk through my to-do list with Duet on walks, and by the time I\u2019m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that\u2019s running on my computer.",
+      "content": "I talk through my to-do list with Duet on walks, and by the time I\u2019m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that\u2019s running on my computer.",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-10T19:15:19Z",
+      "fetched_at": "2026-12-10T22:36:37.441871Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8f91ebec1ee6b6ee",
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "title": "Meet your dot in ChatGPT\u2014 it can help you with just about anything. https://t.co/c0dUcZBnHV",
+      "summary": "Meet your dot in ChatGPT\u2014 it can help you with just about anything. https://t.co/c0dUcZBnHV",
+      "content": "Meet your dot in ChatGPT\u2014 it can help you with just about anything. https://t.co/c0dUcZBnHV",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-10T19:01:38Z",
+      "fetched_at": "2026-12-10T22:36:45.016566Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1cdbf0f1f7a3da27",
+      "url": "https://x.com/GeminiApp/status/2131094096110362712",
+      "title": "Join two members of the Google team who built the new image experience in Gemini for a live Discord ...",
+      "summary": "Join two members of the Google team who built the new image experience in Gemini for a live Discord demo covering the new precision editing tools, ready-to-use styles, and curated templates.\n\n\ud83d\udc49Join the Discord to watch live:  https://t.co/sgs47wjbsE\n\ud83d\udcc5Friday, December 11 at",
+      "content": "Join two members of the Google team who built the new image experience in Gemini for a live Discord demo covering the new precision editing tools, ready-to-use styles, and curated templates.\n\n\ud83d\udc49Join the Discord to watch live:  https://t.co/sgs47wjbsE\n\ud83d\udcc5Friday, December 11 at",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-10T18:30:00Z",
+      "fetched_at": "2026-12-10T22:36:43.783803Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b06f1a35ab854dd8",
+      "url": "https://x.com/dani_avila7/status/2131091185296957630",
+      "title": "Some agents burn through their token budgets by constantly executing routines\n\nWhen an agent wakes u...",
+      "summary": "Some agents burn through their token budgets by constantly executing routines\n\nWhen an agent wakes up, its runtime should know what has already been done. If nothing has changed, no task should be repeated and no model call should be made\n\nThis small but critical detail can https://t.co/6I0yP4H6YG",
+      "content": "Some agents burn through their token budgets by constantly executing routines\n\nWhen an agent wakes up, its runtime should know what has already been done. If nothing has changed, no task should be repeated and no model call should be made\n\nThis small but critical detail can https://t.co/6I0yP4H6YG",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-10T18:18:26Z",
+      "fetched_at": "2026-12-10T22:36:39.847568Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fed61027bf7fae8a",
+      "url": "https://x.com/steipete/status/2131086511177445783",
+      "title": "RT @AdamHoltererer: Using OpenCode or Pi? Of the big three labs, only ChatGPT gives you your full pl...",
+      "summary": "RT @AdamHoltererer: Using OpenCode or Pi? Of the big three labs, only ChatGPT gives you your full plan\n\nGoogle's new allowance is a 30-day\u2026",
+      "content": "RT @AdamHoltererer: Using OpenCode or Pi? Of the big three labs, only ChatGPT gives you your full plan\n\nGoogle's new allowance is a 30-day\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-10T17:59:52Z",
+      "fetched_at": "2026-12-10T22:36:48.498877Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "265e442a658c99df",
+      "url": "https://x.com/steipete/status/2131085738183971255",
+      "title": "RT @edbayes: \ud83e\uddfc lots of simplifications in today's release across chatgpt/codex web and desktop inclu...",
+      "summary": "RT @edbayes: \ud83e\uddfc lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\u2026",
+      "content": "RT @edbayes: \ud83e\uddfc lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-10T17:56:48Z",
+      "fetched_at": "2026-12-10T22:36:48.498913Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fd6449d11eec7ffe",
+      "url": "https://x.com/GeminiApp/status/2131079672062673288",
+      "title": "RT @Android: Discover @WarbyParker's intelligent eyewear collection with Gemini built-in \ud83d\ude4c\n\nOrder yo...",
+      "summary": "RT @Android: Discover @WarbyParker's intelligent eyewear collection with Gemini built-in \ud83d\ude4c\n\nOrder your pair today and learn more about our\u2026",
+      "content": "RT @Android: Discover @WarbyParker's intelligent eyewear collection with Gemini built-in \ud83d\ude4c\n\nOrder your pair today and learn more about our\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-10T17:32:42Z",
+      "fetched_at": "2026-12-10T22:36:43.783844Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "de260754961dff8d",
+      "url": "https://x.com/GeminiApp/status/2131075655056195616",
+      "title": "RT @joshwoodward: Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single c...",
+      "summary": "RT @joshwoodward: Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, an\u2026",
+      "content": "RT @joshwoodward: Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, an\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-10T17:16:44Z",
+      "fetched_at": "2026-12-10T22:36:43.783878Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ee93cc5b6cae7ac5",
+      "url": "https://x.com/steipete/status/2131073927728492559",
+      "title": "RT @itspdfu: OS 27.3 RC finally fixes the issue where simply opening a past conversation in the Siri...",
+      "summary": "RT @itspdfu: OS 27.3 RC finally fixes the issue where simply opening a past conversation in the Siri app used one of your daily requests.\u2026",
+      "content": "RT @itspdfu: OS 27.3 RC finally fixes the issue where simply opening a past conversation in the Siri app used one of your daily requests.\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-10T17:09:52Z",
+      "fetched_at": "2026-12-10T22:36:48.498954Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f017e8c5ba43e5be",
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "title": "Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Plat...",
+      "summary": "Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS.\n\nhttps://t.co/mszNoSTRMi https://t.co/Y8OzOIV4nS",
+      "content": "Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS.\n\nhttps://t.co/mszNoSTRMi https://t.co/Y8OzOIV4nS",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-10T16:23:47Z",
+      "fetched_at": "2026-12-10T22:36:41.075796Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5e4e0723d3ef6abc",
+      "url": "https://x.com/dani_avila7/status/2128589436577325137",
+      "title": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a...",
+      "summary": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a problem that already has a fix somewhere on GitHub\n\nNEEDLE generates new queries about breaking news every hour. Epochal came first on 32 out of 35 days, which is pretty",
+      "content": "One thing I\u2019ve noticed when working with Claude Code is how much time it can spend trying to solve a problem that already has a fix somewhere on GitHub\n\nNEEDLE generates new queries about breaking news every hour. Epochal came first on 32 out of 35 days, which is pretty",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-03T20:37:23Z",
+      "fetched_at": "2026-12-05T22:13:29.125454Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "15c40b5fd6f5b0c8",
+      "url": "https://x.com/OpenAI/status/2128580034936087028",
+      "title": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI...",
+      "summary": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and",
+      "content": "The OpenAI Foundation is committing $100 million to Frontier for All to help nonprofits implement AI to benefit their communities.\n\nNonprofits can choose whichever AI tools best serve their work. OpenAI experts and engineers will work alongside them to support those choices and",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-03T20:00:02Z",
+      "fetched_at": "2026-12-05T22:13:33.631614Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7a583f702462a022",
+      "url": "https://x.com/dani_avila7/status/2128567822985146737",
+      "title": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harne...",
+      "summary": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harness to:\n\n- Identify code designed for older models\n- Review loop limits, subagents, and context management\n- Detect unnecessary workarounds and injected reminders\n- Identify https://t.co/YYPghKOamE",
+      "content": "New harness-audit command in Claude Code\n\nRun:\n/claude-api harness-audit\n\nIt audits your agent harness to:\n\n- Identify code designed for older models\n- Review loop limits, subagents, and context management\n- Detect unnecessary workarounds and injected reminders\n- Identify https://t.co/YYPghKOamE",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-03T19:11:30Z",
+      "fetched_at": "2026-12-05T22:13:29.125484Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "033b1e675e4a40ff",
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "title": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US...",
+      "summary": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+      "content": "Personal Finance in Claude has now rolled out in beta to 100% of Pro, Max, and Ultra users in the US.",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-03T18:17:51Z",
+      "fetched_at": "2026-12-05T22:13:30.249296Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "900c0400d189008c",
+      "url": "https://x.com/OpenAI/status/2128551052429635794",
+      "title": "Measuring alignment is difficult. We want to know whether models will behave as intended across far ...",
+      "summary": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.\n\nAt OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit",
+      "content": "Measuring alignment is difficult. We want to know whether models will behave as intended across far more situations than we can ever test.\n\nAt OpenAI, we combine evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial auditing to elicit",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-03T18:04:52Z",
+      "fetched_at": "2026-12-05T22:13:33.631674Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e85d79c36192a7f2",
+      "url": "https://x.com/steipete/status/2128530896605348290",
+      "title": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://...",
+      "summary": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
+      "content": "RT @NilsIRL: Tailscale v1.106.3, released today, adds support for post-quantum cryptography https://t.co/4zHcGhc3Oe",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-03T16:44:46Z",
+      "fetched_at": "2026-12-05T22:13:37.220924Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "226bea26c8b989e4",
+      "url": "https://x.com/steipete/status/2128527861959303619",
+      "title": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography...",
+      "summary": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography in its Secure Connections architecture\u2026",
+      "content": "RT @signalgaining: Very bad: Bluetooth Core 7.0 specification still uses elliptic-curve cryptography in its Secure Connections architecture\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-03T16:32:43Z",
+      "fetched_at": "2026-12-05T22:13:37.220946Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "639b17c6de3d83a5",
+      "url": "https://x.com/steipete/status/2128527693348208664",
+      "title": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
+      "summary": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
+      "content": "RT @openclaw: OpenClaw now supports PostgresDB for storage. \ud83e\udd9e+\ud83d\udc18=\ud83e\udef6 https://t.co/bI79ZjJ5Uq",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-03T16:32:02Z",
+      "fetched_at": "2026-12-05T22:13:37.220968Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f6ae702925ac23d7",
+      "url": "https://x.com/dani_avila7/status/2128514820924170308",
+      "title": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claud...",
+      "summary": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claude Code session\n\nHere\u2019s a simple explanation \ud83d\udc47 https://t.co/tNKasb3GmM",
+      "content": "A lot of people still don\u2019t know how to use claude -p or how it differs from running a regular Claude Code session\n\nHere\u2019s a simple explanation \ud83d\udc47 https://t.co/tNKasb3GmM",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-03T15:40:53Z",
+      "fetched_at": "2026-12-05T22:13:29.125513Z",
       "score": null,
       "score_reason": "",
       "tier": "",
