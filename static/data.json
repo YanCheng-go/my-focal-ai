@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-10T13:19:38.747715+00:00",
+  "exported_at": "2026-12-10T15:19:59.529959+00:00",
   "period_hours": 168,
-  "total": 203,
+  "total": 206,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -813,26 +813,6 @@
       "author": "dani_avila7",
       "published_at": "2026-12-03T15:40:53Z",
       "fetched_at": "2026-12-05T22:13:29.125513Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "dfb987927df0a1bd",
-      "url": "https://x.com/claudeai/status/2128507514912407674",
-      "title": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n...",
-      "summary": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
-      "content": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
-      "source_name": "@claudeai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "company"
-      ],
-      "author": "claudeai",
-      "published_at": "2026-12-03T15:11:51Z",
-      "fetched_at": "2026-12-05T22:13:30.249364Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -2643,6 +2623,88 @@
       "author": "steipete",
       "published_at": "2026-12-09T23:14:33Z",
       "fetched_at": "2026-12-10T09:18:58.550493Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "05c86dd2ff7d0f0c",
+      "url": "https://x.com/dani_avila7/status/2131045929625022965",
+      "title": "I'm giving Claude Duet access to review all my subscriptions through the subscription-reviewer chann...",
+      "summary": "I'm giving Claude Duet access to review all my subscriptions through the subscription-reviewer channel\n\nIts job isn't just to take inventory of my subscriptions, but to negotiate lower prices while keeping the same plans or even getting better ones\n\nI'll share what it manages to https://t.co/nnAJifOE6o",
+      "content": "I'm giving Claude Duet access to review all my subscriptions through the subscription-reviewer channel\n\nIts job isn't just to take inventory of my subscriptions, but to negotiate lower prices while keeping the same plans or even getting better ones\n\nI'll share what it manages to https://t.co/nnAJifOE6o",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-10T15:18:37Z",
+      "fetched_at": "2026-12-10T15:19:48.437197Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d1efeb61b3f210fa",
+      "url": "https://x.com/GeminiApp/status/2131045019280982273",
+      "title": "RT @Android: Intelligent eyewear is here \ud83d\ude0e\n\nDiscover @_GentleMonster_\u2019s intelligent eyewear collecti...",
+      "summary": "RT @Android: Intelligent eyewear is here \ud83d\ude0e\n\nDiscover @_GentleMonster_\u2019s intelligent eyewear collection with Gemini built-in. Order your pai\u2026",
+      "content": "RT @Android: Intelligent eyewear is here \ud83d\ude0e\n\nDiscover @_GentleMonster_\u2019s intelligent eyewear collection with Gemini built-in. Order your pai\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-10T15:15:00Z",
+      "fetched_at": "2026-12-10T15:19:52.336004Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ba8e50d302a319de",
+      "url": "https://x.com/simonw/status/2131033941788524745",
+      "title": "Another example of why agent transparency is so important: agents need to actively make what they're...",
+      "summary": "Another example of why agent transparency is so important: agents need to actively make what they're doing visible to their users, so we can spot things like searches that target a forgone conclusion",
+      "content": "Another example of why agent transparency is so important: agents need to actively make what they're doing visible to their users, so we can spot things like searches that target a forgone conclusion",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-10T14:30:59Z",
+      "fetched_at": "2026-12-10T15:19:47.171662Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dfb987927df0a1bd",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
+      "title": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n...",
+      "summary": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
+      "content": "Claude is now on Apple Watch. Start a voice conversation from your wrist, or continue a recent one.\n\nAvailable on all plans. Update the Claude app on your iPhone to get started. https://t.co/Uvxg5eFn0J",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-03T15:11:51Z",
+      "fetched_at": "2026-12-05T22:13:30.249364Z",
       "score": null,
       "score_reason": "",
       "tier": "",
