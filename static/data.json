@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-16T11:32:43.346364+00:00",
+  "exported_at": "2026-12-16T14:15:24.468503+00:00",
   "period_hours": 168,
-  "total": 2504,
+  "total": 2499,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -14183,26 +14183,6 @@
       "author": "The Pragmatic Engineer",
       "published_at": "2026-12-09T15:30:38Z",
       "fetched_at": "2026-12-11T05:53:22.250834Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "939bd9ed144a7981",
-      "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
-      "title": "AFK Engineering (Part 1): From Terminal to Remote Agents \u2014 Ivan Leo, Google DeepMind",
-      "summary": "Repeatedly pasting context into a coding agent is work you can turn into a system. Ivan Leo demonstrates an Antigravity workflow built around raw context, clear definitions of good work and reusable tools. He shows how skills, command line interfaces, browser access and recurring retrospectives help agents handle everyday tasks, while keeping human judgment focused on goals, verification and improving the process.\n\nSpeaker info:\n- https://ivanleo.com/\n- https://github.com/ivanleomk\n- https://antigravity.google/\n\nTimestamps:\n0:00 - Introduction to AFK Engineering\n1:34 - Ivan Leo and the agent workflow\n4:24 - Invest in process and reusable tools\n5:53 - Antigravity app, CLI and shared state\n8:04 - Local and remote projects\n10:09 - Daily automations\n11:39 - Give agents context and clear goals\n14:05 - Build tools around existing APIs\n16:27 - A writing skill from real examples\n17:56 - Find blockers and automate checks\n20:36 - Grow scripts into reusable tooling\n22:36 - Verify the slide conversion workflow\n24:06 - Browser extension demo\n26:29 - Where to start this week",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-09T14:00:10Z",
-      "fetched_at": "2026-12-11T05:53:22.172688Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -50536,86 +50516,6 @@
       "author": "JeHwan Ryu, Minsu Lee, Byoung-Tak Zhang",
       "published_at": "2026-12-11T05:00:00Z",
       "fetched_at": "2026-12-11T05:53:22.572013Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ad466d395aac5f4b",
-      "url": "https://x.com/steipete/status/2130641050289184913",
-      "title": "RT @_weidai: Back in February, I remember wrestling with openclaw using the (then frontier) GPT-5.2 ...",
-      "summary": "RT @_weidai: Back in February, I remember wrestling with openclaw using the (then frontier) GPT-5.2 / 5.3-codex and it struggled.\n\nNow I'm\u2026",
-      "content": "RT @_weidai: Back in February, I remember wrestling with openclaw using the (then frontier) GPT-5.2 / 5.3-codex and it struggled.\n\nNow I'm\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-09T12:29:46Z",
-      "fetched_at": "2026-12-09T12:59:08.812717Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c0511f3c6e89a247",
-      "url": "https://x.com/steipete/status/2130640432988389590",
-      "title": "RT @Afinetheorem: The political economy of aging societies: very high paying factory in empty flatla...",
-      "summary": "RT @Afinetheorem: The political economy of aging societies: very high paying factory in empty flatland making the world's most important pr\u2026",
-      "content": "RT @Afinetheorem: The political economy of aging societies: very high paying factory in empty flatland making the world's most important pr\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-09T12:27:19Z",
-      "fetched_at": "2026-12-09T12:59:08.812795Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d13e40feebddc97a",
-      "url": "https://x.com/steipete/status/2130634582626386401",
-      "title": "RT @cloudbring: @nikitabier @foil @alain Wait, you're selling the both disease and the cure.",
-      "summary": "RT @cloudbring: @nikitabier @foil @alain Wait, you're selling the both disease and the cure.",
-      "content": "RT @cloudbring: @nikitabier @foil @alain Wait, you're selling the both disease and the cure.",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-09T12:04:04Z",
-      "fetched_at": "2026-12-09T12:59:08.812833Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "b3f20085c1276be7",
-      "url": "https://x.com/steipete/status/2130629867167486412",
-      "title": "RT @kevinnbass: The money pouring into Congress from Anthropic is unprecedented. https://t.co/qts0UJ...",
-      "summary": "RT @kevinnbass: The money pouring into Congress from Anthropic is unprecedented. https://t.co/qts0UJwDNc",
-      "content": "RT @kevinnbass: The money pouring into Congress from Anthropic is unprecedented. https://t.co/qts0UJwDNc",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-09T11:45:20Z",
-      "fetched_at": "2026-12-09T12:59:08.812859Z",
       "score": null,
       "score_reason": "",
       "tier": "",
