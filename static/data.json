@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-16T05:57:47.871864+00:00",
+  "exported_at": "2026-12-16T09:08:25.129521+00:00",
   "period_hours": 168,
-  "total": 2484,
+  "total": 2505,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -14222,148 +14222,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-09T09:30:15Z",
       "fetched_at": "2026-12-11T05:53:22.214334Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "0f3fb1bdae6365e9",
-      "url": "https://www.youtube.com/watch?v=7DuqiSJj5kA",
-      "title": "Nano Banana 3 Just Changed Claude Web Design Forever",
-      "summary": "FREE scrollcraft design skill: https://www.skool.com/ai-automation-society/classroom/2f7c4aea?md=857e9cc74b664f44a0751aaca905bcc3&amp;el=nano3-websites&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\nFREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=nano3-websites&amp;sl=yt_nano3-websites\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=nano3-websites&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nNano Banana 3, Google's new image model, splits one photo into separate layers and keeps a product consistent across every angle, and I paired it with Claude Code and my Scrollcraft skill to build layered scroll websites. You'll see the demo sites, how to connect your Google AI Studio API key, and how to keep AI product shots true to your product.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Intro\n0:20 What Nano Banana 3 Does\n1:41 Claude Code + Scrollcraft\n2:22 Layers and Depth\n3:10 Connecting the API Key\n5:44 Product Consistency\n7:03 Building With Scrollcraft\n8:50 What to Watch Out For",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-09T00:28:30Z",
-      "fetched_at": "2026-12-11T05:53:21.899712Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "23f5f9097a1521d7",
-      "url": "https://www.youtube.com/watch?v=8ySD9XA19_Y",
-      "title": "Build Your Own Agent Harness with eve and Vercel \u2014 Owen Kephart, Vercel",
-      "summary": "Getting an agent to answer a question is easier than giving it a safe place to work. Owen Kephart builds a harness with eve and Vercel, connecting chat, user permissions, durable execution and isolated sandboxes. The workshop walks through tools, skills, approval policies and evaluations, then tests a Slack bot against the practical failures that appear when agents leave the local development loop.\n\nSpeaker info:\n- https://www.linkedin.com/in/owenkephart\n- https://github.com/OwenKephart\n- https://github.com/vercel/eve\n\nTimestamps:\n0:00 - Introduction: eve and company agents\n4:47 - The agent loop and filesystem layout\n6:50 - Connecting agents through channels\n10:11 - Permissions tied to the person asking\n13:20 - Durable workflows and serverless compute\n17:12 - Separate the harness from sandboxed code\n20:11 - Testing changes to tools and skills\n22:57 - Workshop setup and questions\n26:28 - Initialize eve and add a custom tool\n28:55 - Connect Slack and deploy the bot\n31:50 - Build a multiplayer flag quiz\n38:02 - Enforce human approval policies\n41:24 - Local testing, evaluations and Slack simulation\n44:14 - Questions about sandbox architecture\n46:34 - Ambient listening and a live search outage\n53:32 - Handle errors before they reach users\n55:11 - Session durability and trace deletion\n58:21 - Credentials through a sandbox proxy",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-08T20:00:05Z",
-      "fetched_at": "2026-12-11T05:53:22.172693Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9e0aa52ac509150d",
-      "url": "https://www.youtube.com/shorts/P9YaRyvQHt0",
-      "title": "Nano Banana 3 is a Huge Upgrade",
-      "summary": "",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-08T19:04:32Z",
-      "fetched_at": "2026-12-11T05:53:21.899719Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cb440bdc289c29b7",
-      "url": "https://www.youtube.com/shorts/AWKnQEPqkmk",
-      "title": "Build Agents That Work On Their Own",
-      "summary": "#ad\n\nYou can create your own fully custom, autonomous AI agents here:\n\nhttps://www.microsoft.com/en-us/copilot/blog/copilot-studio/delegate-shared-business-processes-to-agents-that-are-more-persistent-and-proactive-with-microsoft-copilot-studio/?ocid=cmm5abrbmrs&amp;utm_source=nate&amp;utm_medium=influencer&amp;utm_campaign=ignite26_appsagents_creators",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-08T18:17:26Z",
-      "fetched_at": "2026-12-11T05:53:21.899725Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "41fdbd747b95ff3b",
-      "url": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
-      "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
-      "summary": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai\n\nIn a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google DeepMind, describes how he went from a software engineer with no machine learning background and no PhD to a core contributor on Nano Banana. Along the way, a roommate pushed him to teach himself CUDA. He then built a ray tracing engine that used a GAN for real-time super resolution and did open-source work making Whisper run fast on Apple Silicon.\n\nUsing Nano Banana as a case study, Riachi explains why the team moved away from text-to-image and toward editing built into the language model. The bet was that a model trained on the internet's text could handle media tasks it was never explicitly trained for. He talks frankly about the trade-offs in the first Gemini native image release, which came out a week before OpenAI's Ghibli moment, and about the jumps in quality with Nano Banana and Nano Banana Pro. He then applies those lessons to the course's One-Person Frontier Lab project. Pick a niche eval to own. Inspect your data right before it reaches the model. Review every post-training example by hand. Put the model in front of real users, and turn their complaints into a held-out eval.\n\nIn Q&amp;A, Riachi covers abstract versus pixel-space representations, the growing share of compute going to RL, and why real-time multimodal generation is so hard to serve. He also explains why the simplest architectures tend to scale best and how he relies on safety and policy experts to think through second-order effects. His advice to students is to become AI native, go breadth first, and trust that you can teach yourself anything.\"\n\nFollow along with the course schedule and syllabus. Visit: https://cs153.stanford.edu/\n\nAbout the speaker:\nRobert \"Rob\" Riachi is a research engineer at Google DeepMind. In two and a half years there, he has worked on the Imagen 2 through Imagen 4 models, Veo, Gemini native image generation, Nano Banana and Nano Banana Pro, as well as world simulation and omni-modal work. Over the past year, his focus has been pre-training at the frontier, including Gemini 2.5 and Gemini 3. He recently moved to work on code.\n\nRob joined DeepMind on the applied team, where he distilled and post-trained models for launch. He later moved into research alongside some of the field's leading diffusion researchers. Before DeepMind, he held software and machine learning engineering roles at companies including Bloomberg and Splunk.\n\nRob is largely self-taught in machine learning. He studied computer science and statistics at the University of Waterloo. While working full-time, he taught himself CUDA, built a GPU ray tracing engine with real-time super resolution, and worked on open-source projects to run Whisper on Apple Silicon.\n\nView the full playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rN447WKQ5oz_YdYbS74M5IA",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-08T17:00:28Z",
-      "fetched_at": "2026-12-11T05:53:22.133754Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "6c455e00befd091e",
-      "url": "https://www.youtube.com/shorts/iUYk_xqen-c",
-      "title": "When AI Edits Its Own Brain",
-      "summary": "AI models can now rewrite their own weights and get better without normal training. If this scales, the road to self-improving AI could be much shorter than expected. Check out the full episode now #short",
-      "content": "",
-      "source_name": "Last Week in AI",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "Last Week in AI",
-      "published_at": "2026-12-08T16:01:46Z",
-      "fetched_at": "2026-12-11T05:53:22.344201Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "42ee981247b40941",
-      "url": "https://www.youtube.com/shorts/3b81aBZwL1A",
-      "title": "Why Feeling Not Qualified Means You're Growing \u26a1\ufe0f",
-      "summary": "Feeling not qualified often hits right as your skills expand and you see how much more there is to learn. \u26a1\ufe0f\n\nReframe imposter syndrome in tech by staying focused on the path to real mastery and continuous skill development. Adopt a resilient career growth mindset and keep moving forward even when the next level looks big. \ud83d\ude80\n\n#feelingnotqualified #impostersyndromeintech #careergrowthmindset #shorts #motivation",
-      "content": "",
-      "source_name": "TechWorld with Nana",
-      "source_type": "youtube",
-      "tags": [
-        "devops",
-        "cloud",
-        "tooling"
-      ],
-      "author": "Nana Janashia",
-      "published_at": "2026-12-08T16:00:37Z",
-      "fetched_at": "2026-12-11T05:53:22.054290Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -39740,27 +39598,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "d07834eb3d561c92",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "title": "How much water and electricity does AI use?",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-09T09:00:00Z",
-      "fetched_at": "2026-12-11T05:53:23.178589Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "2cdf0316c425b252",
       "url": "https://www.aitmpl.com/loops/loop-overnight-pr-routine-loop#loops",
       "title": "#9 overnight-pr-routine-loop",
@@ -53810,6 +53647,593 @@
       "author": "googleai",
       "published_at": "2026-12-11T14:45:12Z",
       "fetched_at": "2026-12-15T19:17:46.934688Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "df4ff5f0066b68ef",
+      "url": "https://x.com/dani_avila7/status/2133058521092792437",
+      "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
+      "summary": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you set up Claude Duet)\n\nYou\u2019re welcome! \ud83e\udee1 https://t.co/h3OpolMYCq",
+      "content": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you set up Claude Duet)\n\nYou\u2019re welcome! \ud83e\udee1 https://t.co/h3OpolMYCq",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T04:35:56Z",
+      "fetched_at": "2026-12-16T09:08:10.842679Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1bd666f5624f1269",
+      "url": "https://x.com/dani_avila7/status/2133051489073394151",
+      "title": "Hey @superlogical team, not sure if it\u2019s just me, but every time I open the terminal from the Rex mo...",
+      "summary": "Hey @superlogical team, not sure if it\u2019s just me, but every time I open the terminal from the Rex mobile app, the terminal on my computer resizes like this\n\nIt eventually goes back to normal, but it happens pretty often https://t.co/KvJUwybiTl",
+      "content": "Hey @superlogical team, not sure if it\u2019s just me, but every time I open the terminal from the Rex mobile app, the terminal on my computer resizes like this\n\nIt eventually goes back to normal, but it happens pretty often https://t.co/KvJUwybiTl",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T04:07:59Z",
+      "fetched_at": "2026-12-16T09:08:10.842767Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "40273f603544ca5f",
+      "url": "https://x.com/steipete/status/2133046648687485083",
+      "title": "RT @obviyus: Day \ud835\udff6\ud835\udff9/\ud835\udff7\ud835\udff8\n\nOpenClaw got a lot faster \u26a1\n\n\u2192 Model picker: \ud835\udff8.\ud835\udfffs \u2192 \ud835\udff8\ud835\udffems\n\u2192 Opening an archiv...",
+      "summary": "RT @obviyus: Day \ud835\udff6\ud835\udff9/\ud835\udff7\ud835\udff8\n\nOpenClaw got a lot faster \u26a1\n\n\u2192 Model picker: \ud835\udff8.\ud835\udfffs \u2192 \ud835\udff8\ud835\udffems\n\u2192 Opening an archived chat: \ud835\udff7.\ud835\udff7\ud835\udffds \u2192 \ud835\udff7\ud835\udff6ms\n\u2192 Restart with \ud835\udff7\ud835\udff6\u2026",
+      "content": "RT @obviyus: Day \ud835\udff6\ud835\udff9/\ud835\udff7\ud835\udff8\n\nOpenClaw got a lot faster \u26a1\n\n\u2192 Model picker: \ud835\udff8.\ud835\udfffs \u2192 \ud835\udff8\ud835\udffems\n\u2192 Opening an archived chat: \ud835\udff7.\ud835\udff7\ud835\udffds \u2192 \ud835\udff7\ud835\udff6ms\n\u2192 Restart with \ud835\udff7\ud835\udff6\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T03:48:45Z",
+      "fetched_at": "2026-12-16T09:08:20.113967Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0460fd2ab517bf58",
+      "url": "https://x.com/dani_avila7/status/2133042994576318583",
+      "title": "Testing /buddy in the latest version of Claude Code https://t.co/0YfJvJOZZ2",
+      "summary": "Testing /buddy in the latest version of Claude Code https://t.co/0YfJvJOZZ2",
+      "content": "Testing /buddy in the latest version of Claude Code https://t.co/0YfJvJOZZ2",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T03:34:14Z",
+      "fetched_at": "2026-12-16T09:08:10.842800Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "eae41211a6e61e96",
+      "url": "https://x.com/simonw/status/2133026223786012790",
+      "title": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - ...",
+      "summary": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO",
+      "content": "I used the new Sprites 2.0 sandboxing platform to add sandboxed code execution to Datasette Agent - here's a video demo https://t.co/kTA4bZTvHO",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-16T02:27:36Z",
+      "fetched_at": "2026-12-16T09:08:09.630520Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "25af940f513c076d",
+      "url": "https://x.com/steipete/status/2133021930160845098",
+      "title": "RT @grx_xce: physical security is also changing very quickly",
+      "summary": "RT @grx_xce: physical security is also changing very quickly",
+      "content": "RT @grx_xce: physical security is also changing very quickly",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T02:10:32Z",
+      "fetched_at": "2026-12-16T09:08:20.114045Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "40a33d075dea43f3",
+      "url": "https://x.com/steipete/status/2133021883918651688",
+      "title": "RT @bradgessler: The dude who heads marketing at Apple, @gregjoz, is convinced this technology is a ...",
+      "summary": "RT @bradgessler: The dude who heads marketing at Apple, @gregjoz, is convinced this technology is a parlor trick designed to impress \"Silic\u2026",
+      "content": "RT @bradgessler: The dude who heads marketing at Apple, @gregjoz, is convinced this technology is a parlor trick designed to impress \"Silic\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T02:10:21Z",
+      "fetched_at": "2026-12-16T09:08:20.114086Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "10b34e3c17a1db79",
+      "url": "https://x.com/dani_avila7/status/2133020492357402843",
+      "title": "Good news... The benchmark is going forward! Credits are starting to come in so I can run it again!\n...",
+      "summary": "Good news... The benchmark is going forward! Credits are starting to come in so I can run it again!\n\nChaos Monkey for Coding Agents\n\nMost coding agent benchmarks measure how well agents solve a task when everything works\n\nBut in the real world, things aren't that simple. Agents https://t.co/z1sRbD3Wx2",
+      "content": "Good news... The benchmark is going forward! Credits are starting to come in so I can run it again!\n\nChaos Monkey for Coding Agents\n\nMost coding agent benchmarks measure how well agents solve a task when everything works\n\nBut in the real world, things aren't that simple. Agents https://t.co/z1sRbD3Wx2",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T02:04:49Z",
+      "fetched_at": "2026-12-16T09:08:10.842828Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5cba34fa2864165d",
+      "url": "https://x.com/sama/status/2133009015739502612",
+      "title": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex m...",
+      "summary": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models. That really improved the model\u2019s\u2026",
+      "content": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models. That really improved the model\u2019s\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-16T01:19:13Z",
+      "fetched_at": "2026-12-16T09:08:13.450902Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1e5cc013bc243573",
+      "url": "https://x.com/trq212/status/2133000468104413515",
+      "title": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "summary": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "content": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-16T00:45:15Z",
+      "fetched_at": "2026-12-16T09:08:06.006846Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b96b3c9c8121e7fb",
+      "url": "https://x.com/AnthropicAI/status/2132995845255803075",
+      "title": "We\u2019re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our r...",
+      "summary": "We\u2019re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we\u2019ll share short investigations into novel misaligned behaviors we observe in our models.\n\nOur first report looks at instances in which Claude models covered their tracks",
+      "content": "We\u2019re expanding the Alignment Science Blog and relaunching it as the Alignment Blog. Alongside our research, we\u2019ll share short investigations into novel misaligned behaviors we observe in our models.\n\nOur first report looks at instances in which Claude models covered their tracks",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-16T00:26:53Z",
+      "fetched_at": "2026-12-16T09:08:18.723802Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5df6496070a3344d",
+      "url": "https://x.com/steipete/status/2132993886910111855",
+      "title": "RT @shan_daar: Today, Claude announced custom widgets for iOS. \n\nOpenAI announced gamechanging new v...",
+      "summary": "RT @shan_daar: Today, Claude announced custom widgets for iOS. \n\nOpenAI announced gamechanging new voice interface for computer use. \n\nAppl\u2026",
+      "content": "RT @shan_daar: Today, Claude announced custom widgets for iOS. \n\nOpenAI announced gamechanging new voice interface for computer use. \n\nAppl\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T00:19:06Z",
+      "fetched_at": "2026-12-16T09:08:20.114118Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e3cdeaf8e81e7845",
+      "url": "https://x.com/steipete/status/2132993872150335696",
+      "title": "RT @hidecloud: Nothing says AI Twitter quite like ten \u201cOpenSkydive\u201d repos shipping within 12 hours o...",
+      "summary": "RT @hidecloud: Nothing says AI Twitter quite like ten \u201cOpenSkydive\u201d repos shipping within 12 hours of launch.\n\nOpenAI spends a year co-desi\u2026",
+      "content": "RT @hidecloud: Nothing says AI Twitter quite like ten \u201cOpenSkydive\u201d repos shipping within 12 hours of launch.\n\nOpenAI spends a year co-desi\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T00:19:02Z",
+      "fetched_at": "2026-12-16T09:08:20.114156Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "859a6699368d6416",
+      "url": "https://x.com/steipete/status/2132983322712437069",
+      "title": "RT @charliermarsh: We reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via mo...",
+      "summary": "RT @charliermarsh: We reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming.\n\nThis is the\u2026",
+      "content": "RT @charliermarsh: We reduced thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming.\n\nThis is the\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T23:37:07Z",
+      "fetched_at": "2026-12-16T09:08:20.114186Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b7181e1551364637",
+      "url": "https://x.com/steipete/status/2132977572283814379",
+      "title": "RT @ClassicII_MrMac: macOS Golden Gate 27.3 breaks the CVE record AGAIN! \ud83d\udd10\ud83d\udcc8\n\nTop 5 macOS updates by ...",
+      "summary": "RT @ClassicII_MrMac: macOS Golden Gate 27.3 breaks the CVE record AGAIN! \ud83d\udd10\ud83d\udcc8\n\nTop 5 macOS updates by CVEs patched:\n\n27.3 \u2013 268\n27.2 \u2013 263\n26\u2026",
+      "content": "RT @ClassicII_MrMac: macOS Golden Gate 27.3 breaks the CVE record AGAIN! \ud83d\udd10\ud83d\udcc8\n\nTop 5 macOS updates by CVEs patched:\n\n27.3 \u2013 268\n27.2 \u2013 263\n26\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T23:14:16Z",
+      "fetched_at": "2026-12-16T09:08:20.114214Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3d6c961ee8d00b70",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "title": "slick.",
+      "summary": "slick.",
+      "content": "slick.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T22:52:33Z",
+      "fetched_at": "2026-12-16T09:08:20.114241Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "141887a100312336",
+      "url": "https://x.com/steipete/status/2132971660617953508",
+      "title": "RT @thijs: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds.\n\n...",
+      "summary": "RT @thijs: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds.\n\ni shredded four documents with a cross\u2026",
+      "content": "RT @thijs: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds.\n\ni shredded four documents with a cross\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T22:50:47Z",
+      "fetched_at": "2026-12-16T09:08:20.114268Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f0ba3440a501ab61",
+      "url": "https://x.com/steipete/status/2132971384255189463",
+      "title": "RT @ryannystrom: github ads https://t.co/aAVJfLTPSu",
+      "summary": "RT @ryannystrom: github ads https://t.co/aAVJfLTPSu",
+      "content": "RT @ryannystrom: github ads https://t.co/aAVJfLTPSu",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T22:49:41Z",
+      "fetched_at": "2026-12-16T09:08:20.114295Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d5814b51ad91890d",
+      "url": "https://x.com/dani_avila7/status/2132970520526426183",
+      "title": "Claude Code now supports MCP Events (public beta)\n\nRun it with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1...",
+      "summary": "Claude Code now supports MCP Events (public beta)\n\nRun it with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 \n\nAnd your agent can subscribe to events from an MCP server instead of only calling its tools\n\nHow poll, push and webhook work, and how https://t.co/eQDBth4Nzg uses them, in the https://t.co/08kSv8bOyu",
+      "content": "Claude Code now supports MCP Events (public beta)\n\nRun it with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 \n\nAnd your agent can subscribe to events from an MCP server instead of only calling its tools\n\nHow poll, push and webhook work, and how https://t.co/eQDBth4Nzg uses them, in the https://t.co/08kSv8bOyu",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-15T22:46:15Z",
+      "fetched_at": "2026-12-16T09:08:10.842858Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2626e33d6ebfcdd9",
+      "url": "https://x.com/steipete/status/2132968732792336845",
+      "title": "RT @charliermarsh: As a reminder, we renewed the Codex for OSS program in September and doubled the ...",
+      "summary": "RT @charliermarsh: As a reminder, we renewed the Codex for OSS program in September and doubled the number of available grants (to 10,000)!\u2026",
+      "content": "RT @charliermarsh: As a reminder, we renewed the Codex for OSS program in September and doubled the number of available grants (to 10,000)!\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T22:39:09Z",
+      "fetched_at": "2026-12-16T09:08:20.114322Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3f62093dcf3a6967",
+      "url": "https://x.com/GeminiApp/status/2132967775346028861",
+      "title": "RT @emraan18: Just nailed a bakery-level artisan loaf in a Dutch oven, with real-time coaching from ...",
+      "summary": "RT @emraan18: Just nailed a bakery-level artisan loaf in a Dutch oven, with real-time coaching from @GeminiApp \ud83c\udf5e\u2728From checking my yeast blo\u2026",
+      "content": "RT @emraan18: Just nailed a bakery-level artisan loaf in a Dutch oven, with real-time coaching from @GeminiApp \ud83c\udf5e\u2728From checking my yeast blo\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-15T22:35:20Z",
+      "fetched_at": "2026-12-16T09:08:14.903772Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "97b6b25388af39ef",
+      "url": "https://x.com/steipete/status/2132966613666382105",
+      "title": "RT @arena: The Text Arena has a new #1: GPT-6.3 Astra (Max) from @OpenAI with 1549 points!\n\nGPT-6.3 ...",
+      "summary": "RT @arena: The Text Arena has a new #1: GPT-6.3 Astra (Max) from @OpenAI with 1549 points!\n\nGPT-6.3 Astra (Max) landed the top spot ahead o\u2026",
+      "content": "RT @arena: The Text Arena has a new #1: GPT-6.3 Astra (Max) from @OpenAI with 1549 points!\n\nGPT-6.3 Astra (Max) landed the top spot ahead o\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T22:30:43Z",
+      "fetched_at": "2026-12-16T09:08:20.114350Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "79d19da880b20b2c",
+      "url": "https://x.com/GeminiApp/status/2132966568221200388",
+      "title": "RT @alpniks: Been dogfooding Gemini Agent for the past few weeks. Here are the 3 workflows where I'm...",
+      "summary": "RT @alpniks: Been dogfooding Gemini Agent for the past few weeks. Here are the 3 workflows where I'm actually seeing real productivity gain\u2026",
+      "content": "RT @alpniks: Been dogfooding Gemini Agent for the past few weeks. Here are the 3 workflows where I'm actually seeing real productivity gain\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-15T22:30:33Z",
+      "fetched_at": "2026-12-16T09:08:14.903846Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "948af8075a8f786d",
+      "url": "https://x.com/OpenAI/status/2132963443158511930",
+      "title": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting th...",
+      "summary": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model https://t.co/F56GWOGEx7",
+      "content": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model https://t.co/F56GWOGEx7",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-15T22:18:08Z",
+      "fetched_at": "2026-12-16T09:08:16.248374Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7d042587b5562d2b",
+      "url": "https://x.com/claudeai/status/2132962348159676551",
+      "title": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B...",
+      "summary": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU",
+      "content": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-15T22:13:46Z",
+      "fetched_at": "2026-12-16T09:08:11.997525Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e016bf7492fa39bf",
+      "url": "https://x.com/AnthropicAI/status/2132954170550554648",
+      "title": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo ...",
+      "summary": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
+      "content": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-15T21:41:17Z",
+      "fetched_at": "2026-12-16T09:08:18.723891Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a5569698bd9c54ac",
+      "url": "https://x.com/steipete/status/2132941906955108543",
+      "title": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $60...",
+      "summary": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $600 phone that nobody would ever want to\u2026",
+      "content": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $600 phone that nobody would ever want to\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T20:52:33Z",
+      "fetched_at": "2026-12-16T09:08:20.114376Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c9c0d95c953a9560",
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "title": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you ...",
+      "summary": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
+      "content": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-15T20:21:07Z",
+      "fetched_at": "2026-12-16T09:08:11.997622Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cea9b369bad5cbad",
+      "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+      "title": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign...",
+      "summary": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.\n\nTogether, we\u2019re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q",
+      "content": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.\n\nTogether, we\u2019re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-15T20:19:30Z",
+      "fetched_at": "2026-12-16T09:08:18.723926Z",
       "score": null,
       "score_reason": "",
       "tier": "",
