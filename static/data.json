@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-17T10:34:04.550973+00:00",
+  "exported_at": "2026-12-17T12:34:32.484490+00:00",
   "period_hours": 168,
-  "total": 3004,
+  "total": 3002,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -12410,25 +12410,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-10T14:00:23Z",
       "fetched_at": "2026-12-11T05:53:22.172670Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4bfa8fe54fd0229d",
-      "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
-      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
-      "summary": "Learn more about What is AgentOps here \u2192 https://ibm.biz/~meTcFaOYo\n\nAI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop escalation.\n\n 00:00 \u2013 See What Happens When an AI Agent Call Times Out\n 00:39 \u2013 Understand Why AI Agents Need Reliable Systems\n 00:57 \u2013 Build Fault Tolerance Around Agent Failures\n 01:22 \u2013 Recover Interrupted AI Agent Workflows\n 01:53 \u2013 Isolate AI Agent Workloads and Shared Resources\n 02:40 \u2013 Connect Fault Tolerance, Recovery & Resiliency\n 03:04 \u2013 Turn System Resiliency into Availability\n 03:19 \u2013 Apply Proven Reliability Patterns to AI Agents\n 04:20 \u2013 Trace AI Agent Actions Before Recovery\n 04:37 \u2013 Stop and Escalate High-Risk Agent Actions\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~E967Y7JDW\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagents #agenticai #aiobservability #aiengineering \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-10T12:00:00Z",
-      "fetched_at": "2026-12-11T05:53:22.214328Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -39675,27 +39656,6 @@
       "author": "",
       "published_at": "2026-12-10T13:59:25Z",
       "fetched_at": "2026-12-11T05:53:23.590929Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "262bf506e3e1dae9",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "title": "Additional privacy information for Australian users",
-      "summary": "Learn what personal information OpenAI\u2019s computer programs may use to manage accounts and personalise services for Australian users.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T12:00:00Z",
-      "fetched_at": "2026-12-11T05:53:23.178558Z",
       "score": null,
       "score_reason": "",
       "tier": "",
