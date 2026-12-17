@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-17T05:54:19.942047+00:00",
+  "exported_at": "2026-12-17T10:34:04.550973+00:00",
   "period_hours": 168,
-  "total": 2998,
+  "total": 3004,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -12429,168 +12429,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-10T12:00:00Z",
       "fetched_at": "2026-12-11T05:53:22.214328Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d6ff1331cac1c5d1",
-      "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
-      "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
-      "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by normalizing rewards within a group of samples for the same prompt.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. \n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 10, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#ReinforcementLearning #DeepLearning #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-09T21:00:24Z",
-      "fetched_at": "2026-12-11T05:53:22.133743Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "729410375a5e2213",
-      "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
-      "title": "AFK Engineering (Part 3): Gemini Audio & Live API \u2014 Thor Schaeff, Google DeepMind",
-      "summary": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control.\n\nSpeaker info:\n- https://thorweb.dev/\n- https://github.com/thorwebdev\n- https://github.com/google-gemini/gemini-live-api-examples\n\nTimestamps:\n0:00 - Gemini audio and multimodal agents\n3:25 - Smart transcription\n6:19 - Add voice input to managed agents\n7:21 - Speech generation\n9:47 - Design and test a custom voice\n13:43 - Extend managed agents with audio skills\n16:31 - Gemini Live and background reasoning\n20:57 - Live voice, video and multilingual demo\n24:26 - Connect Live API to remote agent tools\n27:06 - Live jukebox and Lyria music generation\n31:20 - Questions: live applications and access\n36:09 - Native audio versus cascaded voice pipelines\n39:46 - Closing takeaways",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-09T20:00:20Z",
-      "fetched_at": "2026-12-11T05:53:22.172677Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "376c6d35e6f3da12",
-      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
-      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh \n\nIs your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your long-term interests. She surveys the roles AI can play, from concept explainer and practice-question generator to grader and accessibility aid, and argues that good AI use should make you work harder and struggle more, like a good personal trainer. She then introduces learning science concepts, including Bloom's Taxonomy, transfer, productive struggle, and expectation failure, and shows how to prompt AI to challenge you. The lecture closes with keeping an AI dependency log, defining your own no-delegation zones, preserving your voice, and the disclosure norms that keep communities honest about AI use.\n\nKey questions answered in this lecture:\nQ: How should you use AI to maximize your learning?\nA: Bailey's guideline is that AI use should make you spend more time on a task, work harder, and struggle more than you would have otherwise. She compares it to physical fitness, where a good personal trainer pushes you to do more, not less.\n\nQ: What is Bloom's Taxonomy and why does it matter when using AI to study?\nA: Bloom's Taxonomy ranks mastery from remember, understand, and apply up to analyze, evaluate, and create. Bailey warns that reading a provided solution is the understand level, not the apply level, so AI-generated practice exams can keep you from the deeper thinking that building your own practice exam requires.\n\nQ: What is productive struggle?\nA: It is time spent wrestling with a concept that feels wasted but is a necessary part of learning. Bailey says to be mindful that AI does not circumvent it, because repeated effort is when connections between neurons form.\n\nQ: What is expectation failure and how can AI help create it?\nA: Expectation failure is the jolt of confidently expecting one answer and finding out you were wrong, which primes the brain to absorb new information. Bailey suggests prompting AI to ask questions you are likely to get wrong, then working out where your reasoning went off track.\n\nQ: What is an AI dependency log?\nA: It is a lightweight record of the tasks you use AI for, reviewed periodically to ask which skills may be atrophying, which new skills are not developing, and which Bloom's levels you are not reaching. Bailey notes that the same AI use carries different risk for a novice than for an expert.\n\nQ: How should you disclose your use of AI?\nA: Bailey recommends being specific, like a nutrition label: name the model and version, describe the nature of the use, note ethical considerations, affirm your responsibility as the author, and state the steps you took to review the work.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded November 17, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AI #Learning #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-09T18:00:18Z",
-      "fetched_at": "2026-12-11T05:53:22.133749Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4755afe528ee8d02",
-      "url": "https://www.youtube.com/shorts/epWzsTTrEBQ",
-      "title": "Claude's New Rules of How to ACTUALLY Prompt it",
-      "summary": "",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-09T17:29:42Z",
-      "fetched_at": "2026-12-11T05:53:21.899684Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c7f01861f7210d46",
-      "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
-      "title": "Claude Just Released the New Rules of How to Prompt it",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=unhobbling-agent-harnesses&amp;sl=yt_unhobbling-agent-harnesses\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=unhobbling-agent-harnesses&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=unhobbling-agent-harnesses&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nClaude's new blog post on agent harness anti-patterns shows how extra structure like verification rituals, forced sub-agents, and all-caps rules can make Claude up to 89% more expensive. I walk through each one, run the free prompt audit on my own Claude Code setup, and cover what I'm changing.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Intro\n0:30 Getting Out of Claude's Way\n2:05 Verification Rituals\n3:55 Review Steps and Fixed Paths\n6:17 Running the Prompt Audit\n8:14 Forced Sub-Agents\n9:08 Token and Time Budgets\n10:44 Overall Guidance\n13:08 Final Thoughts",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-09T17:03:00Z",
-      "fetched_at": "2026-12-11T05:53:21.899693Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "88aced6ea212e14f",
-      "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
-      "title": "AFK Engineering (Part 2): Gemini Managed Agents \u2014 Philipp Schmid, Google DeepMind",
-      "summary": "A remote coding agent needs tools, persistent state and credentials it can use without exposing their values. Philipp Schmid builds a GitHub pull request reviewer with Gemini Managed Agents, reusable skills and remote MCP. The workshop walks through API access, GitHub OAuth and environment setup, then explains how the Credentials API and an egress proxy keep secrets outside the sandbox while allowing the agent to call external services.\n\nSpeaker info:\n- https://www.philschmid.de/philipp-schmid\n- https://github.com/philschmid\n- https://github.com/google-gemini/gemini-managed-agents-workshop\n\nTimestamps:\n0:00 - From Antigravity to remote agents\n3:46 - Workshop plan and repository\n5:09 - Managed sandbox and state\n9:07 - API keys and local setup\n11:53 - Create the GitHub OAuth application\n18:26 - Make a managed agent API call\n21:00 - Define the PR reviewer with skills\n24:41 - Questions: compute, tracing and environments\n28:53 - Keep tokens outside the sandbox\n31:40 - Use credentials with remote MCP\n33:54 - Connect GitHub OAuth to the agent\n36:07 - Questions: authentication and agent identity\n38:12 - Recap and workshop resources",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-09T17:00:05Z",
-      "fetched_at": "2026-12-11T05:53:22.172683Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c5c8912de0ad51c6",
-      "url": "https://www.youtube.com/watch?v=S6r0rjsbcGg",
-      "title": "Building a bare-metal cloud provider with 48 people: Railway",
-      "summary": "How do you build a cloud provider from scratch, running bare metal servers, in 2026?\n\nToday\u2019s guest is Jake Cooper, founder and CEO of Railway, a startup founded in 2020 which has racked up more than 5 million users, and is the 11th fastest-growing startup by revenue on the Ramp 100 list. After leaving Uber, Jake built a simple tool to spin up Postgres instances; fast forward to today and Railway designs its own racks, runs them remotely, and rents cloud capacity when demand outpaces purchasable hardware. Incredibly, the company is still less than 50 people!\n\nWe get into the math behind the move to bare metal servers, how Railway\u2019s orchestrator decides where to move workloads, and what made Jake yank a cable on a rack serving production traffic without knowing what would happen next. Jake tells us why he\u2019d rather have started off with Rust, how rising CPU prices affect the business, and why AI agents can\u2019t stop recommending the platform.\n\nWe get into the six-week onboarding process, unlimited AI spending, what Jake values most in engineers \u2013 and also why devs there hardly ever work weekends. And of course, we dig into the security incident in October, previously analyzed in-depth, including why the Railway engineering team paused builds while asking customers to rotate credentials, even though it meant customers could not redeploy their services with the rotated credentials!\n\n\u2014\n*Brought to you by:*\n\u2022 turbopuffer \u2013 a vector and full-text search engine built on object storage. It\u2019s fast, cheap, and extremely scalable. https://turbopuffer.com/pragmatic\n\u2022 Antithesis \u2013 verify your system\u2019s correctness without human review or traditional integration tests \u2013 and avoid bugs or outages. https://antithesis.com/pragmatic\n\u2022 Linear \u2013 the product development system for teams and agents. https://linear.app/pragmatic\n\n\u2014\n*The Pragmatic Engineer deepdives relevant for this episode:*\n\u2022 The Pulse: What can we learn from the Railway hack? https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/\n\u2022 Pushing software engineering limits with \u201cnapkin math\u201d https://newsletter.pragmaticengineer.com/p/pushing-software-engineering-limits\n\u2022 Inside Uber\u2019s move to the Cloud https://newsletter.pragmaticengineer.com/p/uber-move-to-cloud\n\u2022 Scaling Uber with Thuan Pham (Uber\u2019s first CTO) https://newsletter.pragmaticengineer.com/p/scaling-uber-with-thuan-pham-ubers\n\u2022 The history of servers, the cloud, and what\u2019s next https://newsletter.pragmaticengineer.com/p/the-history-of-servers-the-cloud\n\u2022 Startups on hard mode: Oxide. Part 1: Hardware https://newsletter.pragmaticengineer.com/p/oxide\n\u2022 How to debug large, distributed systems: Antithesis https://newsletter.pragmaticengineer.com/p/antithesis\n\u2022 How Uber Built its Observability Platform https://newsletter.pragmaticengineer.com/p/how-uber-built-its-observability-platform\n\u2022 Software correctness & supply chain security, with Sean Allen https://newsletter.pragmaticengineer.com/p/software-correctness\n\n\u2014\n*Where to find Jake Cooper:*\n\u2022 Website: https://justjake.me/\n\u2022 X: https://x.com/JustJake\n\u2022 LinkedIn: https://www.linkedin.com/in/thejakecooper/\n\u2022 GitHub: https://github.com/JakeCooper\n\n\u2014\n*Timestamps:*\n00:00 Intro\n02:56 Railway\u2019s scale today\n04:14 Uber\n08:27 How Railway started\n15:08 Railway\u2019s original pitch\n19:45 The tech stack\n26:04 Railway\u2019s orchestrator\n31:16 The CPU shortage\n35:08 AI-driven growth\n40:39 Google Cloud outages that pushed Railway to bare metal\n45:19 The economics of bare metal\n50:33 Running data centers \u201cremotely\u201d\n53:20 Returning to Google Cloud\n56:13 How Railway builds software\n59:05 Coding agents, sandboxes, and a custom filesystem\n1:01:14 How a team of 48 runs a cloud\n1:04:57 Why engineers rarely work weekends\n1:09:41 AI spending without a cap\n1:12:45 Railway\u2019s six-week onboarding\n1:18:27 Railway\u2019s October security incident\n1:30:14 What great engineers do in the AI era\n1:33:57 Book recommendation\n1:36:54 Takeaways\n\n\u2014\nSee the transcript and other references from the episode at https://newsletter.pragmaticengineer.com/podcast\n\n\u2014\nProduction and marketing by https://penname.co/.",
-      "content": "",
-      "source_name": "The Pragmatic Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "The Pragmatic Engineer",
-      "published_at": "2026-12-09T16:17:19Z",
-      "fetched_at": "2026-12-11T05:53:22.250820Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "74805f7cff5f9460",
-      "url": "https://www.youtube.com/shorts/tLa04qKyWaI",
-      "title": "Why a Perfect Safety Score Should Worry You",
-      "summary": "Jeremie explains why a model scoring zero misalignment may be a warning sign, not a win. When labs report how often a model knows it's being tested, that number is the minimum. The real number could be higher. A perfect safety score sounds like good news. But if a model knows it's being tested, that score may tell us very little. Check out the full episode now #short",
-      "content": "",
-      "source_name": "Last Week in AI",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "Last Week in AI",
-      "published_at": "2026-12-09T16:02:00Z",
-      "fetched_at": "2026-12-11T05:53:22.344185Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -50704,48 +50542,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "83f53d7fcbd43b0d",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "summary": "",
-      "content": "",
-      "source_name": "Hugging Face Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open-source",
-        "huggingface"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T09:18:08Z",
-      "fetched_at": "2026-12-11T05:53:27.822248Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4009cd96dd729370",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "title": "Reconstructing molecular structures with AI",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T08:00:00Z",
-      "fetched_at": "2026-12-11T05:53:23.178569Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "2cdf0316c425b252",
       "url": "https://www.aitmpl.com/loops/loop-overnight-pr-routine-loop#loops",
       "title": "#9 overnight-pr-routine-loop",
@@ -61709,46 +61505,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "b6d5c3be0d33b3b7",
-      "url": "https://x.com/steipete/status/2130943412694352143",
-      "title": "RT @luciascarlet: TIL Safari 27.3\u2019s Adaptive Dark Mode is a WebKit feature implemented at a very low...",
-      "summary": "RT @luciascarlet: TIL Safari 27.3\u2019s Adaptive Dark Mode is a WebKit feature implemented at a very low engine level and not just some clever\u2026",
-      "content": "RT @luciascarlet: TIL Safari 27.3\u2019s Adaptive Dark Mode is a WebKit feature implemented at a very low engine level and not just some clever\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-10T08:31:15Z",
-      "fetched_at": "2026-12-10T09:18:58.550178Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "637774fd1e542248",
-      "url": "https://x.com/steipete/status/2130930280659931512",
-      "title": "RT @thdxr: if you are agent pilled it seems like you\u2019re going to eject out of macos\n\nmight not be im...",
-      "summary": "RT @thdxr: if you are agent pilled it seems like you\u2019re going to eject out of macos\n\nmight not be immediate but i think the frustration wil\u2026",
-      "content": "RT @thdxr: if you are agent pilled it seems like you\u2019re going to eject out of macos\n\nmight not be immediate but i think the frustration wil\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-10T07:39:04Z",
-      "fetched_at": "2026-12-10T09:18:58.550271Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "05c86dd2ff7d0f0c",
       "url": "https://x.com/dani_avila7/status/2131045929625022965",
       "title": "I'm giving Claude Duet access to review all my subscriptions through the subscription-reviewer chann...",
@@ -64994,6 +64750,373 @@
       "author": "anthropicai",
       "published_at": "2026-12-16T15:14:16Z",
       "fetched_at": "2026-12-16T18:41:57.303492Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7e83bf14e4cc4839",
+      "url": "https://x.com/steipete/status/2133460758734524828",
+      "title": "RT @danshipper: VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our ...",
+      "summary": "RT @danshipper: VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut A\u2026",
+      "content": "RT @danshipper: VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. \n\nbut A\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-17T07:14:17Z",
+      "fetched_at": "2026-12-17T10:33:59.445035Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5c19ba4fd5720fed",
+      "url": "https://x.com/dani_avila7/status/2133445920997916713",
+      "title": "I always thought sleeping was a waste of time...\n\nDon't get me wrong, I love sleeping. I used to own...",
+      "summary": "I always thought sleeping was a waste of time...\n\nDon't get me wrong, I love sleeping. I used to own a CrossFit gym and built a SaaS platform that manages over 1,000 gyms\n\nHealth, exercise and recovery have always been a big part of my life\n\nBut from a productivity standpoint, it",
+      "content": "I always thought sleeping was a waste of time...\n\nDon't get me wrong, I love sleeping. I used to own a CrossFit gym and built a SaaS platform that manages over 1,000 gyms\n\nHealth, exercise and recovery have always been a big part of my life\n\nBut from a productivity standpoint, it",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T06:15:19Z",
+      "fetched_at": "2026-12-17T10:33:50.003814Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6652a4491909fde5",
+      "url": "https://x.com/dani_avila7/status/2133411982950768896",
+      "title": "This is the goal for 2027\u2026 I\u2019m confident most companies will get there\n\nKudos to the GitHub team for...",
+      "summary": "This is the goal for 2027\u2026 I\u2019m confident most companies will get there\n\nKudos to the GitHub team for keeping up with this wave of PRs. There\u2019s plenty more coming!",
+      "content": "This is the goal for 2027\u2026 I\u2019m confident most companies will get there\n\nKudos to the GitHub team for keeping up with this wave of PRs. There\u2019s plenty more coming!",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T04:00:28Z",
+      "fetched_at": "2026-12-17T10:33:50.003906Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "09d0a1857d2318ac",
+      "url": "https://x.com/bcherny/status/2133401345713725951",
+      "title": "RT @addyosmani: https://t.co/Snitu9xuYR",
+      "summary": "RT @addyosmani: https://t.co/Snitu9xuYR",
+      "content": "RT @addyosmani: https://t.co/Snitu9xuYR",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-17T03:18:12Z",
+      "fetched_at": "2026-12-17T10:33:47.223319Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ee545396f5d3a630",
+      "url": "https://x.com/dani_avila7/status/2133370116163113325",
+      "title": "I keep hitting the same wall with browser agents\n\nwhether running locally or in a sandbox\n\nEverythin...",
+      "summary": "I keep hitting the same wall with browser agents\n\nwhether running locally or in a sandbox\n\nEverything works fine until the agent has to deal with a passkey, scan a QR code, or upload a file from my computer\n\nIs anyone working on making these interactions fully autonomous? https://t.co/5tiyaL53gN",
+      "content": "I keep hitting the same wall with browser agents\n\nwhether running locally or in a sandbox\n\nEverything works fine until the agent has to deal with a passkey, scan a QR code, or upload a file from my computer\n\nIs anyone working on making these interactions fully autonomous? https://t.co/5tiyaL53gN",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T01:14:06Z",
+      "fetched_at": "2026-12-17T10:33:50.003951Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "33b6e9a7956839a5",
+      "url": "https://x.com/trq212/status/2133367730829152601",
+      "title": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processe...",
+      "summary": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring",
+      "content": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes\n\nyou can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc\n\nit doesn't have to be slop, bring",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-17T01:04:37Z",
+      "fetched_at": "2026-12-17T10:33:44.341381Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d3edc27de3e20a68",
+      "url": "https://x.com/steipete/status/2133342678087811154",
+      "title": "RT @Ed_dfreitas: We just published a comparison of GPT-6.3 Astra and Claude Opus 5.5 based on our co...",
+      "summary": "RT @Ed_dfreitas: We just published a comparison of GPT-6.3 Astra and Claude Opus 5.5 based on our code review tests at Kodus.\n\nIn Balanced\u2026",
+      "content": "RT @Ed_dfreitas: We just published a comparison of GPT-6.3 Astra and Claude Opus 5.5 based on our code review tests at Kodus.\n\nIn Balanced\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T23:25:04Z",
+      "fetched_at": "2026-12-17T10:33:59.445149Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1b2748eea59c0d9a",
+      "url": "https://x.com/sama/status/2133329653511401622",
+      "title": "https://t.co/TS2shBlIne",
+      "summary": "https://t.co/TS2shBlIne",
+      "content": "https://t.co/TS2shBlIne",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-16T22:33:19Z",
+      "fetched_at": "2026-12-17T10:33:52.639676Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f50b74ae54f497bb",
+      "url": "https://x.com/GeminiApp/status/2133321363079528872",
+      "title": "RT @mweinbach: Gemini Agent is fantastic and it's really powerful because of Sign In with Google bei...",
+      "summary": "RT @mweinbach: Gemini Agent is fantastic and it's really powerful because of Sign In with Google being so universally accepted. It can log\u2026",
+      "content": "RT @mweinbach: Gemini Agent is fantastic and it's really powerful because of Sign In with Google being so universally accepted. It can log\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-16T22:00:22Z",
+      "fetched_at": "2026-12-17T10:33:54.077148Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "763059aa06dd11a3",
+      "url": "https://x.com/dani_avila7/status/2133319603640291687",
+      "title": "Great work @rumpl \ud83d\ude4c\n\nCMCA Benchmarks has now been tested with Docker Agent\n\nThe best benchmark isn\u2019t...",
+      "summary": "Great work @rumpl \ud83d\ude4c\n\nCMCA Benchmarks has now been tested with Docker Agent\n\nThe best benchmark isn\u2019t the one that tells you how well tasks were completed in a perfectly controlled environment. It\u2019s the one that shows you how an agent performs in real world environments, where",
+      "content": "Great work @rumpl \ud83d\ude4c\n\nCMCA Benchmarks has now been tested with Docker Agent\n\nThe best benchmark isn\u2019t the one that tells you how well tasks were completed in a perfectly controlled environment. It\u2019s the one that shows you how an agent performs in real world environments, where",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T21:53:23Z",
+      "fetched_at": "2026-12-17T10:33:50.003989Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "094969cc38d31862",
+      "url": "https://x.com/steipete/status/2133314517228728643",
+      "title": "RT @nkohari: \"All software companies are cooked, except my software company, which is unique and spe...",
+      "summary": "RT @nkohari: \"All software companies are cooked, except my software company, which is unique and special and will never die\"",
+      "content": "RT @nkohari: \"All software companies are cooked, except my software company, which is unique and special and will never die\"",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T21:33:10Z",
+      "fetched_at": "2026-12-17T10:33:59.445198Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "04c4c4aaf092d166",
+      "url": "https://x.com/GeminiApp/status/2133306860241571960",
+      "title": "One conversation. Steps ahead of your day \ud83c\udfc3\n\nThe new Gemini agent works across your Google apps to f...",
+      "summary": "One conversation. Steps ahead of your day \ud83c\udfc3\n\nThe new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat.\n\nAvailable free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!",
+      "content": "One conversation. Steps ahead of your day \ud83c\udfc3\n\nThe new Gemini agent works across your Google apps to flag what matters and take tasks off your plate, all in one chat.\n\nAvailable free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Try it today!",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-16T21:02:45Z",
+      "fetched_at": "2026-12-17T10:33:54.077270Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ca3a8ddd84035fee",
+      "url": "https://x.com/claudeai/status/2133299265791316265",
+      "title": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment wo...",
+      "summary": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world\u2019s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+      "content": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world\u2019s top oncologists, plus 24/7 nursing support.\n\nFounder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-16T20:32:34Z",
+      "fetched_at": "2026-12-17T10:33:51.245684Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e7f5c931a579ddd8",
+      "url": "https://x.com/GeminiApp/status/2133294367653974097",
+      "title": "RT @GoogleAI: Today, we\u2019re expanding the Gemini Live family with Gemini Live Duplex 1 \u2014 our first fu...",
+      "summary": "RT @GoogleAI: Today, we\u2019re expanding the Gemini Live family with Gemini Live Duplex 1 \u2014 our first full-duplex model that can see, listen, a\u2026",
+      "content": "RT @GoogleAI: Today, we\u2019re expanding the Gemini Live family with Gemini Live Duplex 1 \u2014 our first full-duplex model that can see, listen, a\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-16T20:13:06Z",
+      "fetched_at": "2026-12-17T10:33:54.077451Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7260da60dbb71f3c",
+      "url": "https://x.com/GeminiApp/status/2133292666641318025",
+      "title": "RT @sundarpichai: Some more major upgrades with two new live models out today: Gemini Live Duplex 1 ...",
+      "summary": "RT @sundarpichai: Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.\n\nThese models are ad\u2026",
+      "content": "RT @sundarpichai: Some more major upgrades with two new live models out today: Gemini Live Duplex 1 and Gemini Live 1.\n\nThese models are ad\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-16T20:06:21Z",
+      "fetched_at": "2026-12-17T10:33:54.077529Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6e5e0959dcf5c72f",
+      "url": "https://x.com/dani_avila7/status/2133289972966850726",
+      "title": "Adding a new rule to Claude Duet \ud83d\udc47\n\nDuet occasionally gives you quick replies to keep going, but qui...",
+      "summary": "Adding a new rule to Claude Duet \ud83d\udc47\n\nDuet occasionally gives you quick replies to keep going, but quite often it just stops...\n\nThe whole point of having a persistent agent is for it to take the initiative and, as soon as it finishes a task, tell you it\u2019s moving on to the others https://t.co/ABiSGfXT6D",
+      "content": "Adding a new rule to Claude Duet \ud83d\udc47\n\nDuet occasionally gives you quick replies to keep going, but quite often it just stops...\n\nThe whole point of having a persistent agent is for it to take the initiative and, as soon as it finishes a task, tell you it\u2019s moving on to the others https://t.co/ABiSGfXT6D",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-16T19:55:38Z",
+      "fetched_at": "2026-12-17T10:33:50.004031Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0a54319b22431c40",
+      "url": "https://x.com/steipete/status/2133281537403814086",
+      "title": "RT @antoniosarosi: \"I'm gonna make so much money fixing AI slop these vibe-coders are introducing so...",
+      "summary": "RT @antoniosarosi: \"I'm gonna make so much money fixing AI slop these vibe-coders are introducing so many security issues someone has to fi\u2026",
+      "content": "RT @antoniosarosi: \"I'm gonna make so much money fixing AI slop these vibe-coders are introducing so many security issues someone has to fi\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-16T19:22:07Z",
+      "fetched_at": "2026-12-17T10:33:59.445242Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "631e503a898df75a",
+      "url": "https://x.com/trq212/status/2133281366439874921",
+      "title": "RT @aadilpickle: Thariq Shihipar is best known as \"the Claude Code guy\". \n\nFor the past year and a h...",
+      "summary": "RT @aadilpickle: Thariq Shihipar is best known as \"the Claude Code guy\". \n\nFor the past year and a half, he's been explaining lab employees\u2026",
+      "content": "RT @aadilpickle: Thariq Shihipar is best known as \"the Claude Code guy\". \n\nFor the past year and a half, he's been explaining lab employees\u2026",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-16T19:21:26Z",
+      "fetched_at": "2026-12-17T10:33:44.341560Z",
       "score": null,
       "score_reason": "",
       "tier": "",
