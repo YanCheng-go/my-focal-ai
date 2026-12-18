@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-18T05:25:40.697998+00:00",
+  "exported_at": "2026-12-18T09:05:48.378313+00:00",
   "period_hours": 168,
-  "total": 2551,
+  "total": 2562,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11465,290 +11465,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-11T09:30:11Z",
       "fetched_at": "2026-12-11T23:32:16.074949Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "1cde9c78e487863d",
-      "url": "https://www.youtube.com/watch?v=tDE2FVehUw4",
-      "title": "Master 97% of Claude Duet in Under 23 Minutes",
-      "summary": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=claude-duet&amp;sl=yt_claude-duet\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=claude-duet&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=claude-duet&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI go through every part of Claude Duet, from Tasks, Make, and channels to the cloud browser, and I let it buy two colognes with my real card through Link. Then I show how I set it up with my 4Cs framework, which settings matter, and what it can't do yet.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Intro\n2:09 Tour\n7:13 What I Tested\n13:48 How to Set It Up\n16:20 Skills\n17:37 Routines\n19:20 Settings\n20:58 My Take",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-11T03:26:57Z",
-      "fetched_at": "2026-12-11T05:53:21.899667Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8598eba5035eb1a8",
-      "url": "https://www.youtube.com/watch?v=gx4J9WvG1cY",
-      "title": "Stanford CME295 Transformers & LLMs | Autumn 2026 | Lecture 9 - Trending Topics",
-      "summary": "For more information about Stanford\u2019s graduate programs, visit: \nhttps://stanford.io/grad-ed-cme295-A2026\n\nTo follow along with the course schedule and syllabus, visit: https://cme295.stanford.edu/syllabus/\n\nChapters:\n00:00:00 Introduction\n00:00:59 Transformers\n00:05:38 Large Language Models\n00:13:18 LLM training\n00:17:01 Reinforcement learning with LLMs\n00:20:54 LLM systems\n00:26:29 AI Agents\n00:29:17 LLM evaluation\n00:33:12 Diffusion LLMs\n00:37:35 Multimodality\n00:54:03 Jev and decision models\n01:06:08 Looped Transformers\n01:07:54 Other research directions\n01:09:31 Closing thoughts\n01:44:12 Thank you!\n\nAfshine Amidi is an Adjunct Professor at Stanford University.\n\nShervine Amidi is an Adjunct Professor at Stanford University.\n\nFollow the playlist: https://youtube.com/playlist?list=PLakGfbKCei80&amp;si=HF2tNywj7nXIQq8X",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-11T00:00:21Z",
-      "fetched_at": "2026-12-11T05:53:22.133716Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fd39898228f98bc3",
-      "url": "https://www.youtube.com/watch?v=4nqAwz7TXtE",
-      "title": "Modern AI Engineering: Prompting, RAG & Agents | Stanford CS230 Lecture 8 with Kian Katanforoosh",
-      "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nWhy does a powerful language model still need so much engineering around it before it can power a real product? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh covers modern AI engineering, the methods that augment an off-the-shelf LLM. He walks through the limits of standalone models and context windows, prompt engineering (few-shot prompts, chain of thought, prompt chains, and LLM-as-judge), the trade-offs of fine-tuning, and retrieval-augmented generation (RAG). He then shows how AI agents are built from tools, execution loops, and a harness, how personal agents add proactivity, long-horizon work, memory, and autonomy, and how to evaluate agents before deployment.\n\nKey questions answered in this lecture:\nQ: Why do LLMs need to be augmented for real-world products?\nA: Katanforoosh points to gaps in domain knowledge, inconsistent style and format, ambiguity in task-specific judgments, and difficulty controlling outputs. Larger context windows do not fully solve this, because in needle-in-a-haystack tests models tend to find facts at the beginning or end of a long input more reliably than in the middle.\n\nQ: How do zero-shot, few-shot, chain-of-thought, and prompt-chain techniques differ?\nA: A few-shot prompt gives labeled examples that calibrate the model to your standard, and chain of thought asks it to reason step by step. A prompt chain splits a complex task into stages so each prompt can be tested and improved separately, using evals that can include an LLM acting as judge.\n\nQ: Why is Katanforoosh cautious about fine-tuning, and how does RAG help?\nA: Fine-tuning needs labeled data, risks catastrophic forgetting, and may have to be repeated when a better foundation model arrives, while few-shot prompts carry over to new models. RAG embeds a curated knowledge base, retrieves the closest documents to a query, and adds them to the prompt, which keeps answers grounded, current, and traceable to sources.\n\nQ: How do tools, execution loops, and a harness turn an LLM into an agent?\nA: Using a flight-booking example, he shows an LLM calling tools such as flight search and calendar access in a reason-and-act loop, adjusting when a search fails. The harness is the infrastructure around the model that supplies memory, permissions, spending limits, execution state, and human approval, which can be deterministic rules or confidence-based.\n\nQ: How do personal agents handle proactivity, memory, and autonomy?\nA: Agents can act on schedules or event triggers, run long tasks by preserving state and resuming after human approval, and keep separate short-term and long-term memory because loaded context costs tokens. Katanforoosh describes autonomy as a mix of tool-level permissions, policy enforcement, and knowing when to escalate to a human.\n\nQ: How do you evaluate an AI agent before deploying it to many users?\nA: He frames evaluation around three questions: did the agent achieve the outcome, did it take the right steps and use the right tools, and does it act consistently within its permissions. Component-level analysis finds where a workflow broke, and graders can be code-based, model-based, or human, alongside staged releases.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. [CONFIRM AND ADD BIO FROM COURSE PAGE]\n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 17, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#AIAgents #RAG #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-10T21:00:24Z",
-      "fetched_at": "2026-12-11T05:53:22.133731Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ae5cccd2dfad68ee",
-      "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
-      "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches \u2014 Jeffrey Pinner, Exa",
-      "summary": "An agent can reason well and still lack the facts a task requires. Jeffrey Pinner explains why model memory needs a search layer, then uses Exa\u2019s ATLAS benchmark to examine complete, current answers. He contrasts human keyword searches with constrained agent queries and shows how semantic retrieval, partnered data and concise cited excerpts can improve the information available to an agent.\n\nSpeaker info:\n- https://www.linkedin.com/in/jeff-pinner/\n- https://exa.ai/blog/atlas-benchmark\n\nTimestamps:\n0:00 - Search has a new customer\n1:28 - Why model knowledge is not enough\n3:31 - ATLAS and complete answers\n5:26 - Why agents need more than keyword search\n8:00 - Semantic retrieval and extended knowledge\n9:38 - Extract answers instead of entire pages\n10:31 - Measuring agent performance with ATLAS",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-10T20:00:36Z",
-      "fetched_at": "2026-12-11T05:53:22.172657Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "a515cd6003bd3dae",
-      "url": "https://www.youtube.com/watch?v=QCv-HMzsJ9U",
-      "title": "AI & Copyright: Training Data, Fair Use & Creators | Stanford CS193T Lecture 9 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh\n\nWhose work is behind every AI model, and what do we owe the people who made it possible? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey reflects on the legacy of human effort behind AI, from the algorithmic contributions of mathematician David Harold Blackwell to the copyrighted creative works that AI ingests during pretraining. She explains how copyright, fair use, and right of publicity apply to AI training data, AI-generated content, journalism, and deepfakes, and what creators are asking for. She then examines exponential growth in AI capability and why it is so hard to plan for, and closes with an overview of Stanford coursework for continuing to learn about AI.\n\nKey questions answered in this lecture:\nQ: Who was David Harold Blackwell and why does he matter to AI?\nA: Blackwell was a mathematician and statistician whose work on Markov chains, Bayesian methods, and dynamic programming remains central to modern AI. Bailey recounts how a faculty offer he earned was rescinded in 1942 because of racial discrimination, and asks viewers to consider how AI can preserve and amplify discrimination through its training data.\n\nQ: Why does copyright matter for training AI models?\nA: Pretraining requires mountains of data, and that includes many copyrighted works. Bailey notes about 150 pending and decided lawsuits, with at least one federal court finding training to be fair use and other cases going the other way. She adds that fair use is specific to United States copyright law.\n\nQ: What does copyright protect in the United States, and can AI-generated work be copyrighted?\nA: Copyright covers nearly anything fixed in a medium, even a text message, with exceptions such as very short texts and works created by the government itself. Bailey says the Copyright Office has announced that works created by generative AI are not copyrightable, with some gray areas depending on how much human work is involved.\n\nQ: What do creators want when their work is used to train AI?\nA: Drawing on the more than 10,000 public comments sent to the Copyright Office, Bailey summarizes a common request as the three Cs: consent, credit, and compensation. She cautions that creators do not share one view, and that journalism is a case study in how AI can undermine the funding of work society relies on.\n\nQ: What is right of publicity and how does it relate to deepfakes?\nA: Right of publicity is a person's legal right to control the commercial use of their name, image, likeness, and voice. Bailey explains that it exists only in some states and does not cover non-commercial harms such as non-consensual intimate imagery, which is why legislation like the Defiance Act and the NO FAKES Act is under consideration.\n\nQ: What is exponential growth and why does it matter for planning around AI?\nA: Exponential growth means the rate of growth is itself growing. Bailey says AI capability appears to double about every five to six months, faster than the pace of Moore's Law for hardware, and that policy and public education can take longer to adapt than the issue they address stays relevant.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded December 1, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AICopyright #AIPolicy #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-10T18:00:09Z",
-      "fetched_at": "2026-12-11T05:53:22.133737Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "14465160d20554eb",
-      "url": "https://www.youtube.com/shorts/C2cUt8y7uo4",
-      "title": "Stop Hardcoding Your Credentials",
-      "summary": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what you should do instead. \ud83d\udd10\n\nSecurity news moves fast. Sign up for a monthly newsletter for security updates from IBM \u2192 https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n#SecureCoding #CyberSecurity #DevSecOps #ApplicationSecurity #IBM\n\n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@ibmdeveloperadvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-10T17:00:11Z",
-      "fetched_at": "2026-12-11T05:53:22.214314Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e3583c8cbcefa5b0",
-      "url": "https://www.youtube.com/watch?v=1pRnNUo3qPo",
-      "title": "Give Me 6 Minutes and Weekends Will Actually Recharge You",
-      "summary": "Why are you still tired on Monday after a whole weekend off? Scrolling on the couch feels like a break, but it keeps feeding noise to a brain that's already worn out.\n\nI'll show you how to tell real rest from fake rest, and why moving your body or making something with your hands can recharge you better than lying still. I also share how I plan recovery around long work streaks, so you can beat mental fatigue and avoid burnout.\n\n00:00 Why Your Weekend Doesn't Recharge You\n01:01 Real Rest vs. Fake Rest\n01:29 Two Signs of Real Rest\n02:50 Why Moving Recharges You More Than the Couch\n03:29 Recovery Works Like Muscle Growth\n04:10 Plan Your Rest Like Your Work\n05:36 How Good Rest Improves Your Work Week\n05:57 Recovery for Entrepreneurs",
-      "content": "",
-      "source_name": "TechWorld with Nana",
-      "source_type": "youtube",
-      "tags": [
-        "devops",
-        "cloud",
-        "tooling"
-      ],
-      "author": "Nana Janashia",
-      "published_at": "2026-12-10T15:30:29Z",
-      "fetched_at": "2026-12-11T05:53:22.054275Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "6536e6f0519f6206",
-      "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
-      "title": "Building a Safe Software Factory \u2014 Andrew Finch, Sonar",
-      "summary": "Generating more code shifts the bottleneck toward trust. Andrew Finch explains how Sonar approaches a safe software factory through four connected loops: pull request checks, verification after deployment, continuous maintenance and shared knowledge. He shows how AI code review and evidence can guide merge decisions and low risk automation, while engineers stay responsible for risky changes, incidents, architecture and the product intent behind the work.\n\nSpeaker info:\n- https://www.linkedin.com/in/andrewafinch/\n- https://www.sonarsource.com/products/gitar/\n\nTimestamps:\n0:00 - Building a safe software factory\n0:52 - Automation follows the bottleneck\n4:51 - Loop one: pull request checks\n7:58 - Gate merges on evidence and risk\n9:16 - Loop two: verification after deployment\n10:18 - Loop three: continuous maintenance\n11:26 - Loop four: shared knowledge\n12:41 - Where human engineers still intervene",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-10T14:00:23Z",
-      "fetched_at": "2026-12-11T05:53:22.172670Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4bfa8fe54fd0229d",
-      "url": "https://www.youtube.com/watch?v=FjtrS3hzXh0",
-      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance & Recovery",
-      "summary": "Learn more about What is AgentOps here \u2192 https://ibm.biz/~meTcFaOYo\n\nAI agents can understand the task perfectly and still fail when the systems around them break. Prachi Modi explains why reliable AI agents need fault tolerance, safe recovery, workload isolation, observability, and high availability. Learn how production agentic AI handles partial failures, shared resources, and human-in-the-loop escalation.\n\n 00:00 \u2013 See What Happens When an AI Agent Call Times Out\n 00:39 \u2013 Understand Why AI Agents Need Reliable Systems\n 00:57 \u2013 Build Fault Tolerance Around Agent Failures\n 01:22 \u2013 Recover Interrupted AI Agent Workflows\n 01:53 \u2013 Isolate AI Agent Workloads and Shared Resources\n 02:40 \u2013 Connect Fault Tolerance, Recovery & Resiliency\n 03:04 \u2013 Turn System Resiliency into Availability\n 03:19 \u2013 Apply Proven Reliability Patterns to AI Agents\n 04:20 \u2013 Trace AI Agent Actions Before Recovery\n 04:37 \u2013 Stop and Escalate High-Risk Agent Actions\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~E967Y7JDW\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#aiagents #agenticai #aiobservability #aiengineering \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-10T12:00:00Z",
-      "fetched_at": "2026-12-11T05:53:22.214328Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d6ff1331cac1c5d1",
-      "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
-      "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
-      "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG\n\nHow does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement learning and its role in modern AI. He builds up from agents, rewards, the Bellman equation, and Q-learning to deep Q networks that play Atari games, then shows how language models can be treated as policies and trained with RLHF and reinforcement learning with verifiable rewards (RLVR). He closes with policy gradients, REINFORCE, baselines and advantage, and GRPO, and how these methods were used to improve LLM reasoning.\n\nKey questions answered in this lecture:\nQ: Why use reinforcement learning instead of supervised learning for a problem like the game of Go?\nA: Katanforoosh says supervised learning is capped by the best human players, cannot cover every board state, and learns immediate moves rather than strategy. Reinforcement learning teaches by experience from delayed rewards, which is why systems like AlphaGo can find moves that humans do not understand.\n\nQ: What is the Bellman equation and how does Q-learning use it?\nA: The Bellman equation says the optimal Q value of an action equals its immediate reward plus the discounted value of the best next action. When a Q table becomes too large, a neural network replaces it, and the Bellman equation supplies the training target in place of a missing label.\n\nQ: What are experience replay and epsilon-greedy exploration?\nA: Experience replay stores past transitions in a memory and trains on random mini-batches, so each costly experience can be reused and training examples are less correlated. Epsilon-greedy exploration takes a random action a small fraction of the time, such as 5%, so the agent does not get stuck repeating a mediocre action.\n\nQ: How can a language model be a policy, and how do supervised fine-tuning and RLHF align it?\nA: The state is the prompt plus the tokens generated so far, the action is the next token, and the policy is the model's probability distribution over tokens. Supervised fine-tuning imitates curated human responses, while RLHF trains a reward model on human preference comparisons and then lets the model practice against it.\n\nQ: What is RLVR and how does it differ from RLHF?\nA: RLVR replaces the learned reward model with a verifier, such as test cases for code or checkable math answers. Katanforoosh notes the risks of incomplete tests and reward hacking, and describes how DeepSeek applied reinforcement learning to verifiable tasks on top of a pre-trained model to improve reasoning.\n\nQ: How do REINFORCE, baselines, and GRPO turn rewards into gradient updates?\nA: REINFORCE samples responses from the current policy and weights each log-probability gradient by its reward. A baseline centers rewards so the model learns from answers that are better or worse than average, and GRPO computes that baseline by normalizing rewards within a group of samples for the same prompt.\n\nAbout the speaker:\nKian Katanforoosh is the CEO and Founder of Workera and an Adjunct Lecturer in the Computer Science Department at Stanford University. He teaches CS230: Deep Learning with Andrew Ng. \n\nTo learn more about enrolling in this course, visit: https://online.stanford.edu/courses/cs230-deep-learning\n\nFollow along with the course schedule and syllabus: https://cs230.stanford.edu/syllabus/\n\nRecorded November 10, 2026 in CS230: Deep Learning, a Stanford University course taught by Andrew Ng and Kian Katanforoosh.\n\n#ReinforcementLearning #DeepLearning #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-09T21:00:24Z",
-      "fetched_at": "2026-12-11T05:53:22.133743Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "729410375a5e2213",
-      "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
-      "title": "AFK Engineering (Part 3): Gemini Audio & Live API \u2014 Thor Schaeff, Google DeepMind",
-      "summary": "Voice can become an interface for delegating work to remote agents. Thor Schaeff demonstrates Gemini audio understanding, smart transcription, custom voices and the Live API, then explains how conversational audio can coordinate work in a managed sandbox. A live music generation demo and audience questions explore the tradeoffs between native audio models and cascaded voice pipelines, including latency, observability and control.\n\nSpeaker info:\n- https://thorweb.dev/\n- https://github.com/thorwebdev\n- https://github.com/google-gemini/gemini-live-api-examples\n\nTimestamps:\n0:00 - Gemini audio and multimodal agents\n3:25 - Smart transcription\n6:19 - Add voice input to managed agents\n7:21 - Speech generation\n9:47 - Design and test a custom voice\n13:43 - Extend managed agents with audio skills\n16:31 - Gemini Live and background reasoning\n20:57 - Live voice, video and multilingual demo\n24:26 - Connect Live API to remote agent tools\n27:06 - Live jukebox and Lyria music generation\n31:20 - Questions: live applications and access\n36:09 - Native audio versus cascaded voice pipelines\n39:46 - Closing takeaways",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-09T20:00:20Z",
-      "fetched_at": "2026-12-11T05:53:22.172677Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "376c6d35e6f3da12",
-      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
-      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh \n\nIs your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your long-term interests. She surveys the roles AI can play, from concept explainer and practice-question generator to grader and accessibility aid, and argues that good AI use should make you work harder and struggle more, like a good personal trainer. She then introduces learning science concepts, including Bloom's Taxonomy, transfer, productive struggle, and expectation failure, and shows how to prompt AI to challenge you. The lecture closes with keeping an AI dependency log, defining your own no-delegation zones, preserving your voice, and the disclosure norms that keep communities honest about AI use.\n\nKey questions answered in this lecture:\nQ: How should you use AI to maximize your learning?\nA: Bailey's guideline is that AI use should make you spend more time on a task, work harder, and struggle more than you would have otherwise. She compares it to physical fitness, where a good personal trainer pushes you to do more, not less.\n\nQ: What is Bloom's Taxonomy and why does it matter when using AI to study?\nA: Bloom's Taxonomy ranks mastery from remember, understand, and apply up to analyze, evaluate, and create. Bailey warns that reading a provided solution is the understand level, not the apply level, so AI-generated practice exams can keep you from the deeper thinking that building your own practice exam requires.\n\nQ: What is productive struggle?\nA: It is time spent wrestling with a concept that feels wasted but is a necessary part of learning. Bailey says to be mindful that AI does not circumvent it, because repeated effort is when connections between neurons form.\n\nQ: What is expectation failure and how can AI help create it?\nA: Expectation failure is the jolt of confidently expecting one answer and finding out you were wrong, which primes the brain to absorb new information. Bailey suggests prompting AI to ask questions you are likely to get wrong, then working out where your reasoning went off track.\n\nQ: What is an AI dependency log?\nA: It is a lightweight record of the tasks you use AI for, reviewed periodically to ask which skills may be atrophying, which new skills are not developing, and which Bloom's levels you are not reaching. Bailey notes that the same AI use carries different risk for a novice than for an expert.\n\nQ: How should you disclose your use of AI?\nA: Bailey recommends being specific, like a nutrition label: name the model and version, describe the nature of the use, note ethical considerations, affirm your responsibility as the author, and state the steps you took to review the work.\n\nAbout the speaker:\nCynthia Bailey is a Senior Lecturer in the Computer Science Department at Stanford University. In 2023-2024, she served as an AI Policy Fellow in the United States Senate through the American Association for the Advancement of Science (AAAS). Her scholarship focuses on computer science education, AI/machine learning, and the social impacts of technology. This work includes creating groundbreaking courses such as Equity and Governance for Artificial Intelligence and Race and Gender in Silicon Valley. Her teaching and research awards include the Lloyd W. Dinkelspiel Award for exceptional contributions to undergraduate education at Stanford, the Lasting Impact Award from the International Computing Education Research conference, a \"Top 10 Papers of All Time\" award at the 50th anniversary of the ACM SIGCSE Technical Symposium, and the Stanford Society of Women Engineers' Professor of the Year. She has consulted for Apple, NASA, law firms, and machine learning startups. She holds a Ph.D. in Computer Science from UC San Diego.\n\nCourse website: https://web.stanford.edu/class/archive/cs/cs193t/cs193t.1272/\nWatch the full CS193T playlist: https://www.youtube.com/playlist?list=PLDrJO3v_iAZY\n\nRecorded November 17, 2026, in CS193T: Thinking with AI, a Stanford University course taught by Cynthia Bailey.\n\n#AI #Learning #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-09T18:00:18Z",
-      "fetched_at": "2026-12-11T05:53:22.133749Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4755afe528ee8d02",
-      "url": "https://www.youtube.com/shorts/epWzsTTrEBQ",
-      "title": "Claude's New Rules of How to ACTUALLY Prompt it",
-      "summary": "",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-09T17:29:42Z",
-      "fetched_at": "2026-12-11T05:53:21.899684Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c7f01861f7210d46",
-      "url": "https://www.youtube.com/watch?v=QvQciQvf9Zo",
-      "title": "Claude Just Released the New Rules of How to Prompt it",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=unhobbling-agent-harnesses&amp;sl=yt_unhobbling-agent-harnesses\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=unhobbling-agent-harnesses&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=unhobbling-agent-harnesses&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nClaude's new blog post on agent harness anti-patterns shows how extra structure like verification rituals, forced sub-agents, and all-caps rules can make Claude up to 89% more expensive. I walk through each one, run the free prompt audit on my own Claude Code setup, and cover what I'm changing.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Intro\n0:30 Getting Out of Claude's Way\n2:05 Verification Rituals\n3:55 Review Steps and Fixed Paths\n6:17 Running the Prompt Audit\n8:14 Forced Sub-Agents\n9:08 Token and Time Budgets\n10:44 Overall Guidance\n13:08 Final Thoughts",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-09T17:03:00Z",
-      "fetched_at": "2026-12-11T05:53:21.899693Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -52111,46 +51827,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "ce847ad0e6eef6c1",
-      "url": "https://x.com/dani_avila7/status/2131282923013742695",
-      "title": "Funny timing\u2026 I\u2019m also using Firecrawl to scrape job openings for the AITMPL job board\n\nhttps://t.co...",
-      "summary": "Funny timing\u2026 I\u2019m also using Firecrawl to scrape job openings for the AITMPL job board\n\nhttps://t.co/vc2on2iRuL https://t.co/RbyiU8GJug",
-      "content": "Funny timing\u2026 I\u2019m also using Firecrawl to scrape job openings for the AITMPL job board\n\nhttps://t.co/vc2on2iRuL https://t.co/RbyiU8GJug",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-11T07:00:20Z",
-      "fetched_at": "2026-12-11T09:04:59.807095Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d305f28615d2dcf2",
-      "url": "https://x.com/dani_avila7/status/2131268806240600537",
-      "title": "Now that Rex is public\u2026 a quick reminder that you can connect it to a Vercel Sandbox, run Claude Cod...",
-      "summary": "Now that Rex is public\u2026 a quick reminder that you can connect it to a Vercel Sandbox, run Claude Code, and shut down the sandbox when you\u2019re done\n\nall from your phone \ud83d\udc40",
-      "content": "Now that Rex is public\u2026 a quick reminder that you can connect it to a Vercel Sandbox, run Claude Code, and shut down the sandbox when you\u2019re done\n\nall from your phone \ud83d\udc40",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-11T06:04:15Z",
-      "fetched_at": "2026-12-11T09:04:59.807190Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "576e993a8bf29df3",
       "url": "https://x.com/claudeai/status/2132915468659052919",
       "title": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongsid...",
@@ -55233,6 +54909,552 @@
       "author": "trq212",
       "published_at": "2026-12-16T19:21:26Z",
       "fetched_at": "2026-12-17T10:33:44.341560Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "610b63ebdba39169",
+      "url": "https://x.com/dani_avila7/status/2133796114457403698",
+      "title": "If you\u2019re using Opus 5.5, Astra 6.3, or Neon\u2026 you should cut down your AGENTS.md, CLAUDE.md, and SKI...",
+      "summary": "If you\u2019re using Opus 5.5, Astra 6.3, or Neon\u2026 you should cut down your AGENTS.md, CLAUDE.md, and SKILL.md files quite a bit",
+      "content": "If you\u2019re using Opus 5.5, Astra 6.3, or Neon\u2026 you should cut down your AGENTS.md, CLAUDE.md, and SKILL.md files quite a bit",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-18T05:26:52Z",
+      "fetched_at": "2026-12-18T09:05:33.001268Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ddaf57f8614f8700",
+      "url": "https://x.com/dani_avila7/status/2133787166668988689",
+      "title": "Claude Code Dynamic Workflows in Rex\u2026\n\nI\u2019m trying some wild wifi experiments on my mac, all from my ...",
+      "summary": "Claude Code Dynamic Workflows in Rex\u2026\n\nI\u2019m trying some wild wifi experiments on my mac, all from my phone \ud83d\ude2c https://t.co/zEDqnqFVfr",
+      "content": "Claude Code Dynamic Workflows in Rex\u2026\n\nI\u2019m trying some wild wifi experiments on my mac, all from my phone \ud83d\ude2c https://t.co/zEDqnqFVfr",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-18T04:51:19Z",
+      "fetched_at": "2026-12-18T09:05:33.001378Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "556a796303913682",
+      "url": "https://x.com/steipete/status/2133785780707639427",
+      "title": "RT @romainhuet: Dictate a message or call your Dot directly from your Apple Watch! \u231a\ufe0f\n\nAnd really, h...",
+      "summary": "RT @romainhuet: Dictate a message or call your Dot directly from your Apple Watch! \u231a\ufe0f\n\nAnd really, how could I forget that door code\u2026 \ud83d\ude09 htt\u2026",
+      "content": "RT @romainhuet: Dictate a message or call your Dot directly from your Apple Watch! \u231a\ufe0f\n\nAnd really, how could I forget that door code\u2026 \ud83d\ude09 htt\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-18T04:45:48Z",
+      "fetched_at": "2026-12-18T09:05:42.779578Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "54416271cdc336ea",
+      "url": "https://x.com/steipete/status/2133783264645312614",
+      "title": "RT @andonlabs: On day 181 it listed a tonne of diamonds for $12 decillion and sold two of them overn...",
+      "summary": "RT @andonlabs: On day 181 it listed a tonne of diamonds for $12 decillion and sold two of them overnight. Two days later it wrote that \"If\u2026",
+      "content": "RT @andonlabs: On day 181 it listed a tonne of diamonds for $12 decillion and sold two of them overnight. Two days later it wrote that \"If\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-18T04:35:48Z",
+      "fetched_at": "2026-12-18T09:05:42.779714Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "98dad84a47d33106",
+      "url": "https://x.com/steipete/status/2133782890219778540",
+      "title": "Astra is good at cheating",
+      "summary": "Astra is good at cheating",
+      "content": "Astra is good at cheating",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-18T04:34:19Z",
+      "fetched_at": "2026-12-18T09:05:42.779762Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "64897be609202d13",
+      "url": "https://x.com/dani_avila7/status/2133762396514664495",
+      "title": "HeyGen officially joins the https://t.co/eQDBth4fJI marketplace!\n\nI think we now have most of the MC...",
+      "summary": "HeyGen officially joins the https://t.co/eQDBth4fJI marketplace!\n\nI think we now have most of the MCP servers and skills for video editing and animation.\n\nWhat am I missing? https://t.co/25QG9fGu2Z",
+      "content": "HeyGen officially joins the https://t.co/eQDBth4fJI marketplace!\n\nI think we now have most of the MCP servers and skills for video editing and animation.\n\nWhat am I missing? https://t.co/25QG9fGu2Z",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-18T03:12:53Z",
+      "fetched_at": "2026-12-18T09:05:33.001419Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ff9aec7098cec1e8",
+      "url": "https://x.com/dani_avila7/status/2133747490725810317",
+      "title": "Thanks to the @ClickHouseDB team for contributing their MCP server and helping improve https://t.co/...",
+      "summary": "Thanks to the @ClickHouseDB team for contributing their MCP server and helping improve https://t.co/eQDBth4fJI\n\nAlready looking into the issue and working on the fix \ud83e\udee1",
+      "content": "Thanks to the @ClickHouseDB team for contributing their MCP server and helping improve https://t.co/eQDBth4fJI\n\nAlready looking into the issue and working on the fix \ud83e\udee1",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-18T02:13:39Z",
+      "fetched_at": "2026-12-18T09:05:33.001466Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "05edf6019c56f8f1",
+      "url": "https://x.com/sama/status/2133737249250693425",
+      "title": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game chang...",
+      "summary": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game changer for tech industry - coding, design, test\u2026",
+      "content": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game changer for tech industry - coding, design, test\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-18T01:32:57Z",
+      "fetched_at": "2026-12-18T09:05:35.721919Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7105272d3111920a",
+      "url": "https://x.com/steipete/status/2133719112744665590",
+      "title": "RT @robpalmer2: TypeScript 7.1 is out \ud83c\udf89\n\n\ud83d\udd36 Import Attributes\n\ud83d\udd36 Source Phase Imports\n\ud83d\udd36 Types: es2026\n...",
+      "summary": "RT @robpalmer2: TypeScript 7.1 is out \ud83c\udf89\n\n\ud83d\udd36 Import Attributes\n\ud83d\udd36 Source Phase Imports\n\ud83d\udd36 Types: es2026\n\ud83d\udd36 Types: Promise.allKeyed, Iterator.zip\u2026",
+      "content": "RT @robpalmer2: TypeScript 7.1 is out \ud83c\udf89\n\n\ud83d\udd36 Import Attributes\n\ud83d\udd36 Source Phase Imports\n\ud83d\udd36 Types: es2026\n\ud83d\udd36 Types: Promise.allKeyed, Iterator.zip\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-18T00:20:53Z",
+      "fetched_at": "2026-12-18T09:05:42.779808Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "453194794caa7d6e",
+      "url": "https://x.com/steipete/status/2133697964455735313",
+      "title": "RT @juokaz: Stripe cofounders on Instinct charging a 20-30% take rate on agentic commerce.\n\n\"Lol, go...",
+      "summary": "RT @juokaz: Stripe cofounders on Instinct charging a 20-30% take rate on agentic commerce.\n\n\"Lol, good luck.\" \n\nhttps://t.co/NASsBe9HlL htt\u2026",
+      "content": "RT @juokaz: Stripe cofounders on Instinct charging a 20-30% take rate on agentic commerce.\n\n\"Lol, good luck.\" \n\nhttps://t.co/NASsBe9HlL htt\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-17T22:56:51Z",
+      "fetched_at": "2026-12-18T09:05:42.779862Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "be9b71c29c80d614",
+      "url": "https://x.com/steipete/status/2133693063499530651",
+      "title": "RT @matteocollina: 9.8/10. RCE. Update now.",
+      "summary": "RT @matteocollina: 9.8/10. RCE. Update now.",
+      "content": "RT @matteocollina: 9.8/10. RCE. Update now.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-17T22:37:23Z",
+      "fetched_at": "2026-12-18T09:05:42.779899Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d6329bfadb40cdbd",
+      "url": "https://x.com/dani_avila7/status/2133682818827874594",
+      "title": "We just wrapped up our first Agent Stripe Community session, where we covered how to connect to the ...",
+      "summary": "We just wrapped up our first Agent Stripe Community session, where we covered how to connect to the Stripe MCP server, configure permissions, and run workflows\n\nThanks to everyone who joined the meetup!\n\nJoin the community to stay updated on upcoming events! https://t.co/NWIBUgk9pH",
+      "content": "We just wrapped up our first Agent Stripe Community session, where we covered how to connect to the Stripe MCP server, configure permissions, and run workflows\n\nThanks to everyone who joined the meetup!\n\nJoin the community to stay updated on upcoming events! https://t.co/NWIBUgk9pH",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T21:56:40Z",
+      "fetched_at": "2026-12-18T09:05:33.001523Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f834cb15b15f5930",
+      "url": "https://x.com/GeminiApp/status/2133676002941534625",
+      "title": "RT @_arsoncode: The @GeminiApp Agent is next level. It's filling all the gaps right now for me while...",
+      "summary": "RT @_arsoncode: The @GeminiApp Agent is next level. It's filling all the gaps right now for me while I'm out of tokens.",
+      "content": "RT @_arsoncode: The @GeminiApp Agent is next level. It's filling all the gaps right now for me while I'm out of tokens.",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-17T21:29:35Z",
+      "fetched_at": "2026-12-18T09:05:37.129776Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d575e75e60211690",
+      "url": "https://x.com/simonw/status/2133675858108026985",
+      "title": "Today's Datasette advent video is the first to feature a guest presenter - here's @agarcia_me demons...",
+      "summary": "Today's Datasette advent video is the first to feature a guest presenter - here's @agarcia_me demonstrating Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables https://t.co/QygsFPCOnG",
+      "content": "Today's Datasette advent video is the first to feature a guest presenter - here's @agarcia_me demonstrating Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables https://t.co/QygsFPCOnG",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-17T21:29:01Z",
+      "fetched_at": "2026-12-18T09:05:31.514637Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f9997a2c1f1f2e3b",
+      "url": "https://x.com/OpenAI/status/2133672576673026071",
+      "title": "We\u2019re publishing our first Public Benefit Impact Report that shows how we\u2019re working toward our miss...",
+      "summary": "We\u2019re publishing our first Public Benefit Impact Report that shows how we\u2019re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI\u2019s benefits\n- Protect",
+      "content": "We\u2019re publishing our first Public Benefit Impact Report that shows how we\u2019re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI\u2019s benefits\n- Protect",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-17T21:15:58Z",
+      "fetched_at": "2026-12-18T09:05:38.547051Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "65b6358c6bb29474",
+      "url": "https://x.com/steipete/status/2133663833923387632",
+      "title": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game chang...",
+      "summary": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game changer for tech industry - coding, design, test\u2026",
+      "content": "RT @gauravkheterpal: Dear @OpenAI &amp; @sama \n\nEveryone's talking about how SkyDive is a game changer for tech industry - coding, design, test\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-17T20:41:14Z",
+      "fetched_at": "2026-12-18T09:05:42.779936Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "994393c923db3c47",
+      "url": "https://x.com/steipete/status/2133642487512420571",
+      "title": "RT @FakePsyho: Another data point showing how crazy AI progress has been over the past few months.\n\n...",
+      "summary": "RT @FakePsyho: Another data point showing how crazy AI progress has been over the past few months.\n\nI'm currently revisiting the AWTF2026 c\u2026",
+      "content": "RT @FakePsyho: Another data point showing how crazy AI progress has been over the past few months.\n\nI'm currently revisiting the AWTF2026 c\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-17T19:16:24Z",
+      "fetched_at": "2026-12-18T09:05:42.779970Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4335f700c8354ef0",
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "title": "Companies building products on the Claude Platform can now offer their eligible customers zero data ...",
+      "summary": "Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\n\nRead more: https://t.co/O0o1v1Z88H",
+      "content": "Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\n\nRead more: https://t.co/O0o1v1Z88H",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-17T19:07:10Z",
+      "fetched_at": "2026-12-18T09:05:34.282310Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "85c762eb59c4d5c1",
+      "url": "https://x.com/dani_avila7/status/2133636234295828596",
+      "title": "https://t.co/xFTW7l37c6",
+      "summary": "https://t.co/xFTW7l37c6",
+      "content": "https://t.co/xFTW7l37c6",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T18:51:33Z",
+      "fetched_at": "2026-12-18T09:05:33.001553Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2502d3f1b5ea98e6",
+      "url": "https://x.com/bcherny/status/2133629545878319243",
+      "title": "RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the lang...",
+      "summary": "RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how t\u2026",
+      "content": "RT @ClaudeDevs: Our engineers who migrated the Messages API from Python to Rust barely knew the language.\n\n@arvin and @bharat discuss how t\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-17T18:24:59Z",
+      "fetched_at": "2026-12-18T09:05:29.818500Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "858c58d5e71f5d58",
+      "url": "https://x.com/bcherny/status/2133629401237741582",
+      "title": "RT @addyosmani: The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom...",
+      "summary": "RT @addyosmani: The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the C\u2026",
+      "content": "RT @addyosmani: The path to an AI-native SDLC: where and how to start\n\nhttps://t.co/4tTEuuQKL8\n\nFrom June to September, merged PRs to the C\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-17T18:24:24Z",
+      "fetched_at": "2026-12-18T09:05:29.818605Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4f5c864627a04cd2",
+      "url": "https://x.com/dani_avila7/status/2133624064262414413",
+      "title": "this \ud83d\udc47",
+      "summary": "this \ud83d\udc47",
+      "content": "this \ud83d\udc47",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T18:03:12Z",
+      "fetched_at": "2026-12-18T09:05:33.001587Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9068399662a0d1cb",
+      "url": "https://x.com/simonw/status/2133614615703736559",
+      "title": "RT @vastxie: \u518d\u8865\u4e00\u4e2aGPT-Astra 6.3\u7684\uff0c\u56e0\u4e3a\u662f\u7eaf\u5efa\u6a21\u7684\uff0c\u751a\u81f3\u53ef\u4ee5\u76f4\u51fa4K60\uff0c\u4f18\u5316\u4e86\u597d\u51e0\u7248\u4e86\uff0c\u6bd4\u7b2c\u4e00\u7248\u5403\u4e86\u83cc\u5b50\u90a3\u79cd\u4e71\u98d8\u7684\u597d\u591a\u4e86\u3002\n\n\u9650\u5236\u6b7b\u4e86\u53ea\u53ef\u4ee5\u7eaf\u4ee3\u7801\uff0c\u5404\u79cd\u6750\u8d28\uff0c\u7981\u6b62\u8d34\u56fe\uff0c\u5982...",
+      "summary": "RT @vastxie: \u518d\u8865\u4e00\u4e2aGPT-Astra 6.3\u7684\uff0c\u56e0\u4e3a\u662f\u7eaf\u5efa\u6a21\u7684\uff0c\u751a\u81f3\u53ef\u4ee5\u76f4\u51fa4K60\uff0c\u4f18\u5316\u4e86\u597d\u51e0\u7248\u4e86\uff0c\u6bd4\u7b2c\u4e00\u7248\u5403\u4e86\u83cc\u5b50\u90a3\u79cd\u4e71\u98d8\u7684\u597d\u591a\u4e86\u3002\n\n\u9650\u5236\u6b7b\u4e86\u53ea\u53ef\u4ee5\u7eaf\u4ee3\u7801\uff0c\u5404\u79cd\u6750\u8d28\uff0c\u7981\u6b62\u8d34\u56fe\uff0c\u5982\u679c\u653e\u5f00\u7684\u8bdd\uff0c\u7ee7\u7eed\u4f18\u5316\u8fd8\u662f\u6709\u63d0\u5347\u7a7a\u95f4\u7684\u3002\u2026 https://t.co/gVQZJ\u2026",
+      "content": "RT @vastxie: \u518d\u8865\u4e00\u4e2aGPT-Astra 6.3\u7684\uff0c\u56e0\u4e3a\u662f\u7eaf\u5efa\u6a21\u7684\uff0c\u751a\u81f3\u53ef\u4ee5\u76f4\u51fa4K60\uff0c\u4f18\u5316\u4e86\u597d\u51e0\u7248\u4e86\uff0c\u6bd4\u7b2c\u4e00\u7248\u5403\u4e86\u83cc\u5b50\u90a3\u79cd\u4e71\u98d8\u7684\u597d\u591a\u4e86\u3002\n\n\u9650\u5236\u6b7b\u4e86\u53ea\u53ef\u4ee5\u7eaf\u4ee3\u7801\uff0c\u5404\u79cd\u6750\u8d28\uff0c\u7981\u6b62\u8d34\u56fe\uff0c\u5982\u679c\u653e\u5f00\u7684\u8bdd\uff0c\u7ee7\u7eed\u4f18\u5316\u8fd8\u662f\u6709\u63d0\u5347\u7a7a\u95f4\u7684\u3002\u2026 https://t.co/gVQZJ\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-17T17:25:39Z",
+      "fetched_at": "2026-12-18T09:05:31.514722Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a13c7b0d443d7100",
+      "url": "https://x.com/GeminiApp/status/2133614195241558311",
+      "title": "RT @joshwoodward: Yesterday, people got access to the Gemini agent and immediately started asking fo...",
+      "summary": "RT @joshwoodward: Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default becaus\u2026",
+      "content": "RT @joshwoodward: Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default becaus\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-17T17:23:59Z",
+      "fetched_at": "2026-12-18T09:05:37.129900Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9ca209740229a4af",
+      "url": "https://x.com/claudeai/status/2133614049317257431",
+      "title": "RT @AnthropicAI: We\u2019ve worked with Claude to produce tens of thousands of candidate discoveries in m...",
+      "summary": "RT @AnthropicAI: We\u2019ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe\u2019re now sharing th\u2026",
+      "content": "RT @AnthropicAI: We\u2019ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology.\n\nWe\u2019re now sharing th\u2026",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-17T17:23:24Z",
+      "fetched_at": "2026-12-18T09:05:34.282400Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "10a52df0ac1587ec",
+      "url": "https://x.com/dani_avila7/status/2133610788044538342",
+      "title": "After years working in highly regulated industries, I think the biggest gap in coding agents today i...",
+      "summary": "After years working in highly regulated industries, I think the biggest gap in coding agents today is security and governance\n\nA lot of teams chased benchmark scores and flashy video game demos. \n\nThe companies I worked with wanted a coding agent that could meet their compliance",
+      "content": "After years working in highly regulated industries, I think the biggest gap in coding agents today is security and governance\n\nA lot of teams chased benchmark scores and flashy video game demos. \n\nThe companies I worked with wanted a coding agent that could meet their compliance",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-17T17:10:27Z",
+      "fetched_at": "2026-12-18T09:05:33.001644Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "54dd65fb86a55313",
+      "url": "https://x.com/sama/status/2133585824549941633",
+      "title": "RT @tdinh_me: I'd call this BS.\n\nLet's me try this myself. Will report back in like an hour.",
+      "summary": "RT @tdinh_me: I'd call this BS.\n\nLet's me try this myself. Will report back in like an hour.",
+      "content": "RT @tdinh_me: I'd call this BS.\n\nLet's me try this myself. Will report back in like an hour.",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-17T15:31:15Z",
+      "fetched_at": "2026-12-18T09:05:35.722112Z",
       "score": null,
       "score_reason": "",
       "tier": "",
