@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T12:53:49.986721+00:00",
+  "exported_at": "2026-12-19T15:21:29.927369+00:00",
   "period_hours": 168,
-  "total": 3112,
+  "total": 3111,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11385,26 +11385,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-12T20:00:22Z",
       "fetched_at": "2026-12-13T06:25:57.286776Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "51c4f952041b2f75",
-      "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
-      "title": "Earning Autonomy: From Missions to Workstreams \u2014 Luke Alvoeiro, Factory",
-      "summary": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis is measurable quality and accountable autonomy.\n\nSpeaker info:\n- https://github.com/lukealvoeiro\n- https://docs.factory.com/workstreams/overview\n\nTimestamps:\n0:00 - Introduction: the software factory\n2:09 - What Missions taught Factory\n3:55 - An operating system for coding agents\n5:45 - Scalable sandbox environments\n6:54 - Workstreams: goals, identity and orchestration\n9:28 - Earning autonomy one checkpoint at a time\n10:18 - Shared memory and agent collaboration\n11:30 - Validation and learning from production\n13:31 - Workstreams in production and choosing a signal",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-12T14:00:33Z",
-      "fetched_at": "2026-12-12T14:49:00.159607Z",
       "score": null,
       "score_reason": "",
       "tier": "",
