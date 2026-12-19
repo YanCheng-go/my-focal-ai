@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T00:28:15.699606+00:00",
+  "exported_at": "2026-12-19T03:28:01.433555+00:00",
   "period_hours": 168,
-  "total": 3103,
+  "total": 3105,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -64577,48 +64577,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "6134a7d7e641b796",
-      "url": "https://x.com/trq212/status/2131588023511032238",
-      "title": "you have to start somewhere https://t.co/YCq4EknZi1",
-      "summary": "you have to start somewhere https://t.co/YCq4EknZi1",
-      "content": "you have to start somewhere https://t.co/YCq4EknZi1",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-12-12T03:12:42Z",
-      "fetched_at": "2026-12-15T19:16:46.532987Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5158d718d0271758",
-      "url": "https://x.com/simonw/status/2131562604263014586",
-      "title": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenA...",
-      "summary": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
-      "content": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
-      "source_name": "@simonw",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "tooling",
-        "open-source"
-      ],
-      "author": "simonw",
-      "published_at": "2026-12-12T01:31:42Z",
-      "fetched_at": "2026-12-15T19:16:51.947419Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -66947,6 +66905,89 @@
       "author": "openai",
       "published_at": "2026-12-18T22:30:17Z",
       "fetched_at": "2026-12-19T00:28:07.618585Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cc8de6309b4281c1",
+      "url": "https://x.com/dani_avila7/status/2134113356667843046",
+      "title": "Wow this is a great announcement for the next Stripe Agent Community meetup \ud83d\udc40",
+      "summary": "Wow this is a great announcement for the next Stripe Agent Community meetup \ud83d\udc40",
+      "content": "Wow this is a great announcement for the next Stripe Agent Community meetup \ud83d\udc40",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-19T02:27:28Z",
+      "fetched_at": "2026-12-19T03:27:48.759375Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "31ae0bb8b32a7d23",
+      "url": "https://x.com/trq212/status/2134084249175404705",
+      "title": "over the holidays I\u2019ll try and do a livestream with some cracked game design friends like @OdyLUNCHB...",
+      "summary": "over the holidays I\u2019ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+      "content": "over the holidays I\u2019ll try and do a livestream with some cracked game design friends like @OdyLUNCHBOY (one of the creators of TFT)",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-19T00:31:49Z",
+      "fetched_at": "2026-12-19T03:27:43.655218Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6134a7d7e641b796",
+      "url": "https://x.com/trq212/status/2131588023511032238",
+      "title": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "summary": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "content": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-12T03:12:42Z",
+      "fetched_at": "2026-12-15T19:16:46.532987Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5158d718d0271758",
+      "url": "https://x.com/simonw/status/2131562604263014586",
+      "title": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenA...",
+      "summary": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
+      "content": "It's December 11th... do we think we'll end the year with Gemini 4 Neon, Claude Fable 5.2, and OpenAI GPT-6.3 Astra, or do any of the top three labs have one more model release in store for us?",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-12T01:31:42Z",
+      "fetched_at": "2026-12-15T19:16:51.947419Z",
       "score": null,
       "score_reason": "",
       "tier": "",
