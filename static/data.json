@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-19T06:01:15.436295+00:00",
+  "exported_at": "2026-12-19T08:16:41.112502+00:00",
   "period_hours": 168,
-  "total": 3110,
+  "total": 3111,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -67029,6 +67029,27 @@
       "author": "dani_avila7",
       "published_at": "2026-12-19T03:36:58Z",
       "fetched_at": "2026-12-19T06:01:02.905102Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a83d04c5085ce83e",
+      "url": "https://x.com/trq212/status/2134177745525711082",
+      "title": "composer predictions are so good its crazy",
+      "summary": "composer predictions are so good its crazy",
+      "content": "composer predictions are so good its crazy",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-19T06:43:20Z",
+      "fetched_at": "2026-12-19T08:16:22.574281Z",
       "score": null,
       "score_reason": "",
       "tier": "",
