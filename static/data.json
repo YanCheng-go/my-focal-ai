@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T10:29:40.713731+00:00",
+  "exported_at": "2026-12-21T12:31:12.915958+00:00",
   "period_hours": 168,
-  "total": 3138,
+  "total": 3136,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -15372,25 +15372,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-14T14:00:26Z",
       "fetched_at": "2026-12-15T11:27:55.545607Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4a3bf29d1cc349a6",
-      "url": "https://www.youtube.com/watch?v=-Mip_TAht3M",
-      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
-      "summary": "Learn more about AI Agent Frameworks here \u2192 https://ibm.biz/~Xw201uJfA\n\nBig coding tasks can overwhelm even capable AI agents. Sam Anthony compares BMAD and GSD across planning, specs, subagents, and context engineering. Learn which agentic coding approach fits complex planning, focused execution, or neither.\n\n 00:00 \u2013 See Why Large Agentic Coding Tasks Break Down\n 00:29 \u2013 Compare BMAD vs. GSD for AI Coding\n 01:15 \u2013 Understand the BMAD Method\n 02:19 \u2013 Use Spec-Driven Development to Ground AI Agents\n 03:37 \u2013 Understand How GSD Tackles Context Rot\n 05:01 \u2013 Give Coding Agents Focused Context\n 05:29 \u2013 Delegate Work to Fresh Subagents\n 06:12 \u2013 Compare BMAD and GSD Side by Side\n 07:18 \u2013 Choose BMAD, GSD or Neither\n 08:01 \u2013 Balance Structure, Context & Agentic Coding Overhead\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~0xzoq2p98\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#gsd #agenticcoding #aicodingagents #contextengineering \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-14T12:00:00Z",
-      "fetched_at": "2026-12-14T14:08:08.203205Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -51557,27 +51538,6 @@
       "author": "",
       "published_at": "2026-12-14T16:59:59Z",
       "fetched_at": "2026-12-15T11:27:58.898424Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "062ab09e0119b326",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-14T12:00:00Z",
-      "fetched_at": "2026-12-15T11:27:58.016119Z",
       "score": null,
       "score_reason": "",
       "tier": "",
