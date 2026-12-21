@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T08:16:04.069594+00:00",
+  "exported_at": "2026-12-21T10:29:40.713731+00:00",
   "period_hours": 168,
-  "total": 3136,
+  "total": 3138,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -63980,27 +63980,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "4ca249b4cf0cdaa8",
-      "url": "https://x.com/GeminiApp/status/2132390216187121819",
-      "title": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nan...",
-      "summary": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nano Banana 3 in Gemini. Type @ stylename\u2026",
-      "content": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nano Banana 3 in Gemini. Type @ stylename\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-14T08:20:20Z",
-      "fetched_at": "2026-12-15T19:17:33.932119Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -67115,6 +67094,67 @@
       "author": "dani_avila7",
       "published_at": "2026-12-20T14:50:34Z",
       "fetched_at": "2026-12-21T08:15:52.348971Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5283ae5d3b0185cc",
+      "url": "https://x.com/steipete/status/2134957636571533349",
+      "title": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies...",
+      "summary": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies, is going to hurt the Open Source comm\u2026",
+      "content": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies, is going to hurt the Open Source comm\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-21T10:22:20Z",
+      "fetched_at": "2026-12-21T10:29:37.281829Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "eca4b9c0a1f4b560",
+      "url": "https://x.com/steipete/status/2134955673494630474",
+      "title": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier m...",
+      "summary": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier models: Muse-Glimmer 30B, Qwen4-35B, Dee\u2026",
+      "content": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier models: Muse-Glimmer 30B, Qwen4-35B, Dee\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-21T10:14:32Z",
+      "fetched_at": "2026-12-21T10:29:37.281904Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4ca249b4cf0cdaa8",
+      "url": "https://x.com/GeminiApp/status/2132390216187121819",
+      "title": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nan...",
+      "summary": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nano Banana 3 in Gemini. Type @ stylename\u2026",
+      "content": "RT @GoogleIndia: Made these without typing a single prompt\nExplore new styles and templates with Nano Banana 3 in Gemini. Type @ stylename\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-14T08:20:20Z",
+      "fetched_at": "2026-12-15T19:17:33.932119Z",
       "score": null,
       "score_reason": "",
       "tier": "",
