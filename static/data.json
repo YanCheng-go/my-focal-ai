@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T19:53:27.373262+00:00",
+  "exported_at": "2026-12-21T22:14:09.121662+00:00",
   "period_hours": 168,
-  "total": 3143,
+  "total": 3142,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11554,26 +11554,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-15T12:00:27Z",
       "fetched_at": "2026-12-16T17:15:29.794400Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ad9b05aeee993416",
-      "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
-      "title": "Multiplayer Software Factories \u2014 Patrick Debois, Tessl",
-      "summary": "When every teammate runs coding agents, one main branch and one shared backlog become coordination problems. Patrick Debois maps the shift from solo coding to multiplayer software factories: dividing ownership, isolating context, resolving conflicting intent and testing combinations of changes. He connects those technical patterns to shared decisions, review risk and factory maintenance, then takes audience questions about budgets, product choices and the evolving delivery stack.\n\nSpeaker info:\n- https://jedi.be/blog/\n- https://concurrent.cd/\n\nTimestamps:\n0:00 - Why software factories become multiplayer\n2:37 - Agent conflicts, CI costs and maintenance\n5:29 - Splitting work and ownership\n7:31 - Isolating more than code\n8:37 - Negotiating scope and resolving conflicts\n10:14 - Testing the combined intent of changes\n11:41 - Merge trains and speculative queues\n13:20 - Humans and agents on one shared board\n15:45 - Fast feedback and human handoffs\n17:35 - Shared decisions and smaller reviews\n19:05 - Risk, canaries and recovery\n21:47 - Keeping the team informed\n23:14 - Becoming a factory engineer\n24:54 - Q&amp;A: deciding what to build\n27:12 - Q&amp;A: budgets and factory maintenance\n28:34 - Q&amp;A: platforms and familiar concurrency lessons",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-14T20:00:04Z",
-      "fetched_at": "2026-12-15T11:27:55.545590Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -40632,27 +40612,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "227cc7531f91ba32",
-      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-      "summary": "",
-      "content": "",
-      "source_name": "Hugging Face Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open-source",
-        "huggingface"
-      ],
-      "author": "",
-      "published_at": "2026-12-14T21:49:44Z",
-      "fetched_at": "2026-12-15T11:28:03.036680Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "d720bc99767b45ab",
       "url": "https://arxiv.org/abs/2612.26929",
       "title": "Human brain maps shape psychological response profiles in LLMs",
@@ -40668,27 +40627,6 @@
       "author": "Leo Chi U Seak, Veith Weilnhammer, Raymond J. Dolan",
       "published_at": "2026-12-17T05:00:00Z",
       "fetched_at": "2026-12-17T05:54:04.215189Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "58926af85402ff21",
-      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
-      "title": "How we rebuilt LangSmith Chat into a persistent agent",
-      "summary": "<p>As models and agent harnesses get better at long-running work, people are giving agents bigger goals. That's what <a href=\"https://www.langchain.com/blog/building-persistent-agents\">persistent agents</a> are designed for. They\u2019re always-on agents that work toward a specific outcome, with access to the teams, tools, and context needed to make progress.</p><p>We\u2019ve been moving our own agents in that direction at LangChain. LangSmith Chat started as a chatbot to answer questions about your agent\u2019s traces. You could give it a one-off request: <em>\u201cWhy did our support agent escalate this ticket to a human?\u201d</em> But it was less capable of handling long-running, goal-oriented analysis, like <em>\u201cHelp our support agent resolve more tickets on its own\u201d</em> or <em>\u201cGive me a daily update on the most common user requests.\u201d</em></p><p>That\u2019s why we\u2019ve unified LangSmith Chat with LangSmith Engine. Now, users get the power of a persistent agent in a chat interface that is:</p><ul><li><strong>Goal-oriented.</strong> Users can ask Engine to set <a href=\"https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine\">goals</a>. Engine continuously works towards them by scanning production traces and recommending corresponding agent changes.</li><li><strong>Proactive.</strong> Users can ask Engine to perform ongoing analysis, provide regular follow-ups, and set alerts, dashboards, monitors, and other LangSmith resources on their behalf.</li><li><strong>Multiplayer and multi-surface.</strong> We brought Engine into Slack, where your whole team can work alongside it to investigate and improve your agents.</li></ul><p>Here\u2019s how we did it and what we learned along the way.</p><h2>Part 1: Engineering an agent for more complex work</h2><p>Users can now chat with Engine so it performs work alongside you in LangSmith. It analyzes your data at scale, builds evaluators and datasets, and sets up online evaluation and alerts. We built it on the rest of the LangSmith platform, with four patterns you can apply to your own agent.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20234490302890e5342a46_ask-engine-02-architecture.png\" /></div></figure><h3>Build evals from real usage, then change with confidence</h3><p>Adding these capabilities meant big changes to Engine's runtime and code, including a full rewrite from TypeScript to Python that started with a single 50,000-line pull request. Agents are hard to change safely. A prompt tweak that fixes one question can break the agent in other places, often in subtle ways that are only obvious when end users interact with them.</p><p>A robust eval suite and study eval harness let us make all of these changes in under a month without negative user impact. Four choices made it something we could trust:</p><ul><li><strong>Tasks come from real usage.</strong> The 61 tasks mirror what people actually ask Engine, and how often: phrases they typed, suggested prompts they clicked, production failures (five first spotted by Engine itself), and a few designed cases that traffic hasn't reached yet.</li><li><strong>Every change runs through a versioned LangSmith instance.</strong> Each attempt gets its own <a href=\"https://github.com/laude-institute/harbor\">Harbor</a> sandbox with a full LangSmith backend restored from a pinned snapshot. Engine runs its production code against the same dataset every time, so a new score means the agent changed, not the data.</li><li><strong>Grading checks the outcome and the path.</strong> An <a href=\"https://www.langchain.com/resources/llm-as-a-judge\">LLM-as-judge</a> reads the whole trajectory against yes/no checks, and code evaluators check what Engine actually changed. It can't pass by describing the right action without taking it.</li><li><strong>The checks are tested before running the agent in production.</strong> Each task has a right answer and a plausible wrong one, and the checks must pass the first and fail the second before any run.</li></ul><p>For example, one task opens a trace where an agent answered without ever reading its search results, because they were too large and were silently swapped for a placeholder. To pass, Engine has to spot that. Calling it a tool error, when every step succeeded, fails.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20237cef7c6566498a394d_engine-eval-v3.png\" /></div></figure><p>The old and new versions answer the same tasks side by side, so a regression shows up as a lower eval score. You can build the same loop for your own agent with <a href=\"https://docs.langchain.com/langsmith/evaluation-concepts\">LangSmith datasets and experiments</a>.</p><h3>Run on infra built for persistent agents</h3><p>Engine's chat runs on <a href=\"https://docs.langchain.com/langsmith/python/managed-agents-overview\">Managed Agents</a>, the same runtime you can deploy your own agents on. It gave us a sandbox per conversation for running code and a subagent for long, multi-step questions. It also summarizes long threads, runs scheduled jobs, and deploys with every release, all of which we would otherwise have built and maintained ourselves. This is what lets Engine take on large analyses, check back on a schedule, and edit a custom app inside that app's own sandbox, with none of that code ours to own.</p><p>The sandbox is the clearest example. Each conversation gets its own LangSmith sandbox with no credentials inside and limited network access. Engine can pull your runs, crunch them in Python, and chart the result without that code touching our servers or your secrets. Scheduled checks work the same way. Each one is a scheduled job owned by the person who asked, so it runs with their permissions and nobody else's.</p><p>If your agent needs a sandbox, subagents, or schedules, you can get them the same way by deploying it on <a href=\"https://docs.langchain.com/langsmith/python/managed-agents-overview\">Managed Agents</a>.</p><h3>Give your agent scalable tool access</h3><p>Engine gets its LangSmith tools from the <a href=\"https://docs.langchain.com/langsmith/langsmith-mcp-server\">LangSmith MCP Server</a>, the same one your own agents and coding assistants can use. It calls the server as the person asking, so it can only do what they could. Two things made this work at Engine's size:</p><ul><li><strong>Tool search.</strong> About 100 tool schemas would add roughly 20k tokens to every model call. Deferred loading sends only the tools the model searches for.</li><li><strong>New tools for free.</strong> When the MCP server gained online-evaluation and automation-rule tools, Engine could use them the day they shipped, with no change to Engine.</li></ul><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20238dfc65d4106bca481a_ask-engine-04-tool-search.png\" /></div></figure><p>Engine can now call nearly three times as many tools as before. We maintain only 16 of them ourselves, for things only a chat agent can do, like moving you to a page or replying in Slack. Everything else comes from the MCP server, which let us delete about 24,700 lines of hand-written tool code.</p><p>Our rule now is that any LangSmith operation the agent needs goes into the MCP server, where every agent gets it. You can apply the same rule to your own product, and the <a href=\"https://docs.langchain.com/langsmith/langsmith-remote-mcp\">LangSmith Remote MCP</a> shows what that looks like.</p><h3>Engine catches the hard to find failures</h3><p>The worst agent bugs don't throw errors. A step reports success, the answer looks plausible, and nothing in your logs looks wrong, so you only hear about it from a user, if at all. No one can read every trace by hand, but Engine can. Its own traces go to a LangSmith project that Engine watches, the same way it would watch your agent. It screens new traces for anything that looks wrong, investigates the likely problems across many traces, and groups what it finds into issues, each with the traces as evidence. When the cause is clear, it proposes the fix, down to a pull request. (For how Engine does this at scale, see <a href=\"https://www.langchain.com/blog/how-we-built-langsmith-engine-our-agent-for-improving-agents\">How we built LangSmith Engine</a>.)</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2023a7ef7c6566498a72c3_engine-bug-fix-v2.png\" /></div></figure><p>An example of one error Engine caught: when a long reply hit the model's output limit in the middle of a tool call, the parser closed the half-written arguments, so the call still ran. A file write cut off mid-content saved half a file and reported success. Engine found its root cause and drafted a fix, which we reviewed and shipped.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2023b3fc65d4106bca5d2a_ask-engine-05-engine-loop.png\" /></div></figure><p>You can use <a href=\"https://docs.langchain.com/langsmith/engine\">Engine</a> to improve your own agents. Tell it your agent improvement goals, and let it push them forward with focused recommendations.</p><h2>Part 2: Engine where your team works</h2><p>Users can now chat with Engine in Slack to do all the same work they do in LangSmith. Building that support was mostly about managing who is asking, what they're allowed to see, and when the agent should speak at all.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2023c1b668b699047f3af0_ask-engine-06-slack-turn-flow.png\" /></div></figure><h3>Answer the question where it's asked</h3><p>Engine now answers in Slack, right in the thread where someone asks why the support bot is failing. Mention <code>@LangSmith Engine</code> in a channel or DM it to start an investigation. On a mention, it reads the thread first, so it starts from the conversation instead of a blank prompt, and it can tag the teammate who owns the agent in its reply.</p><h3>Act as the person asking</h3><p>In LangSmith's UI, identity is simple to manage: the chat panel runs inside your session, and user access is managed by admins. Slack is different. One bot operates in a channel full of people with different levels of system access. The obvious design is to give the bot a service key and answer everyone with it, but then the bot becomes a way around permissions. Anyone in the channel can read whatever the bot can. So we set one rule: Engine has no access of its own and every turn runs as the person who sent the message. Holding to that rule raised three problems.</p><p><strong>A Slack user is not a LangSmith user.</strong> Slack only tells Engine that user <code>U123</code> in workspace <code>T456</code> sent a message. That ID means nothing to LangSmith, and the same ID can show up in two different Slack workspaces. One person may also belong to several LangSmith workspaces. Bridging the two systems ourselves would have meant building:</p><ul><li>a user-mapping table</li><li>an OAuth flow</li><li>encrypted storage for every user's credentials</li><li>token refresh and revocation</li></ul><p>All of that is security-critical code with nothing to do with agents, and a bug in any of it leaks someone's data into a shared channel.</p><p><a href=\"https://docs.langchain.com/langsmith/agent-auth\">Agent Auth</a> gives us that layer as a service. Each Slack user becomes a principal, identified by provider (Slack), issuer (Slack workspace), and subject (user ID), so identities from different Slack workspaces don't conflict. When they sign in to LangSmith, they pick a workspace, and the result is stored as a grant on that principal. On each turn, Engine exchanges the grant for an OAuth access token, already scoped to the workspace they chose. Every LangSmith call in the turn carries that token. LangSmith's API then enforces the user's permissions exactly as it would in the UI. Engine stores no users and no credentials of its own.</p><p><strong>Investigations outlive their credentials.</strong> We wanted short-lived tokens, so a leaked one has a small blast radius. But a deep investigation can run longer than any one token. Engine never stores a token; it fetches one again each time it needs it. When the token in use is close to expiring, the agent pauses itself, the worker fetches a fresh token, and the run picks up where it stopped, up to 20 times in one turn. The long-lived Slack bot token never enters the agent. Agent input is checkpointed and traced, so the bot token would end up in both. All Slack reads happen outside the agent instead.</p><p><strong>One thread across multiple users.</strong> Picture this. Jamie, who can see the production project, asks Engine in a thread why the support bot's error rate jumped, and Engine answers with numbers from production traces. Then Dev, who can only see staging, replies in the same thread: \"@LangSmith Engine which tools are failing?\" If the whole thread shared one agent conversation, Dev's turn would carry on from Jamie\u2019s context, including production data Dev was never allowed to fetch.</p><p>So underneath one Slack thread, Engine keeps a separate conversation per person, with its ID derived from the workspace, channel, thread, and user. Jamie\u2019s turns go to Jamie\u2019s conversation and Dev's go to Dev's, and the server lets only the owner read or continue each one. Dev's turn still sees the Slack thread itself, including Engine's reply to Jamie, because Dev can already read that in Slack. But any new lookups run with Dev's access. If Dev asks the same question Jamie did, Dev gets the staging answer, not Jamie\u2019s.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2023df2912408d22aa8d84_jamie-chen.png\" /></div></figure><p>You can give your own agent the same per-person identity with <a href=\"https://docs.langchain.com/langsmith/agent-auth\">Agent Auth</a>.</p><h3>Know when to stay quiet</h3><p>Engine only joins in the conversation when a message might be for it, since an agent that talks too much in a team channel usually gets muted. People often keep threads going without tagging the bot, so in a thread Engine has already answered in, a reply without a mention first goes to a small decision model, which decides whether the message could be for the bot. Conversations between people stay between people.</p><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b2023f68d39a9adc0a47a0c_ask-engine-08-stay-quiet.png\" /></div></figure><p>When it does answer, Engine posts only by calling an explicit <code>slack_reply</code> tool, a pattern we borrowed from <a href=\"https://www.langchain.com/blog/second-frontier-of-intelligence\">Robin</a>, our internal agent. The tool's description includes the rule, which is one sentence with the outcome and a link by default, plus a native Slack chart or table when the numbers call for one. Working notes and follow up offers like, \"want me to also\u2026?\" are prevented from reaching the thread, and a sibling tool lets Engine decide to say nothing. To copy this, give your agent one tool to reply and one to stay silent, and write the reply rules into their descriptions.</p><h3>Turn a question into ongoing work</h3><p>A chat answer ends when the turn ends. A persistent agent has to keep working after everyone has left the thread: re-check a metric tomorrow, post when something changes, stop when the job is done. Doing that raised three problems.</p><p><strong>The work has to run without anyone in the chat.</strong> Persistent work needs two things a chat request can't give you: a worker for long jobs, and a scheduler for jobs that start later. We got both from Managed Agents, without having to build them ourselves.</p><ul><li><strong>The worker.</strong> Slack expects an acknowledgment within seconds, and an investigation can take many minutes, so every Slack message becomes a background run. The webhook returns at once, and the run persists beyond the serve that accepted the request. A second message sent mid-run waits in line instead of racing the first. If a worker fails partway, the retry tells you instead of quietly running your request twice. Inside the run, Engine can hand long lookups to a subagent, crunch data in a sandbox that persists across turns, and summarize older messages as the thread nears the model's context limit.</li><li><strong>The scheduler.</strong> \"Look again in 5 minutes\", \"every Monday at 9am\", and \"keep an eye on this for 24 hours\" all become a <a href=\"https://docs.langchain.com/langsmith/cron-jobs\">cron job</a> on the same runtime: a one-time check, a recurring one, or a recurring one with an end date. Each job is tied to the person who asked and the Slack thread it came from. When it fires, it runs as that person, using the same identity checks as a live turn. If they've lost access since, the job deletes itself and says so in the thread. A job also deletes itself before its last run, so a retry can't post twice.</li></ul><p><strong>Remembering the last run.</strong> A weekly report is most useful if it retains awareness of reports week over week. A scheduled check runs on the same conversation as the original request, so it has its own earlier results. It also re-reads the Slack thread up to the moment it fires, so it sees anything teammates added since. Whether to post is the model's call: it replies with the stay-silent tool unless there's news since the last result, and it stops the schedule itself once the stop condition is met. When there's nothing new to report on Monday, no report is sent.</p><p><strong>Not everything should be an agent run.</strong> Waking a model every five minutes to compare a number against 10% is wasteful. So Engine picks the cheapest primitive that does the job:</p><ul><li>A threshold (\"tell me if thumbs-down goes above 10%\") becomes a <a href=\"https://docs.langchain.com/langsmith/alerts\">LangSmith alert</a> rule that posts to the channel, created only after you confirm it with a button.</li><li>A question that needs judgment each time becomes a scheduled check.</li><li>An open-ended outcome (\"help this agent resolve more tickets\") becomes an <a href=\"https://docs.langchain.com/langsmith/engine-goals\">Engine goal</a>. Engine interviews you in the thread to pin down the metric, then hands the goal to Engine's continuous investigation loop.</li></ul><figure class=\"w-richtext-align-normal w-richtext-figure-type-image\"><div><img alt=\"\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b20241539299fff2b6310f3_ask-engine-09-scheduled-check.png\" /></div></figure><p>When people ask your own agent to keep an eye on something, give it tools that create <a href=\"https://docs.langchain.com/langsmith/alerts\">alerts</a> and <a href=\"https://docs.langchain.com/langsmith/cron-jobs\">schedules</a>, bind each job to the person who asked, and let the agent decide when there isn't anything worth saying.</p><h2>Build your agent the same way</h2><p>Extending Engine into a persistent agent you can invoke from anywhere taught us some useful patterns for agentic assistants that you can bring into your own agent development:</p><ol><li><strong>Build the eval suite first.</strong> Grade what the agent does as well as what it says, and every big change gets cheaper. Start with <a href=\"https://docs.langchain.com/langsmith/evaluation-concepts\">LangSmith Evaluation</a>.</li><li><strong>Cut your infra overhead.</strong> Sandboxes, subagents, and schedules from a managed runtime are features you ship instead of systems you maintain. See <a href=\"https://docs.langchain.com/langsmith/python/managed-agents-overview\">LangSmith Managed Agents</a>.</li><li><strong>Expose your product to agents only once.</strong> Put your product behind an MCP server and make your own agent a client of it, so every other agent gets the same tools. See the <a href=\"https://docs.langchain.com/langsmith/langsmith-mcp-server\">LangSmith MCP Server</a>.</li><li><strong>Act as the user, especially where many people are watching.</strong> An agent earns trust in a team's channel by knowing who is asking, what they can see, and when to stay quiet. See <a href=\"https://docs.langchain.com/langsmith/agent-auth\">Agent Auth</a>.</li><li><strong>Let an agent improve your agent.</strong> Trace everything and let Engine find the bugs you would otherwise hear about from users. See <a href=\"https://docs.langchain.com/langsmith/engine\">LangSmith Engine</a>.</li></ol><h2>Try it</h2><p>You can chat with Engine in <a href=\"https://smith.langchain.com/\">LangSmith</a> today: open it from the Engine icon on any page. If you've used LangSmith Chat, you'll find Engine in the same place.</p><p>To use it in Slack, connect the LangSmith Engine app from the banner in Engine and mention @LangSmith Engine in any channel.</p><p>New to LangSmith? Our Plus Plan and Engine usage are both free through December 31st.</p>",
-      "content": "",
-      "source_name": "Langchain Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open source",
-        "langchain"
-      ],
-      "author": "Vishnu Suresh, Tom Nguyen",
-      "published_at": "2026-12-14T20:53:00Z",
-      "fetched_at": "2026-12-15T11:28:08.012298Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -47208,27 +47146,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "974ad9b2839a5e5f",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "title": "OpenAI and NORAD bring more holiday magic to \u201cNORAD Tracks Santa\u201d",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-14T20:00:00Z",
-      "fetched_at": "2026-12-15T11:27:58.016091Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "9df4f57c834ef50f",
       "url": "https://arxiv.org/abs/2612.24094",
       "title": "Smoothed Online Learning with Strongly Convex Losses",
@@ -51343,29 +51260,6 @@
       "author": "Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao, Kangheng Lin, Yichen Zhang, Zefeng Zhang, Shuaiyi Nie, Zhenyu Zhang,  YY",
       "published_at": "2026-12-16T05:00:00Z",
       "fetched_at": "2026-12-16T05:57:33.867663Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8d0fc907d526eb35",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "title": "v2.1.347",
-      "summary": "<h2>What's changed</h2>\n<ul>\n<li>Added <code>/eval-builder</code> (beta on paid Claude plans) to test <code>/code-review</code> on your past pull requests and see if a <code>REVIEW.md</code> change helps</li>\n<li>Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press <code>ctrl+x y</code> to always allow it or <code>ctrl+x o</code> to allow it once</li>\n<li>Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)</li>\n<li>Added a check on macOS, Linux and WSL that refuses to <code>rm</code> your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder</li>\n<li>Added <code>/desktop</code> and <code>claude --desktop</code> for people signed in with an API key or a Console account; <code>/desktop</code> asks before it copies your session to Claude Desktop</li>\n<li>Added company sign-in through device management: set <code>inferenceIdpOidc</code> and <code>ANTHROPIC_BASE_URL</code> in managed settings, and people sign in through your identity provider with no <code>apiKeyHelper</code> script</li>\n<li>Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in <code>claude -p</code>, if an admin sets <code>disableDirectMcpSkills</code> to <code>false</code> in managed settings</li>\n<li>Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; <code>CLAUDE_CODE_DISABLE_MCP_TASKS=1</code> turns them off</li>\n<li>Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in <code>claude -p</code>, and as a date in <code>claude auth status</code></li>\n<li>Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and <code>user:password@</code> in endpoints</li>\n<li>Added search to Claude's Artifact tool, so that it can find your artifacts by title</li>\n<li>Added a warning when removing a plugin marketplace or running <code>claude plugin prune</code> can't delete a plugin's saved options or secrets</li>\n<li>Added a warning to <code>/logout</code> and <code>claude auth logout</code> that names the MCP server logins that could not be revoked</li>\n<li>Fixed Claude being told to carry on with its last task and ask you nothing after <code>/compact</code>, or when a compaction runs just before your new prompt</li>\n<li>Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions</li>\n<li>Fixed <code>WebFetch</code> allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an <code>ask</code> rule for <code>Agent</code> made them ask, or fail in <code>claude -p</code></li>\n<li>Fixed Claude Code telling you to run <code>/login</code> or sign in when a firewall, proxy or organization policy refuses a request (403)</li>\n<li>Fixed Re-authenticate in <code>/mcp</code> signing you out of some servers; to revoke the old token, choose Clear authentication first (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/113862\">#113862</a>)</li>\n<li>Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them</li>\n<li>Fixed messages from a channel (<code>--channels</code>) being lost in the terminal when it sent them before Claude Code had listed its tools</li>\n<li>Fixed <code>claude --continue</code> in a worktree opening an old copy of a Claude Desktop conversation, and <code>/resume</code> listing a stopped background conversation twice or giving Claude an old <code>CLAUDE.md</code></li>\n<li>Fixed <code>/rewind</code> leaving agents running that the removed messages had started, and not saying when a file has no usable backup; <code>--rewind-files</code> now exits with status 1 if that left nothing restored</li>\n<li>Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to <code>MEMORY.md</code></li>\n<li>Fixed Claude deleting or overwriting the wrong cells in Jupyter notebooks whose cells have no IDs</li>\n<li>Fixed subagents restarting after you stop them if a late message arrives from the Claude app, and \"Send now\" sometimes stopping a subagent instead of moving it to the background</li>\n<li>Fixed subagents being unable to write <code>.md</code> files whose names start with report, summary, findings or analysis (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/44657\">#44657</a>, <a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/81475\">#81475</a>)</li>\n<li>Fixed subagents and tools being unable to open images that you send while Claude is working</li>\n<li>Fixed prices such as <code>$20</code> in skills and commands being overwritten by arguments; <code>$N</code> is now one digit, so use <code>$ARGUMENTS[10]</code> for later ones (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/87109\">#87109</a>)</li>\n<li>Fixed plugins in your own <code>enabledPlugins</code> settings not loading when they weren't on your computer yet (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/76759\">#76759</a>), and claude.ai plugins never loading in short <code>claude -p</code> runs</li>\n<li>Fixed sessions with <code>--plugin-dir</code>, <code>--mcp-config</code> or <code>--agents</code> still being refused after an admin removed <code>disableSideloadFlags</code> from server-managed settings</li>\n<li>Fixed <code>SessionStart</code> hooks that append to <code>CLAUDE_ENV_FILE</code> adding the same lines at every resume and compaction, which could make every Bash command fail</li>\n<li>Fixed <code>SessionStart</code> hook messages not showing after <code>/clear</code>, plain text from <code>mcp_tool</code> hooks on a prompt not reaching Claude, and plugin <code>InstructionsLoaded</code> hooks not running as <code>claude -p</code> starts</li>\n<li>Fixed typing freezing for seconds when a hook's <code>watchPaths</code> names a huge folder, or at startup when your keybindings file is very large</li>\n<li>Fixed Enter, pressed to send a message at startup, accepting the offer to try fullscreen instead, which restarted Claude Code and lost the message</li>\n<li>Fixed every turn failing after <code>/effort</code> or a compaction behind a gateway that drops or rewrites effort settings, and turns failing behind LiteLLM when it falls back to an older model</li>\n<li>Fixed Esc while <code>/ultrareview</code> starts saying \"cancelled\" when the review still ran and could bill you; it now stops it, or says that it couldn't</li>\n<li>Fixed <code>/cost</code> and the status line reporting a prompt cache miss that didn't happen after Claude asked the advisor (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/114031\">#114031</a>)</li>\n<li>Fixed the red \"Auto-update failed\" line staying until you quit, even after a later update check succeeds</li>\n<li>Fixed plan mode in <code>claude -p</code> spending turns looking for a tool that isn't there before it gives the plan</li>\n<li>Fixed <code>claude purge</code> saying that it deletes memory that it keeps, such as a worktree's; it now warns about what it leaves</li>\n<li>Fixed a repository's git hooks no longer running after Claude Code makes a worktree, if its <code>core.hooksPath</code> starts with <code>~</code></li>\n<li>Fixed teammates in tmux and iTerm2 panes leaving their team when you press <code>\u2190</code> there or run <code>/background</code>, <code>/tui</code>, <code>/setup-bedrock</code> or <code>/setup-vertex</code></li>\n<li>Fixed path lists such as <code>@./</code>: Tab closed the list on Windows, and Enter or Tab could overwrite another word or pick a file with a similar name</li>\n<li>Fixed copied text in fullscreen mode holding extra lines from behind the <code>@</code> and <code>/</code> menus, or missing words under the \"Jump to bottom\" label</li>\n<li>Fixed narrow windows cutting off file names in <code>/memory</code> and the default model in <code>/model</code>, and hiding \"don't ask again\" for Web Search</li>\n<li>Fixed screen reader mode: prompts in background sessions took only Esc, and VoiceOver skipped new text in macOS Terminal</li>\n<li>Fixed <code>/design-sync</code> leaving out some fonts, components and docs, and cropping some toasts and dialogs</li>\n<li>Fixed failed commands being blamed on low inodes when the disk doesn't report how many are free (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/113387\">#113387</a>)</li>\n<li>Fixed connection failures behind company certificates that limit the IP addresses they cover</li>\n<li>Fixed for mods: messages that a compaction hook removed came back on resume, tool calls from some third-party models were lost, and claude.ai connectors asked for a second sign-in</li>\n<li>macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a wildcard <code>Read</code> deny rule is set (regression in 2.1.346)</li>\n<li>Linux: Fixed Claude Code crashing at startup where a seccomp profile blocks the <code>personality</code> system call</li>\n<li>Remote Control: Fixed a message running though you pressed Stop before Claude started on it, and Claude Desktop and VS Code sessions showing as idle while an auto mode prompt waits</li>\n<li>Windows: Fixed a crash at startup when Astrill VPN is installed</li>\n<li>Windows: Fixed folders and file links opening in an Explorer window that you can't see</li>\n<li>Improved <code>/effort</code> and <code>ultrathink</code> on Bedrock, Google Cloud and the Claude apps gateway: with newer models, changing effort keeps the prompt cache, and <code>ultrathink</code> runs its turn at xhigh</li>\n<li>Improved reading on Bedrock, Vertex and Foundry, and with telemetry off: Claude opens short PDFs that you @-mention, reads the first 10 pages of long ones, and finds up to 500 files at once</li>\n<li>Improved compaction on Bedrock, Vertex and Foundry, and with telemetry off: Claude is told which skills were cut short, so that it can load them again</li>\n<li>Improved mouse use in fullscreen mode: scrollbars, panel close buttons and slider arrows are easier to click</li>\n<li>Improved screen reader mode: headings and quotes say what they are, <code>/</code> and <code>@</code> say how many suggestions there are, and VoiceOver in macOS Terminal reads each reply once it's finished</li>\n<li>Windows: Improved startup time for projects on mapped network drives</li>\n<li>Changed (breaking) <code>CLAUDE_CONFIG_DIR</code>: when it's set, <code>~/.claude</code> instructions stop loading. To keep them, add <code>@~/.claude/CLAUDE.md</code> to its <code>CLAUDE.md</code> and link its <code>rules</code> to <code>~/.claude/rules</code></li>\n<li>Changed (breaking) TLS to refuse trusted root and intermediate certificates that aren't marked as a certificate authority, or that are limited to another use. Reissue them and remove old copies</li>\n<li>Changed (breaking) Bash allow rules such as <code>Bash(rm *)</code> and <code>Bash(sed *)</code> to no longer cover those commands when <code>xargs</code> runs them: they now ask, or are refused in <code>claude -p</code></li>\n<li>Changed (breaking) Agent SDK apps and Claude Code GitHub Actions: read-only Bash commands with shell syntax, such as <code>$</code> or brackets, now need the app's permission or a <code>Bash</code> allow rule</li>\n<li>Changed plan mode to ask you more often before it plans, where what you want is unclear</li>\n<li>Changed <code>/remote-control &lt;message&gt;</code> to turn Remote Control on and send the message to Claude; to name the session, use <code>/rename</code>. <code>/remote-control off</code> now turns it off</li>\n<li>Changed <code>claude remote-control --only-plugins claude-science</code>: root can use it with <code>--dangerously-skip-sandbox</code>, it asks about GPUs where there's a job scheduler, and most updates don't make it ask</li>\n<li>Changed a <code>$N</code> written after one or two capitals, such as <code>ID$1</code>, to stay as written in skills and commands; use <code>$ARGUMENTS[1]</code> instead</li>\n<li>Changed <code>/logout</code> and <code>claude auth logout</code> to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers</li>\n<li>Changed <code>/code-review</code> with no target to review only the current branch of a Graphite or git-town stack. For all of it: <code>/code-review origin/main...HEAD plus uncommitted changes</code></li>\n<li>Changed <code>/code-review</code>'s findings: ones about security or your <code>REVIEW.md</code> are labeled, and \"Important\" is gone, because any finding with no label is important</li>\n<li>Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Vertex and Foundry: Claude Code retries once, then turns off optional API features until <code>/clear</code></li>\n<li>Changed Bedrock, Google Cloud and Claude apps gateway requests to carry one more beta header. If a proxy refuses it, let it through, or drop them all with <code>CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1</code></li>\n<li>Changed the wait for a first response on custom base URLs, gateways, Bedrock, Vertex and Foundry to end at 5 minutes instead of 5 to 6. To wait longer, raise <code>CLAUDE_STREAM_IDLE_TIMEOUT_MS</code></li>\n<li>Changed files that Claude saves from connectors and the web, when you're signed in to Claude: only you can read them on macOS and Linux, and macOS and Windows mark them as downloaded</li>\n<li>Changed Claude's <code>PATH</code> for the new <code>rm</code> check: if Bazel 8 or earlier rebuilds as you and Claude take turns, set <code>--action_env=PATH=&lt;your PATH&gt;</code> and <code>--host_action_env=PATH=&lt;your PATH&gt;</code> in its config</li>\n<li>Changed OpenTelemetry <code>claude_code.llm_request</code> spans: <code>gen_ai.request.model</code> drops the <code>[1m]</code> tag, and <code>gen_ai.response.id</code> is now the message ID, absent on failed requests</li>\n<li>Changed gateway hint headers: teammates in tmux or iTerm2 panes now send <code>x-claude-code-request-class: subagent</code> instead of <code>main</code></li>\n<li>Changed mods to keep routine lines, such as loads and reloads, out of the transcript; failures still show</li>\n<li>Self-hosted runner: Added secret rotation without a restart: the orchestrator picks up a new secret from <code>--environment-secret-file</code></li>\n<li>Self-hosted runner: Added a log warning and two <code>/metrics</code> gauges for low memory on Linux, and <code>connected</code> and <code>last_error</code> in <code>GET /healthz</code>, which show why a runner isn't polling</li>\n<li>Self-hosted runner: Fixed the runner exiting, and stopping all its sessions, when reading one session's output failed</li>\n<li>Self-hosted runner: Changed (breaking) sessions with <code>--nested-model-access</code> and server-managed settings: an older Claude Code started inside one is refused. Update it, or turn the option off</li>\n<li>[VSCode] Added a \"Show older messages\" button that brings back earlier messages in reopened compacted sessions and in very long ones</li>\n<li>[VSCode] Added the <code>claudeCode.transcriptWidth</code> setting (narrow, medium or wide) for the new look, which now uses more of a wide tab by default</li>\n<li>[VSCode] Added to the new look: a Delete button in a chat's session history (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/91945\">#91945</a>), and the minutes left on the prompt cache (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/115157\">#115157</a>)</li>\n<li>[VSCode] Fixed Claude missing unsaved changes in a file that you @-mention</li>\n<li>[VSCode] Fixed rewinding code deleting text that you had typed, but not saved, before sending the message</li>\n<li>[VSCode] Fixed edits to a proposed diff being lost when you save it right away or the file changes before you accept it, and a slow format on save losing Claude's next edit</li>\n<li>[VSCode] Fixed reopened conversations missing their later turns after a question or permission prompt that you left unanswered</li>\n<li>[VSCode] Fixed turns made in a terminal going missing when you return to the session in the panel, or after Kill Terminal</li>\n<li>[VSCode] Fixed <code>/model</code> saying that it switched back to the session's first model while prompts kept going to another</li>\n<li>[VSCode] Fixed subagents losing their earlier work (\"No transcript found\") after you fork or rewind a session</li>\n<li>[VSCode] Fixed Claude being unable to use the Chrome tab that <code>@browser</code> opens or that you pick from its list; <code>/clear</code> closes that tab unless you picked a page</li>\n<li>[VSCode] Fixed @-mention suggestions following links with <code>search.followSymlinks</code> off and, in very large folders, missing files or ranking an exact name low</li>\n<li>[VSCode] Fixed code pasted at the start of a line losing its first line's indentation when you send it</li>\n<li>[VSCode] Fixed renamed sessions getting their old name back after a large message</li>\n<li>[VSCode] Fixed the microphone button looking ready before it was recording, so that your first words were lost</li>\n<li>[VSCode] Fixed sessions that are working, run a background task or use Remote Control still sending usage events after you turn off VS Code's telemetry setting</li>\n<li>[VSCode] Fixed in the new look: text typed under an open prompt vanished from the fifth line on, and Session history and New session were missing from Cursor's side bar</li>\n<li>[VSCode] Fixed the plan link doing nothing in the new look while the plan's tab is open (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/116606\">#116606</a>)</li>\n<li>[VSCode] Improved the new look's speed: opening and switching between long sessions, Find, and the file list after <code>@</code>, which now updates as you type</li>\n<li>[Claude Code on the web] Added an Owner setting on Team and Enterprise plans that turns off personal cloud environments, so members can start new sessions only in ones shared with the organization</li>\n<li>[Claude Code on the web] Added a \"Download all\" button for when Claude sends you several files at once in a cloud session</li>\n<li>[Claude Code on the web] Fixed an MCP server's form or link request not appearing in your sessions on self-hosted runners, which could leave Claude waiting until it timed out</li>\n<li>[Claude Code on the web] Fixed some cloud sessions offering to edit environment settings that couldn't be saved</li>\n<li>[Claude Code on the web] Fixed scheduled tasks showing a run as completed when it had ended with a question from Claude</li>\n<li>[Remote Control] Fixed a disconnected terminal session sometimes looking as if Claude was replying after you sent a message; the page now says messages wait until it reconnects</li>\n</ul>",
-      "content": "<h2>What's changed</h2>\n<ul>\n<li>Added <code>/eval-builder</code> (beta on paid Claude plans) to test <code>/code-review</code> on your past pull requests and see if a <code>REVIEW.md</code> change helps</li>\n<li>Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press <code>ctrl+x y</code> to always allow it or <code>ctrl+x o</code> to allow it once</li>\n<li>Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)</li>\n<li>Added a check on macOS, Linux and WSL that refuses to <code>rm</code> your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder</li>\n<li>Added <code>/desktop</code> and <code>claude --desktop</code> for people signed in with an API key or a Console account; <code>/desktop</code> asks before it copies your session to Claude Desktop</li>\n<li>Added company sign-in through device management: set <code>inferenceIdpOidc</code> and <code>ANTHROPIC_BASE_URL</code> in managed settings, and people sign in through your identity provider with no <code>apiKeyHelper</code> script</li>\n<li>Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in <code>claude -p</code>, if an admin sets <code>disableDirectMcpSkills</code> to <code>false</code> in managed settings</li>\n<li>Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry; <code>CLAUDE_CODE_DISABLE_MCP_TASKS=1</code> turns them off</li>\n<li>Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in <code>claude -p</code>, and as a date in <code>claude auth status</code></li>\n<li>Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and <code>user:password@</code> in endpoints</li>\n<li>Added search to Claude's Artifact tool, so that it can find your artifacts by title</li>\n<li>Added a warning when removing a plugin marketplace or running <code>claude plugin prune</code> can't delete a plugin's saved options or secrets</li>\n<li>Added a warning to <code>/logout</code> and <code>claude auth logout</code> that names the MCP server logins that could not be revoked</li>\n<li>Fixed Claude being told to carry on with its last task and ask you nothing after <code>/compact</code>, or when a compaction runs just before your new prompt</li>\n<li>Fixed auto mode ignoring what you say when it decides what to allow: to a running subagent, in the terminal when you decline a prompt or plan, and, behind gateways, in answer to Claude's questions</li>\n<li>Fixed <code>WebFetch</code> allow rules not covering pages that Claude reads through a subagent: auto mode reviewed each one, and an <code>ask</code> rule for <code>Agent</code> made them ask, or fail in <code>claude -p</code></li>\n<li>Fixed Claude Code telling you to run <code>/login</code> or sign in when a firewall, proxy or organization policy refuses a request (403)</li>\n<li>Fixed Re-authenticate in <code>/mcp</code> signing you out of some servers; to revoke the old token, choose Clear authentication first (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/113862\">#113862</a>)</li>\n<li>Fixed MCP tools missing or out of date for a whole session when an HTTP server's first list of them is cut off, or they change while Claude Code loads them</li>\n<li>Fixed messages from a channel (<code>--channels</code>) being lost in the terminal when it sent them before Claude Code had listed its tools</li>\n<li>Fixed <code>claude --continue</code> in a worktree opening an old copy of a Claude Desktop conversation, and <code>/resume</code> listing a stopped background conversation twice or giving Claude an old <code>CLAUDE.md</code></li>\n<li>Fixed <code>/rewind</code> leaving agents running that the removed messages had started, and not saying when a file has no usable backup; <code>--rewind-files</code> now exits with status 1 if that left nothing restored</li>\n<li>Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to <code>MEMORY.md</code></li>\n<li>Fixed Claude deleting or overwriting the wrong cells in Jupyter notebooks whose cells have no IDs</li>\n<li>Fixed subagents restarting after you stop them if a late message arrives from the Claude app, and \"Send now\" sometimes stopping a subagent instead of moving it to the background</li>\n<li>Fixed subagents being unable to write <code>.md</code> files whose names start with report, summary, findings or analysis (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/44657\">#44657</a>, <a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/81475\">#81475</a>)</li>\n<li>Fixed subagents and tools being unable to open images that you send while Claude is working</li>\n<li>Fixed prices such as <code>$20</code> in skills and commands being overwritten by arguments; <code>$N</code> is now one digit, so use <code>$ARGUMENTS[10]</code> for later ones (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/87109\">#87109</a>)</li>\n<li>Fixed plugins in your own <code>enabledPlugins</code> settings not loading when they weren't on your computer yet (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/76759\">#76759</a>), and claude.ai plugins never loading in short <code>claude -p</code> runs</li>\n<li>Fixed sessions with <code>--plugin-dir</code>, <code>--mcp-config</code> or <code>--agents</code> still being refused after an admin removed <code>disableSideloadFlags</code> from server-managed settings</li>\n<li>Fixed <code>SessionStart</code> hooks that append to <code>CLAUDE_ENV_FILE</code> adding the same lines at every resume and compaction, which could make every Bash command fail</li>\n<li>Fixed <code>SessionStart</code> hook messages not showing after <code>/clear</code>, plain text from <code>mcp_tool</code> hooks on a prompt not reaching Claude, and plugin <code>InstructionsLoaded</code> hooks not running as <code>claude -p</code> starts</li>\n<li>Fixed typing freezing for seconds when a hook's <code>watchPaths</code> names a huge folder, or at startup when your keybindings file is very large</li>\n<li>Fixed Enter, pressed to send a message at startup, accepting the offer to try fullscreen instead, which restarted Claude Code and lost the message</li>\n<li>Fixed every turn failing after <code>/effort</code> or a compaction behind a gateway that drops or rewrites effort settings, and turns failing behind LiteLLM when it falls back to an older model</li>\n<li>Fixed Esc while <code>/ultrareview</code> starts saying \"cancelled\" when the review still ran and could bill you; it now stops it, or says that it couldn't</li>\n<li>Fixed <code>/cost</code> and the status line reporting a prompt cache miss that didn't happen after Claude asked the advisor (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/114031\">#114031</a>)</li>\n<li>Fixed the red \"Auto-update failed\" line staying until you quit, even after a later update check succeeds</li>\n<li>Fixed plan mode in <code>claude -p</code> spending turns looking for a tool that isn't there before it gives the plan</li>\n<li>Fixed <code>claude purge</code> saying that it deletes memory that it keeps, such as a worktree's; it now warns about what it leaves</li>\n<li>Fixed a repository's git hooks no longer running after Claude Code makes a worktree, if its <code>core.hooksPath</code> starts with <code>~</code></li>\n<li>Fixed teammates in tmux and iTerm2 panes leaving their team when you press <code>\u2190</code> there or run <code>/background</code>, <code>/tui</code>, <code>/setup-bedrock</code> or <code>/setup-vertex</code></li>\n<li>Fixed path lists such as <code>@./</code>: Tab closed the list on Windows, and Enter or Tab could overwrite another word or pick a file with a similar name</li>\n<li>Fixed copied text in fullscreen mode holding extra lines from behind the <code>@</code> and <code>/</code> menus, or missing words under the \"Jump to bottom\" label</li>\n<li>Fixed narrow windows cutting off file names in <code>/memory</code> and the default model in <code>/model</code>, and hiding \"don't ask again\" for Web Search</li>\n<li>Fixed screen reader mode: prompts in background sessions took only Esc, and VoiceOver skipped new text in macOS Terminal</li>\n<li>Fixed <code>/design-sync</code> leaving out some fonts, components and docs, and cropping some toasts and dialogs</li>\n<li>Fixed failed commands being blamed on low inodes when the disk doesn't report how many are free (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/113387\">#113387</a>)</li>\n<li>Fixed connection failures behind company certificates that limit the IP addresses they cover</li>\n<li>Fixed for mods: messages that a compaction hook removed came back on resume, tool calls from some third-party models were lost, and claude.ai connectors asked for a second sign-in</li>\n<li>macOS: Fixed sandboxed commands taking minutes to start on network and cloud drives when a wildcard <code>Read</code> deny rule is set (regression in 2.1.346)</li>\n<li>Linux: Fixed Claude Code crashing at startup where a seccomp profile blocks the <code>personality</code> system call</li>\n<li>Remote Control: Fixed a message running though you pressed Stop before Claude started on it, and Claude Desktop and VS Code sessions showing as idle while an auto mode prompt waits</li>\n<li>Windows: Fixed a crash at startup when Astrill VPN is installed</li>\n<li>Windows: Fixed folders and file links opening in an Explorer window that you can't see</li>\n<li>Improved <code>/effort</code> and <code>ultrathink</code> on Bedrock, Google Cloud and the Claude apps gateway: with newer models, changing effort keeps the prompt cache, and <code>ultrathink</code> runs its turn at xhigh</li>\n<li>Improved reading on Bedrock, Vertex and Foundry, and with telemetry off: Claude opens short PDFs that you @-mention, reads the first 10 pages of long ones, and finds up to 500 files at once</li>\n<li>Improved compaction on Bedrock, Vertex and Foundry, and with telemetry off: Claude is told which skills were cut short, so that it can load them again</li>\n<li>Improved mouse use in fullscreen mode: scrollbars, panel close buttons and slider arrows are easier to click</li>\n<li>Improved screen reader mode: headings and quotes say what they are, <code>/</code> and <code>@</code> say how many suggestions there are, and VoiceOver in macOS Terminal reads each reply once it's finished</li>\n<li>Windows: Improved startup time for projects on mapped network drives</li>\n<li>Changed (breaking) <code>CLAUDE_CONFIG_DIR</code>: when it's set, <code>~/.claude</code> instructions stop loading. To keep them, add <code>@~/.claude/CLAUDE.md</code> to its <code>CLAUDE.md</code> and link its <code>rules</code> to <code>~/.claude/rules</code></li>\n<li>Changed (breaking) TLS to refuse trusted root and intermediate certificates that aren't marked as a certificate authority, or that are limited to another use. Reissue them and remove old copies</li>\n<li>Changed (breaking) Bash allow rules such as <code>Bash(rm *)</code> and <code>Bash(sed *)</code> to no longer cover those commands when <code>xargs</code> runs them: they now ask, or are refused in <code>claude -p</code></li>\n<li>Changed (breaking) Agent SDK apps and Claude Code GitHub Actions: read-only Bash commands with shell syntax, such as <code>$</code> or brackets, now need the app's permission or a <code>Bash</code> allow rule</li>\n<li>Changed plan mode to ask you more often before it plans, where what you want is unclear</li>\n<li>Changed <code>/remote-control &lt;message&gt;</code> to turn Remote Control on and send the message to Claude; to name the session, use <code>/rename</code>. <code>/remote-control off</code> now turns it off</li>\n<li>Changed <code>claude remote-control --only-plugins claude-science</code>: root can use it with <code>--dangerously-skip-sandbox</code>, it asks about GPUs where there's a job scheduler, and most updates don't make it ask</li>\n<li>Changed a <code>$N</code> written after one or two capitals, such as <code>ID$1</code>, to stay as written in skills and commands; use <code>$ARGUMENTS[1]</code> instead</li>\n<li>Changed <code>/logout</code> and <code>claude auth logout</code> to ask MCP servers to revoke recently used logins where possible; some servers also sign you out on your other computers</li>\n<li>Changed <code>/code-review</code> with no target to review only the current branch of a Graphite or git-town stack. For all of it: <code>/code-review origin/main...HEAD plus uncommitted changes</code></li>\n<li>Changed <code>/code-review</code>'s findings: ones about security or your <code>REVIEW.md</code> are labeled, and \"Important\" is gone, because any finding with no label is important</li>\n<li>Changed recovery from unexplained 400 errors behind gateways and on Bedrock, Vertex and Foundry: Claude Code retries once, then turns off optional API features until <code>/clear</code></li>\n<li>Changed Bedrock, Google Cloud and Claude apps gateway requests to carry one more beta header. If a proxy refuses it, let it through, or drop them all with <code>CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1</code></li>\n<li>Changed the wait for a first response on custom base URLs, gateways, Bedrock, Vertex and Foundry to end at 5 minutes instead of 5 to 6. To wait longer, raise <code>CLAUDE_STREAM_IDLE_TIMEOUT_MS</code></li>\n<li>Changed files that Claude saves from connectors and the web, when you're signed in to Claude: only you can read them on macOS and Linux, and macOS and Windows mark them as downloaded</li>\n<li>Changed Claude's <code>PATH</code> for the new <code>rm</code> check: if Bazel 8 or earlier rebuilds as you and Claude take turns, set <code>--action_env=PATH=&lt;your PATH&gt;</code> and <code>--host_action_env=PATH=&lt;your PATH&gt;</code> in its config</li>\n<li>Changed OpenTelemetry <code>claude_code.llm_request</code> spans: <code>gen_ai.request.model</code> drops the <code>[1m]</code> tag, and <code>gen_ai.response.id</code> is now the message ID, absent on failed requests</li>\n<li>Changed gateway hint headers: teammates in tmux or iTerm2 panes now send <code>x-claude-code-request-class: subagent</code> instead of <code>main</code></li>\n<li>Changed mods to keep routine lines, such as loads and reloads, out of the transcript; failures still show</li>\n<li>Self-hosted runner: Added secret rotation without a restart: the orchestrator picks up a new secret from <code>--environment-secret-file</code></li>\n<li>Self-hosted runner: Added a log warning and two <code>/metrics</code> gauges for low memory on Linux, and <code>connected</code> and <code>last_error</code> in <code>GET /healthz</code>, which show why a runner isn't polling</li>\n<li>Self-hosted runner: Fixed the runner exiting, and stopping all its sessions, when reading one session's output failed</li>\n<li>Self-hosted runner: Changed (breaking) sessions with <code>--nested-model-access</code> and server-managed settings: an older Claude Code started inside one is refused. Update it, or turn the option off</li>\n<li>[VSCode] Added a \"Show older messages\" button that brings back earlier messages in reopened compacted sessions and in very long ones</li>\n<li>[VSCode] Added the <code>claudeCode.transcriptWidth</code> setting (narrow, medium or wide) for the new look, which now uses more of a wide tab by default</li>\n<li>[VSCode] Added to the new look: a Delete button in a chat's session history (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/91945\">#91945</a>), and the minutes left on the prompt cache (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/115157\">#115157</a>)</li>\n<li>[VSCode] Fixed Claude missing unsaved changes in a file that you @-mention</li>\n<li>[VSCode] Fixed rewinding code deleting text that you had typed, but not saved, before sending the message</li>\n<li>[VSCode] Fixed edits to a proposed diff being lost when you save it right away or the file changes before you accept it, and a slow format on save losing Claude's next edit</li>\n<li>[VSCode] Fixed reopened conversations missing their later turns after a question or permission prompt that you left unanswered</li>\n<li>[VSCode] Fixed turns made in a terminal going missing when you return to the session in the panel, or after Kill Terminal</li>\n<li>[VSCode] Fixed <code>/model</code> saying that it switched back to the session's first model while prompts kept going to another</li>\n<li>[VSCode] Fixed subagents losing their earlier work (\"No transcript found\") after you fork or rewind a session</li>\n<li>[VSCode] Fixed Claude being unable to use the Chrome tab that <code>@browser</code> opens or that you pick from its list; <code>/clear</code> closes that tab unless you picked a page</li>\n<li>[VSCode] Fixed @-mention suggestions following links with <code>search.followSymlinks</code> off and, in very large folders, missing files or ranking an exact name low</li>\n<li>[VSCode] Fixed code pasted at the start of a line losing its first line's indentation when you send it</li>\n<li>[VSCode] Fixed renamed sessions getting their old name back after a large message</li>\n<li>[VSCode] Fixed the microphone button looking ready before it was recording, so that your first words were lost</li>\n<li>[VSCode] Fixed sessions that are working, run a background task or use Remote Control still sending usage events after you turn off VS Code's telemetry setting</li>\n<li>[VSCode] Fixed in the new look: text typed under an open prompt vanished from the fifth line on, and Session history and New session were missing from Cursor's side bar</li>\n<li>[VSCode] Fixed the plan link doing nothing in the new look while the plan's tab is open (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/116606\">#116606</a>)</li>\n<li>[VSCode] Improved the new look's speed: opening and switching between long sessions, Find, and the file list after <code>@</code>, which now updates as you type</li>\n<li>[Claude Code on the web] Added an Owner setting on Team and Enterprise plans that turns off personal cloud environments, so members can start new sessions only in ones shared with the organization</li>\n<li>[Claude Code on the web] Added a \"Download all\" button for when Claude sends you several files at once in a cloud session</li>\n<li>[Claude Code on the web] Fixed an MCP server's form or link request not appearing in your sessions on self-hosted runners, which could leave Claude waiting until it timed out</li>\n<li>[Claude Code on the web] Fixed some cloud sessions offering to edit environment settings that couldn't be saved</li>\n<li>[Claude Code on the web] Fixed scheduled tasks showing a run as completed when it had ended with a question from Claude</li>\n<li>[Remote Control] Fixed a disconnected terminal session sometimes looking as if Claude was replying after you sent a message; the page now says messages wait until it reconnects</li>\n</ul>",
-      "source_name": "Claude Code Releases",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "anthropic",
-        "claude code",
-        "tooling",
-        "changelog"
-      ],
-      "author": "claude-code-publisher[bot]",
-      "published_at": "2026-12-14T19:55:28Z",
-      "fetched_at": "2026-12-15T11:28:02.791486Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63281,208 +63175,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "cfc34bbc9769a113",
-      "url": "https://x.com/steipete/status/2132596977397641606",
-      "title": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
-      "summary": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
-      "content": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-14T22:01:55Z",
-      "fetched_at": "2026-12-15T19:17:53.193133Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "94094b389d422d56",
-      "url": "https://x.com/steipete/status/2132596035151352063",
-      "title": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your ...",
-      "summary": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature\u2026",
-      "content": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-14T21:58:11Z",
-      "fetched_at": "2026-12-15T19:17:53.193161Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "930a85cbcddadbb5",
-      "url": "https://x.com/trq212/status/2132585266632360100",
-      "title": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same ...",
-      "summary": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same way again.\n\nIt's a persistent agent con\u2026",
-      "content": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same way again.\n\nIt's a persistent agent con\u2026",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-12-14T21:15:23Z",
-      "fetched_at": "2026-12-15T19:16:46.532813Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9d38907a7d8505af",
-      "url": "https://x.com/OpenAI/status/2132580140375040288",
-      "title": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self...",
-      "summary": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I\u2019m so grateful that at 35, I now have something I lost forever.\u201d\n\n@TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT https://t.co/6G97WypBuW",
-      "content": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I\u2019m so grateful that at 35, I now have something I lost forever.\u201d\n\n@TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT https://t.co/6G97WypBuW",
-      "source_name": "@openai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "openai",
-      "published_at": "2026-12-14T20:55:01Z",
-      "fetched_at": "2026-12-15T19:17:43.819909Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "441473fe675e9e5f",
-      "url": "https://x.com/dani_avila7/status/2132577231407091966",
-      "title": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural langu...",
-      "summary": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural language to open new panes and run different commands in each one\n\nYou no longer need to memorize keyboard shortcuts\n\nJust tell Claude Code how you want it to use Rex https://t.co/2CihxKmLu6",
-      "content": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural language to open new panes and run different commands in each one\n\nYou no longer need to memorize keyboard shortcuts\n\nJust tell Claude Code how you want it to use Rex https://t.co/2CihxKmLu6",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-14T20:43:27Z",
-      "fetched_at": "2026-12-15T19:17:00.418013Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "7bdc764c74654b95",
-      "url": "https://x.com/GeminiApp/status/2132575727300325503",
-      "title": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling i...",
-      "summary": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expand\u2026",
-      "content": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expand\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-14T20:37:29Z",
-      "fetched_at": "2026-12-15T19:17:33.932017Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "2787a4c6e298b208",
-      "url": "https://x.com/sama/status/2132572990395064544",
-      "title": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literal...",
-      "summary": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literally no idea what comes even remotely clo\u2026",
-      "content": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literally no idea what comes even remotely clo\u2026",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-14T20:26:36Z",
-      "fetched_at": "2026-12-15T19:17:24.769127Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9d57753bbb2b5ab9",
-      "url": "https://x.com/steipete/status/2132572596659204318",
-      "title": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video record...",
-      "summary": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on arc\u2026",
-      "content": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on arc\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-14T20:25:02Z",
-      "fetched_at": "2026-12-15T19:17:53.193186Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cd0634d73ea91da1",
-      "url": "https://x.com/steipete/status/2132570587646365909",
-      "title": "There are so many use cases that just got significantly better, faster and cheaper now that Astra un...",
-      "summary": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
-      "content": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-14T20:17:03Z",
-      "fetched_at": "2026-12-15T19:17:53.193209Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fe8073d30fa91d98",
-      "url": "https://x.com/sama/status/2132570430586376613",
-      "title": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of ho...",
-      "summary": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
-      "content": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-14T20:16:26Z",
-      "fetched_at": "2026-12-15T19:17:24.769158Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -66943,6 +66635,290 @@
       "author": "steipete",
       "published_at": "2026-12-21T16:47:42Z",
       "fetched_at": "2026-12-21T19:53:23.029391Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ef074e532da66733",
+      "url": "https://x.com/dani_avila7/status/2135127920641519860",
+      "title": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of...",
+      "summary": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of cost vs performance\n\nTry it:\nclaude --model sonnet --advisor claude-opus-5-6 https://t.co/76veiYVN8E",
+      "content": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of cost vs performance\n\nTry it:\nclaude --model sonnet --advisor claude-opus-5-6 https://t.co/76veiYVN8E",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-21T21:38:59Z",
+      "fetched_at": "2026-12-21T22:13:52.017615Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3029601b3fed29f0",
+      "url": "https://x.com/trq212/status/2135125305446859146",
+      "title": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% ...",
+      "summary": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my",
+      "content": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-21T21:28:36Z",
+      "fetched_at": "2026-12-21T22:13:44.361811Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6c0a021d215f64f9",
+      "url": "https://x.com/GoogleAI/status/2135124030265098310",
+      "title": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology...",
+      "summary": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress.\n\nOur year in review \u2014 from frontier models, to scientific discovery, to a TPU in space, and beyond: https://t.co/TOB6e2T5ai",
+      "content": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress.\n\nOur year in review \u2014 from frontier models, to scientific discovery, to a TPU in space, and beyond: https://t.co/TOB6e2T5ai",
+      "source_name": "@googleai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "google"
+      ],
+      "author": "googleai",
+      "published_at": "2026-12-21T21:23:32Z",
+      "fetched_at": "2026-12-21T22:14:00.741619Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "242cb6083db69e71",
+      "url": "https://x.com/bcherny/status/2135104183485501802",
+      "title": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonn...",
+      "summary": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
+      "content": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-21T20:04:40Z",
+      "fetched_at": "2026-12-21T22:13:48.506674Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cfc34bbc9769a113",
+      "url": "https://x.com/steipete/status/2132596977397641606",
+      "title": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
+      "summary": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
+      "content": "RT @Legendaryy: It's hard to trust Dario after seeing this. https://t.co/Yy7derIwmQ",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-14T22:01:55Z",
+      "fetched_at": "2026-12-15T19:17:53.193133Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "94094b389d422d56",
+      "url": "https://x.com/steipete/status/2132596035151352063",
+      "title": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your ...",
+      "summary": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature\u2026",
+      "content": "RT @markgurman: I'm playing with Skydive, the new OpenAI feature for controlling your Mac with your voice. This is the biggest new feature\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-14T21:58:11Z",
+      "fetched_at": "2026-12-15T19:17:53.193161Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "930a85cbcddadbb5",
+      "url": "https://x.com/trq212/status/2132585266632360100",
+      "title": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same ...",
+      "summary": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same way again.\n\nIt's a persistent agent con\u2026",
+      "content": "RT @danshipper: BREAKING:\n\n@OpenAI just launched Skydive and I may not ever use a computer the same way again.\n\nIt's a persistent agent con\u2026",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-14T21:15:23Z",
+      "fetched_at": "2026-12-15T19:16:46.532813Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9d38907a7d8505af",
+      "url": "https://x.com/OpenAI/status/2132580140375040288",
+      "title": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self...",
+      "summary": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I\u2019m so grateful that at 35, I now have something I lost forever.\u201d\n\n@TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT https://t.co/6G97WypBuW",
+      "content": "\u201cIf I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I\u2019m so grateful that at 35, I now have something I lost forever.\u201d\n\n@TheSteveWay to @DannyKurtzman of @The_Good_Bad_X when he tried Skydive in ChatGPT https://t.co/6G97WypBuW",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-14T20:55:01Z",
+      "fetched_at": "2026-12-15T19:17:43.819909Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "441473fe675e9e5f",
+      "url": "https://x.com/dani_avila7/status/2132577231407091966",
+      "title": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural langu...",
+      "summary": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural language to open new panes and run different commands in each one\n\nYou no longer need to memorize keyboard shortcuts\n\nJust tell Claude Code how you want it to use Rex https://t.co/2CihxKmLu6",
+      "content": "One thing I love about Claude Code + Rex...\n\nis that you can simply ask Claude Code in natural language to open new panes and run different commands in each one\n\nYou no longer need to memorize keyboard shortcuts\n\nJust tell Claude Code how you want it to use Rex https://t.co/2CihxKmLu6",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-14T20:43:27Z",
+      "fetched_at": "2026-12-15T19:17:00.418013Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7bdc764c74654b95",
+      "url": "https://x.com/GeminiApp/status/2132575727300325503",
+      "title": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling i...",
+      "summary": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expand\u2026",
+      "content": "RT @sundarpichai: Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expand\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-14T20:37:29Z",
+      "fetched_at": "2026-12-15T19:17:33.932017Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2787a4c6e298b208",
+      "url": "https://x.com/sama/status/2132572990395064544",
+      "title": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literal...",
+      "summary": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literally no idea what comes even remotely clo\u2026",
+      "content": "RT @mckaywrigley: openai skydive is the most impressive tech demo i\u2019ve ever seen, and i have literally no idea what comes even remotely clo\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-14T20:26:36Z",
+      "fetched_at": "2026-12-15T19:17:24.769127Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9d57753bbb2b5ab9",
+      "url": "https://x.com/steipete/status/2132572596659204318",
+      "title": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video record...",
+      "summary": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on arc\u2026",
+      "content": "RT @skalskip92: I asked GPT-6.3 Astra to reconstruct Meghan Markle\u2019s handwriting from a video recorded in 2019\n\nturns out this works on arc\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-14T20:25:02Z",
+      "fetched_at": "2026-12-15T19:17:53.193186Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cd0634d73ea91da1",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "title": "There are so many use cases that just got significantly better, faster and cheaper now that Astra un...",
+      "summary": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
+      "content": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-14T20:17:03Z",
+      "fetched_at": "2026-12-15T19:17:53.193209Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fe8073d30fa91d98",
+      "url": "https://x.com/sama/status/2132570430586376613",
+      "title": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of ho...",
+      "summary": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "content": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-14T20:16:26Z",
+      "fetched_at": "2026-12-15T19:17:24.769158Z",
       "score": null,
       "score_reason": "",
       "tier": "",
