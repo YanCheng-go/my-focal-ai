@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-21T12:31:12.915958+00:00",
+  "exported_at": "2026-12-21T14:32:04.735404+00:00",
   "period_hours": 168,
-  "total": 3136,
+  "total": 3137,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -15352,26 +15352,6 @@
       "author": "Nate Herk | AI Automation",
       "published_at": "2026-12-14T17:02:39Z",
       "fetched_at": "2026-12-15T11:27:54.905907Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c862e58496e28b78",
-      "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
-      "title": "Do it All with Devin \u2014 Charlie Meyer & Giovanni D'Antonio, Cognition",
-      "summary": "Too much of an engineer\u2019s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D\u2019Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session connects daily agent workflows with the infrastructure and judgment that make them useful.\n\nSpeaker info:\nCharlie Meyer:\n- https://charliemeyer.xyz/\nGiovanni D\u2019Antonio:\n- https://www.giovannidantonio.com/\nDevin in Slack:\n- https://docs.devin.ai/integrations/slack\n\nTimestamps:\n0:00 - Introduction: working with agents in Slack\n2:49 - Building a persistent Devin teammate\n6:40 - Separating planning from execution\n8:44 - Shared context, memory and PR review\n13:25 - Demo: bug triage and vulnerability updates\n17:47 - Live previews and team collaboration\n20:18 - Q&amp;A: memory and delegated access\n21:53 - Giovanni: the intelligence behind agents\n25:35 - Model training and proprietary data\n30:47 - Creative demos with Devin\n34:55 - Using Devin and training data Q&amp;A\n37:54 - Defensive security Q&amp;A\n39:45 - Training data lineage\n42:23 - Evaluations, human review and reward hacking",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-14T14:00:26Z",
-      "fetched_at": "2026-12-15T11:27:55.545607Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63919,27 +63899,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "00b3d116ec7adf28",
-      "url": "https://x.com/simonw/status/2132480399901364253",
-      "title": "I guess the new DeepSeek Flash can 3D chrome pelican then",
-      "summary": "I guess the new DeepSeek Flash can 3D chrome pelican then",
-      "content": "I guess the new DeepSeek Flash can 3D chrome pelican then",
-      "source_name": "@simonw",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "tooling",
-        "open-source"
-      ],
-      "author": "simonw",
-      "published_at": "2026-12-14T14:18:41Z",
-      "fetched_at": "2026-12-15T19:16:51.947277Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -67094,6 +67053,67 @@
       "author": "steipete",
       "published_at": "2026-12-21T10:14:32Z",
       "fetched_at": "2026-12-21T10:29:37.281904Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f40aa92b05acf5aa",
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "title": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier ...",
+      "summary": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as",
+      "content": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-21T14:25:41Z",
+      "fetched_at": "2026-12-21T14:31:50.792252Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "02b52d1b6e924783",
+      "url": "https://x.com/sama/status/2135014465955570026",
+      "title": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are...",
+      "summary": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everythin\u2026",
+      "content": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everythin\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-21T14:08:09Z",
+      "fetched_at": "2026-12-21T14:31:50.792332Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "00b3d116ec7adf28",
+      "url": "https://x.com/simonw/status/2132480399901364253",
+      "title": "I guess the new DeepSeek Flash can 3D chrome pelican then",
+      "summary": "I guess the new DeepSeek Flash can 3D chrome pelican then",
+      "content": "I guess the new DeepSeek Flash can 3D chrome pelican then",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-14T14:18:41Z",
+      "fetched_at": "2026-12-15T19:16:51.947277Z",
       "score": null,
       "score_reason": "",
       "tier": "",
