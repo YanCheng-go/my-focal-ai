@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T21:29:08.912630+00:00",
+  "exported_at": "2026-12-22T22:08:44.775255+00:00",
   "period_hours": 168,
-  "total": 3114,
+  "total": 3115,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -13820,85 +13820,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-16T09:30:03Z",
       "fetched_at": "2026-12-16T17:15:29.794393Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4ab9d3ea813d3717",
-      "url": "https://www.youtube.com/watch?v=bQp756z71R0",
-      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features \u2014 Alex Lebedev, PostHog",
-      "summary": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping.\n\nSpeaker info:\n- https://github.com/sortafreel\n- https://posthog.com/self-driving\n\nTimestamps:\n0:00 - Introduction\n4:06 - Live demo: From product error to pull request\n6:51 - Audience feature requests\n7:55 - Sources, triggers and the research pipeline\n11:47 - Inside PostHog\u2019s production inbox\n15:28 - From bug fixes to a feature factory\n17:53 - Scouts and persistent memory\n21:24 - Scouts in production\n26:02 - Benchmarking agents with rubrics\n28:23 - Ranking reports and reducing noise\n32:39 - Replay Vision and user behavior\n36:00 - Follow up checks after a merge\n38:21 - Reviewing audience submitted features\n40:55 - Engineering lessons: Benchmarks, context and memory\n45:17 - Checking the live website changes\n47:16 - Q&amp;A: Code review benchmarks and reliability\n52:33 - Q&amp;A: Memory, session replay and integrations",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-15T20:00:32Z",
-      "fetched_at": "2026-12-16T05:57:33.176082Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d565727971eb5235",
-      "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
-      "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skydive&amp;sl=yt_skydive\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI had Skydive build a city in Codex, paint my face in Canva, and put it on a billboard inside the game. I also had it analyze my last five YouTube videos to see when letting AI control my Mac by voice actually saves time.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 How Skydive Works in Codex\n3:34 Scheduling a Meeting\n4:09 Analyzing My Last Five Videos\n6:13 Free First Client SOP\n6:46 Building Tiny City\n10:07 Painting My Face in Canva\n12:03 Updating My Seven-Day AI Challenge\n16:23 Letting Skydive Play Tiny City\n18:12 The Slowdown and Restart\n19:54 When I\u2019d Actually Use Skydive",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-15T15:57:46Z",
-      "fetched_at": "2026-12-16T17:15:27.444321Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8a7d1cbdc8f7b0a4",
-      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
-      "title": "Warning: This Pull Request Contains Graphic Content \u2014 Stephen Chin & Cassandra Chin",
-      "summary": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project\u2019s PR quality while reducing token costs.\n\nSpeaker info:\nStephen Chin, Neo4j:\n- https://github.com/steveonjava\nCassandra Chin:\n- https://ai.engineer/speakers/cassandra-chin\nProjects:\n- https://tracetoon.ai/\n- https://relatedb.ai/\n\nTimestamps:\n0:00 - Introduction: improving pull requests\n0:54 - Why Cassandra built Tracetoon\n3:10 - A pull request story without reliable evidence\n6:48 - Command attribution and stale test claims\n8:13 - Tracetoon\u2019s research and review loop\n10:35 - Cheaper models and writing quality\n11:55 - Introducing Relate and connected evidence\n14:50 - Graph neighborhoods and focused briefs\n15:38 - Strong writers and parallel reviewers\n17:56 - Building evidence deterministically\n19:18 - Project benchmarks and token costs\n22:09 - Tracetoon, Relate and contribution rules\n23:37 - Kids Day and AI robotics",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-15T14:00:21Z",
-      "fetched_at": "2026-12-16T05:57:33.176102Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "27b15b243e3737ee",
-      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
-      "title": "What Is AI Existential Risk? Can Today\u2019s Safeguards Address It?",
-      "summary": "Learn more about AI Safety here \u2192 https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn\u2019t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 \u2013 What Is AI Existential Risk?\n 00:54 \u2013 Risk 1: AI Misalignment & Specification Gaming\n 03:32 \u2013 Safeguard 1: AI Interpretability\n 04:24 \u2013 Risk 2: Recursive Self-Improvement\n 06:20 \u2013 Safeguard 2: Capability Thresholds\n 06:50 \u2013 Risk 3: Deceptive Alignment\n 07:58 \u2013 Safeguard 3: Chain-of-Thought Monitoring\n 08:58 \u2013 Risk 4: Instrumental Convergence & Corrigibility\n 10:36 \u2013 Risk 5: Gradual Disempowerment & Human Oversight\n 12:54 \u2013 Can Today\u2019s AI Safeguards Address These Risks?\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~6PqbyaQCw\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#ai #aialignment #airisk #airesearch \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-15T12:00:27Z",
-      "fetched_at": "2026-12-16T17:15:29.794400Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63941,27 +63862,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "e016bf7492fa39bf",
-      "url": "https://x.com/AnthropicAI/status/2132954170550554648",
-      "title": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo ...",
-      "summary": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
-      "content": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
-      "source_name": "@anthropicai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "anthropic",
-        "company"
-      ],
-      "author": "anthropicai",
-      "published_at": "2026-12-15T21:41:17Z",
-      "fetched_at": "2026-12-16T09:08:18.723891Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "fd721e1256de0e1b",
       "url": "https://x.com/steipete/status/2133270539699617854",
       "title": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex m...",
@@ -67504,6 +67404,129 @@
       "author": "steipete",
       "published_at": "2026-12-22T17:09:23Z",
       "fetched_at": "2026-12-22T20:02:15.942911Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c798391956d18cdb",
+      "url": "https://x.com/dani_avila7/status/2135493417765314931",
+      "title": "I\u2019ve been testing this all day\u2026 I love what\u2019s coming with Rex and how I managed to distribute each p...",
+      "summary": "I\u2019ve been testing this all day\u2026 I love what\u2019s coming with Rex and how I managed to distribute each plugin through the CLI \ud83d\udc4f\ud83d\udc4f\ud83d\udc4f\n\nI\u2019ll show you more soon! https://t.co/MkulRMIKXg",
+      "content": "I\u2019ve been testing this all day\u2026 I love what\u2019s coming with Rex and how I managed to distribute each plugin through the CLI \ud83d\udc4f\ud83d\udc4f\ud83d\udc4f\n\nI\u2019ll show you more soon! https://t.co/MkulRMIKXg",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T21:51:21Z",
+      "fetched_at": "2026-12-22T22:08:28.846337Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "87082f2a9a15cb7a",
+      "url": "https://x.com/bcherny/status/2135466876365054308",
+      "title": "RT @Sam_McCandlish: Independent evaluators from METR have shared their first findings from over two ...",
+      "summary": "RT @Sam_McCandlish: Independent evaluators from METR have shared their first findings from over two months inside Anthropic with employee-l\u2026",
+      "content": "RT @Sam_McCandlish: Independent evaluators from METR have shared their first findings from over two months inside Anthropic with employee-l\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-22T20:05:53Z",
+      "fetched_at": "2026-12-22T22:08:26.160694Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e016bf7492fa39bf",
+      "url": "https://x.com/AnthropicAI/status/2132954170550554648",
+      "title": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo ...",
+      "summary": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
+      "content": "Embedded evaluators offer labs a way to provide transparency on model safety and capabilities. \n\nTo support the work of policy makers, we\u2019re sharing seven principles that we think would support effective legislation to mandate evaluators at frontier labs. https://t.co/qWxN1xzaa4",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-15T21:41:17Z",
+      "fetched_at": "2026-12-16T09:08:18.723891Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a5569698bd9c54ac",
+      "url": "https://x.com/steipete/status/2132941906955108543",
+      "title": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $60...",
+      "summary": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $600 phone that nobody would ever want to\u2026",
+      "content": "RT @bradgessler: This feels like that video where Steve Ballmer laughs off Apple for launching a $600 phone that nobody would ever want to\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T20:52:33Z",
+      "fetched_at": "2026-12-16T09:08:20.114376Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c9c0d95c953a9560",
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "title": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you ...",
+      "summary": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
+      "content": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building.",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-15T20:21:07Z",
+      "fetched_at": "2026-12-16T09:08:11.997622Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cea9b369bad5cbad",
+      "url": "https://x.com/AnthropicAI/status/2132933588140392879",
+      "title": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign...",
+      "summary": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.\n\nTogether, we\u2019re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q",
+      "content": "Anthropic, OpenAI, and Meta have disrupted activity tied to an effort to deceptively recruit foreign nationals to support Russia\u2019s war against Ukraine.\n\nTogether, we\u2019re sharing how the operation used each of our services: https://t.co/VLQNJHkA7Q",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-15T20:19:30Z",
+      "fetched_at": "2026-12-16T09:08:18.723926Z",
       "score": null,
       "score_reason": "",
       "tier": "",
