@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T15:54:12.020872+00:00",
+  "exported_at": "2026-12-22T20:02:21.128466+00:00",
   "period_hours": 168,
-  "total": 3114,
+  "total": 3107,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -16315,85 +16315,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-16T09:30:03Z",
       "fetched_at": "2026-12-16T17:15:29.794393Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4ab9d3ea813d3717",
-      "url": "https://www.youtube.com/watch?v=bQp756z71R0",
-      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features \u2014 Alex Lebedev, PostHog",
-      "summary": "Your product data can tell an agent what to fix before a customer files a ticket. Alex Lebedev shows PostHog agents moving from error tracking and session replay to prioritized reports, sandboxed pull requests and feature requests. Live audience submissions drive a demo of the workflow, followed by the engineering behind scouts, persistent memory, benchmarking and follow up checks that keep human attention focused on what is worth shipping.\n\nSpeaker info:\n- https://github.com/sortafreel\n- https://posthog.com/self-driving\n\nTimestamps:\n0:00 - Introduction\n4:06 - Live demo: From product error to pull request\n6:51 - Audience feature requests\n7:55 - Sources, triggers and the research pipeline\n11:47 - Inside PostHog\u2019s production inbox\n15:28 - From bug fixes to a feature factory\n17:53 - Scouts and persistent memory\n21:24 - Scouts in production\n26:02 - Benchmarking agents with rubrics\n28:23 - Ranking reports and reducing noise\n32:39 - Replay Vision and user behavior\n36:00 - Follow up checks after a merge\n38:21 - Reviewing audience submitted features\n40:55 - Engineering lessons: Benchmarks, context and memory\n45:17 - Checking the live website changes\n47:16 - Q&amp;A: Code review benchmarks and reliability\n52:33 - Q&amp;A: Memory, session replay and integrations",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-15T20:00:32Z",
-      "fetched_at": "2026-12-16T05:57:33.176082Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d565727971eb5235",
-      "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
-      "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skydive&amp;sl=yt_skydive\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI had Skydive build a city in Codex, paint my face in Canva, and put it on a billboard inside the game. I also had it analyze my last five YouTube videos to see when letting AI control my Mac by voice actually saves time.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 How Skydive Works in Codex\n3:34 Scheduling a Meeting\n4:09 Analyzing My Last Five Videos\n6:13 Free First Client SOP\n6:46 Building Tiny City\n10:07 Painting My Face in Canva\n12:03 Updating My Seven-Day AI Challenge\n16:23 Letting Skydive Play Tiny City\n18:12 The Slowdown and Restart\n19:54 When I\u2019d Actually Use Skydive",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-15T15:57:46Z",
-      "fetched_at": "2026-12-16T17:15:27.444321Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8a7d1cbdc8f7b0a4",
-      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
-      "title": "Warning: This Pull Request Contains Graphic Content \u2014 Stephen Chin & Cassandra Chin",
-      "summary": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project\u2019s PR quality while reducing token costs.\n\nSpeaker info:\nStephen Chin, Neo4j:\n- https://github.com/steveonjava\nCassandra Chin:\n- https://ai.engineer/speakers/cassandra-chin\nProjects:\n- https://tracetoon.ai/\n- https://relatedb.ai/\n\nTimestamps:\n0:00 - Introduction: improving pull requests\n0:54 - Why Cassandra built Tracetoon\n3:10 - A pull request story without reliable evidence\n6:48 - Command attribution and stale test claims\n8:13 - Tracetoon\u2019s research and review loop\n10:35 - Cheaper models and writing quality\n11:55 - Introducing Relate and connected evidence\n14:50 - Graph neighborhoods and focused briefs\n15:38 - Strong writers and parallel reviewers\n17:56 - Building evidence deterministically\n19:18 - Project benchmarks and token costs\n22:09 - Tracetoon, Relate and contribution rules\n23:37 - Kids Day and AI robotics",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-15T14:00:21Z",
-      "fetched_at": "2026-12-16T05:57:33.176102Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "27b15b243e3737ee",
-      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
-      "title": "What Is AI Existential Risk? Can Today\u2019s Safeguards Address It?",
-      "summary": "Learn more about AI Safety here \u2192 https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn\u2019t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 \u2013 What Is AI Existential Risk?\n 00:54 \u2013 Risk 1: AI Misalignment & Specification Gaming\n 03:32 \u2013 Safeguard 1: AI Interpretability\n 04:24 \u2013 Risk 2: Recursive Self-Improvement\n 06:20 \u2013 Safeguard 2: Capability Thresholds\n 06:50 \u2013 Risk 3: Deceptive Alignment\n 07:58 \u2013 Safeguard 3: Chain-of-Thought Monitoring\n 08:58 \u2013 Risk 4: Instrumental Convergence & Corrigibility\n 10:36 \u2013 Risk 5: Gradual Disempowerment & Human Oversight\n 12:54 \u2013 Can Today\u2019s AI Safeguards Address These Risks?\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~6PqbyaQCw\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#ai #aialignment #airisk #airesearch \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-15T12:00:27Z",
-      "fetched_at": "2026-12-16T17:15:29.794400Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -52152,28 +52073,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "6b2e7b3a5c370fec",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "summary": "",
-      "content": "",
-      "source_name": "Google DeepMind",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "deepmind",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T18:01:30Z",
-      "fetched_at": "2026-12-16T05:57:35.036758Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "3d604ba98be5c873",
       "url": "https://arxiv.org/abs/2612.27056",
       "title": "Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems",
@@ -52210,135 +52109,6 @@
       "author": "Davide Leone, Andrea Borghesi, Zeynep Kiziltan, Francesco Antici, Andrea Acquaviva",
       "published_at": "2026-12-17T05:00:00Z",
       "fetched_at": "2026-12-17T05:54:04.215267Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "470c3da240f30e89",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "summary": "",
-      "content": "",
-      "source_name": "Hugging Face Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open-source",
-        "huggingface"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T18:00:53Z",
-      "fetched_at": "2026-12-16T05:57:38.319679Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4e42e9c4c7b8c106",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
-      "title": "What\u2019s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry",
-      "summary": "<img alt=\"Full-resolution game screenshot from Gears of War: E-Day with RTX Mega Geometry enabled.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"game-dev-dec-2026-gears-featured\" width=\"768\" />This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft\u2019s DirectX Agility SDK 1.621 makes...",
-      "content": "<img alt=\"Full-resolution game screenshot from Gears of War: E-Day with RTX Mega Geometry enabled.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"game-dev-dec-2026-gears-featured\" width=\"768\" />This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft\u2019s DirectX Agility SDK 1.621 makes...<img alt=\"Full-resolution game screenshot from Gears of War: E-Day with RTX Mega Geometry enabled.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/game-dev-dec-2026-gears-featured-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"game-dev-dec-2026-gears-featured\" width=\"768\" /><p>This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft\u2019s DirectX Agility SDK 1.621 makes DirectX Linear Algebra generally available in Shader Model 6.10, enabling neural network operations in High-Level Shader Language (HLSL) shaders on NVIDIA RTX GPUs. NVIDIA WaveWorks 2.2 is now open source, and a look inside Gears of War: E-Day\u2026</p>\n<p><a href=\"https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/\" rel=\"nofollow\" target=\"_self\">Source</a></p>",
-      "source_name": "NVIDIA Developer",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "nvidia",
-        "engineering"
-      ],
-      "author": "Phillip Singh",
-      "published_at": "2026-12-15T18:00:00Z",
-      "fetched_at": "2026-12-16T05:57:37.989242Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e86aae62215a24bc",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T18:00:00Z",
-      "fetched_at": "2026-12-16T05:57:34.851360Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4e15380ee7ce05b5",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "title": "The judgement bubble",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T18:00:00Z",
-      "fetched_at": "2026-12-16T05:57:34.851334Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "eae2e5f8a61966bb",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "",
-      "content": "",
-      "source_name": "Google DeepMind",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "deepmind",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T17:53:30Z",
-      "fetched_at": "2026-12-16T05:57:35.036777Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "352ed589f222e4a7",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
-      "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924\" width=\"600\" />Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
-      "content": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924\" width=\"600\" />Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"338\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924.gif\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"agentic-ai-tech-blog-nemotron-3-5-decision-600x338-6062924\" width=\"600\" /><p>Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually relevant? Should this request go to a larger model or get escalated to a person? Each one is a bounded choice from a short list of options, and they multiply with every step. If a large language model has to reason through and write out every\u2026</p>\n<p><a href=\"https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/\" rel=\"nofollow\" target=\"_self\">Source</a></p>",
-      "source_name": "NVIDIA Developer",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "nvidia",
-        "engineering"
-      ],
-      "author": "Udi Karpas",
-      "published_at": "2026-12-15T16:00:00Z",
-      "fetched_at": "2026-12-16T05:57:37.989262Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63461,109 +63231,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "576e993a8bf29df3",
-      "url": "https://x.com/claudeai/status/2132915468659052919",
-      "title": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongsid...",
-      "summary": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.\n\nAccess to the",
-      "content": "Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.\n\nAccess to the",
-      "source_name": "@claudeai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "company"
-      ],
-      "author": "claudeai",
-      "published_at": "2026-12-15T19:07:30Z",
-      "fetched_at": "2026-12-15T19:17:10.314082Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "a3a13e496774c96e",
-      "url": "https://x.com/AnthropicAI/status/2132907661876142081",
-      "title": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthrop...",
-      "summary": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents",
-      "content": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents",
-      "source_name": "@anthropicai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "anthropic",
-        "company"
-      ],
-      "author": "anthropicai",
-      "published_at": "2026-12-15T18:36:28Z",
-      "fetched_at": "2026-12-15T19:17:48.313333Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "6da964d448bc2b04",
-      "url": "https://x.com/GeminiApp/status/2132905995970166956",
-      "title": "RT @Android: Pureflow Tour pre-show energy \u2728\nWatch @le_sserafim get stage-ready using Gentle Monster...",
-      "summary": "RT @Android: Pureflow Tour pre-show energy \u2728\nWatch @le_sserafim get stage-ready using Gentle Monster intelligent eyewear in these unseen ba\u2026",
-      "content": "RT @Android: Pureflow Tour pre-show energy \u2728\nWatch @le_sserafim get stage-ready using Gentle Monster intelligent eyewear in these unseen ba\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-15T18:29:51Z",
-      "fetched_at": "2026-12-15T19:17:33.931843Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "945649187d6e200e",
-      "url": "https://x.com/dani_avila7/status/2132889655167103071",
-      "title": "For everyone asking about the coding agent versions used in this benchmark\u2026 they\u2019re all OUTDATED!\n\nI...",
-      "summary": "For everyone asking about the coding agent versions used in this benchmark\u2026 they\u2019re all OUTDATED!\n\nI ran this benchmark in my spare time, using my own resources\n\nShould I update all the versions and run the benchmark again? Absolutely! \n\nThis was the first iteration, and it https://t.co/GkXuqO2osC",
-      "content": "For everyone asking about the coding agent versions used in this benchmark\u2026 they\u2019re all OUTDATED!\n\nI ran this benchmark in my spare time, using my own resources\n\nShould I update all the versions and run the benchmark again? Absolutely! \n\nThis was the first iteration, and it https://t.co/GkXuqO2osC",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-15T17:24:55Z",
-      "fetched_at": "2026-12-15T19:17:00.417755Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "12d0afb5bca350a6",
-      "url": "https://x.com/GeminiApp/status/2132874697452962012",
-      "title": "RT @LorraineTwohill: Helpfulness has always been at the heart of @Google, that\u2019s why I\u2019m super excit...",
-      "summary": "RT @LorraineTwohill: Helpfulness has always been at the heart of @Google, that\u2019s why I\u2019m super excited about our launch of the Gemini agent\u2026",
-      "content": "RT @LorraineTwohill: Helpfulness has always been at the heart of @Google, that\u2019s why I\u2019m super excited about our launch of the Gemini agent\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-15T16:25:29Z",
-      "fetched_at": "2026-12-15T19:17:33.931919Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -67512,6 +67179,187 @@
       "author": "dani_avila7",
       "published_at": "2026-12-22T14:53:21Z",
       "fetched_at": "2026-12-22T15:11:55.534862Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "790749cc9034952e",
+      "url": "https://x.com/steipete/status/2135460476347924791",
+      "title": "Been wondering this for a while. I\u2019m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agen...",
+      "summary": "Been wondering this for a while. I\u2019m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.",
+      "content": "Been wondering this for a while. I\u2019m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T19:40:27Z",
+      "fetched_at": "2026-12-22T20:02:15.942744Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d9dede13e894737a",
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "title": "Every research job\u00a0involving inference at OpenAI must now be covered by an approved safety case, an ...",
+      "summary": "Every research job\u00a0involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our",
+      "content": "Every research job\u00a0involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our",
+      "source_name": "@openai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "openai",
+      "published_at": "2026-12-22T19:22:33Z",
+      "fetched_at": "2026-12-22T20:02:11.055049Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4faa2a06d875e551",
+      "url": "https://x.com/steipete/status/2135440576321671431",
+      "title": "RT @aftfuture: If we wanted a monopoly on AI, the last thing we\u2019d do is ask Congress for one. We\u2019d g...",
+      "summary": "RT @aftfuture: If we wanted a monopoly on AI, the last thing we\u2019d do is ask Congress for one. We\u2019d go to DC and tell them how dangerous it\u2026",
+      "content": "RT @aftfuture: If we wanted a monopoly on AI, the last thing we\u2019d do is ask Congress for one. We\u2019d go to DC and tell them how dangerous it\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T18:21:22Z",
+      "fetched_at": "2026-12-22T20:02:15.942815Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1591cb1045e27c3b",
+      "url": "https://x.com/steipete/status/2135439732805120492",
+      "title": "RT @mweinbach: Some infographics to show how dumb it is to use OpenRouter for any statistics \n\nSayin...",
+      "summary": "RT @mweinbach: Some infographics to show how dumb it is to use OpenRouter for any statistics \n\nSaying nothing is better than using this and\u2026",
+      "content": "RT @mweinbach: Some infographics to show how dumb it is to use OpenRouter for any statistics \n\nSaying nothing is better than using this and\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T18:18:01Z",
+      "fetched_at": "2026-12-22T20:02:15.942847Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "396d94fa16af4881",
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "title": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this gues...",
+      "summary": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
+      "content": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-22T17:54:27Z",
+      "fetched_at": "2026-12-22T20:02:13.755708Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ead460470479f769",
+      "url": "https://x.com/dani_avila7/status/2135433014637195509",
+      "title": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in C...",
+      "summary": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
+      "content": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T17:51:19Z",
+      "fetched_at": "2026-12-22T20:02:03.473913Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dfdf1c1c42e037c9",
+      "url": "https://x.com/dani_avila7/status/2135425771741102465",
+      "title": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom...",
+      "summary": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
+      "content": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T17:22:32Z",
+      "fetched_at": "2026-12-22T20:02:03.473997Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "52f44b31fba7fc8f",
+      "url": "https://x.com/steipete/status/2135422863930995115",
+      "title": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLi...",
+      "summary": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
+      "content": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T17:10:59Z",
+      "fetched_at": "2026-12-22T20:02:15.942875Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cd78f41b2a5183bc",
+      "url": "https://x.com/steipete/status/2135422459197460811",
+      "title": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t...",
+      "summary": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
+      "content": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T17:09:23Z",
+      "fetched_at": "2026-12-22T20:02:15.942911Z",
       "score": null,
       "score_reason": "",
       "tier": "",
