@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T00:47:38.855739+00:00",
+  "exported_at": "2026-12-22T03:04:10.293956+00:00",
   "period_hours": 168,
-  "total": 3154,
+  "total": 3161,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -62938,46 +62938,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "25087f5913e0a6d6",
-      "url": "https://x.com/steipete/status/2132671198782009517",
-      "title": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing d...",
-      "summary": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.\u2014and seems t\u2026",
-      "content": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.\u2014and seems t\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-15T02:56:51Z",
-      "fetched_at": "2026-12-15T19:17:53.192901Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c87bda2b09990f6e",
-      "url": "https://x.com/dani_avila7/status/2132647150781862168",
-      "title": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget...",
-      "summary": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget that shows pull requests from my repo right on my Home Screen\n\nNext step\u2026 build an iPhone app and install it straight from the chat https://t.co/9CNoEkUps6",
-      "content": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget that shows pull requests from my repo right on my Home Screen\n\nNext step\u2026 build an iPhone app and install it straight from the chat https://t.co/9CNoEkUps6",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-15T01:21:18Z",
-      "fetched_at": "2026-12-15T19:17:00.417920Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "df4ff5f0066b68ef",
       "url": "https://x.com/dani_avila7/status/2133058521092792437",
       "title": "Open Claude Duet, go to Settings, then open Rules and add these three rules\n\n(Save this for when you...",
@@ -66665,6 +66625,187 @@
       "author": "dani_avila7",
       "published_at": "2026-12-21T22:19:37Z",
       "fetched_at": "2026-12-22T00:46:59.341741Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f1e17290939d1d6f",
+      "url": "https://x.com/dani_avila7/status/2135208678206681280",
+      "title": "Which agents are already using or starting to adopt this kind of interface? \ud83e\udd14 https://t.co/WRph3sprz...",
+      "summary": "Which agents are already using or starting to adopt this kind of interface? \ud83e\udd14 https://t.co/WRph3sprzF",
+      "content": "Which agents are already using or starting to adopt this kind of interface? \ud83e\udd14 https://t.co/WRph3sprzF",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T02:59:53Z",
+      "fetched_at": "2026-12-22T03:03:53.700573Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9dd8570e457f3202",
+      "url": "https://x.com/steipete/status/2135191970213761442",
+      "title": "RT @OpenAI: We built Binary ExploitBench to see how much a security patch reveals. Given only the bi...",
+      "summary": "RT @OpenAI: We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2\u2026",
+      "content": "RT @OpenAI: We built Binary ExploitBench to see how much a security patch reveals. Given only the binaries before and after a fix, GPT-6.2\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T01:53:30Z",
+      "fetched_at": "2026-12-22T03:04:05.657058Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "09a37072d874d676",
+      "url": "https://x.com/steipete/status/2135188291641385315",
+      "title": "RT @petergostev: AI is hitting a wall \n\n(for many years now) https://t.co/JOrt0TjB2P",
+      "summary": "RT @petergostev: AI is hitting a wall \n\n(for many years now) https://t.co/JOrt0TjB2P",
+      "content": "RT @petergostev: AI is hitting a wall \n\n(for many years now) https://t.co/JOrt0TjB2P",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T01:38:53Z",
+      "fetched_at": "2026-12-22T03:04:05.657122Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "344f5068079c5feb",
+      "url": "https://x.com/steipete/status/2135181402153070889",
+      "title": "RT @MattBeton: 6.3-astra can play vinyl records with an iphone camera now btw https://t.co/HPWw5gbHW...",
+      "summary": "RT @MattBeton: 6.3-astra can play vinyl records with an iphone camera now btw https://t.co/HPWw5gbHWQ",
+      "content": "RT @MattBeton: 6.3-astra can play vinyl records with an iphone camera now btw https://t.co/HPWw5gbHWQ",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T01:11:30Z",
+      "fetched_at": "2026-12-22T03:04:05.657160Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1f4cc42cbaa741fc",
+      "url": "https://x.com/dani_avila7/status/2135181091220959589",
+      "title": "Looking at this chart, I wonder how many more years we'll spend debating which programming language ...",
+      "summary": "Looking at this chart, I wonder how many more years we'll spend debating which programming language to learn\n\nI'd recommend taking a few minutes to read Boris\u2019s article https://t.co/ugjcwXxv3g",
+      "content": "Looking at this chart, I wonder how many more years we'll spend debating which programming language to learn\n\nI'd recommend taking a few minutes to read Boris\u2019s article https://t.co/ugjcwXxv3g",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T01:10:16Z",
+      "fetched_at": "2026-12-22T03:03:53.700661Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "996de1bc1c86ef63",
+      "url": "https://x.com/sama/status/2135179055028662577",
+      "title": "AI can help make the internet much more secure than it is today, and we want to work with the crypto...",
+      "summary": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+      "content": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-22T01:02:11Z",
+      "fetched_at": "2026-12-22T03:03:56.568340Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fb8ad0e16b9faad8",
+      "url": "https://x.com/bcherny/status/2135178630749942073",
+      "title": "RT @edwinarbus: Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one ...",
+      "summary": "RT @edwinarbus: Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another. They are all fully explorable\u2026",
+      "content": "RT @edwinarbus: Opus 5.6 built mini-models of 500 cities as snow globes, and nested them within one another. They are all fully explorable\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-22T01:00:29Z",
+      "fetched_at": "2026-12-22T03:03:49.919058Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "25087f5913e0a6d6",
+      "url": "https://x.com/steipete/status/2132671198782009517",
+      "title": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing d...",
+      "summary": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.\u2014and seems t\u2026",
+      "content": "RT @TheAtlantic: A Marxist-Leninist organization has played a role in dozens of movements opposing data centers across the U.S.\u2014and seems t\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-15T02:56:51Z",
+      "fetched_at": "2026-12-15T19:17:53.192901Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c87bda2b09990f6e",
+      "url": "https://x.com/dani_avila7/status/2132647150781862168",
+      "title": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget...",
+      "summary": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget that shows pull requests from my repo right on my Home Screen\n\nNext step\u2026 build an iPhone app and install it straight from the chat https://t.co/9CNoEkUps6",
+      "content": "Claude now lets you create widgets for your iPhone\u2026 and it\u2019s wild \ud83e\udd2f\n\nHere\u2019s how I vibecoded a widget that shows pull requests from my repo right on my Home Screen\n\nNext step\u2026 build an iPhone app and install it straight from the chat https://t.co/9CNoEkUps6",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-15T01:21:18Z",
+      "fetched_at": "2026-12-15T19:17:00.417920Z",
       "score": null,
       "score_reason": "",
       "tier": "",
