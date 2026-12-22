@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-22T13:11:11.569195+00:00",
+  "exported_at": "2026-12-22T15:12:55.438232+00:00",
   "period_hours": 168,
   "total": 2703,
   "all_tags": [
@@ -12307,26 +12307,6 @@
       "author": "Nate Herk | AI Automation",
       "published_at": "2026-12-15T15:57:46Z",
       "fetched_at": "2026-12-16T17:15:27.444321Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8a7d1cbdc8f7b0a4",
-      "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
-      "title": "Warning: This Pull Request Contains Graphic Content \u2014 Stephen Chin & Cassandra Chin",
-      "summary": "A passing test is useful evidence only when it applies to the code being submitted. Stephen Chin and Cassandra Chin show how Tracetoon reconstructs agent sessions to produce pull request descriptions and comics grounded in real work. They introduce Relate as a way to connect changes, decisions and checks, then compare writing and review strategies that improve their project\u2019s PR quality while reducing token costs.\n\nSpeaker info:\nStephen Chin, Neo4j:\n- https://github.com/steveonjava\nCassandra Chin:\n- https://ai.engineer/speakers/cassandra-chin\nProjects:\n- https://tracetoon.ai/\n- https://relatedb.ai/\n\nTimestamps:\n0:00 - Introduction: improving pull requests\n0:54 - Why Cassandra built Tracetoon\n3:10 - A pull request story without reliable evidence\n6:48 - Command attribution and stale test claims\n8:13 - Tracetoon\u2019s research and review loop\n10:35 - Cheaper models and writing quality\n11:55 - Introducing Relate and connected evidence\n14:50 - Graph neighborhoods and focused briefs\n15:38 - Strong writers and parallel reviewers\n17:56 - Building evidence deterministically\n19:18 - Project benchmarks and token costs\n22:09 - Tracetoon, Relate and contribution rules\n23:37 - Kids Day and AI robotics",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-15T14:00:21Z",
-      "fetched_at": "2026-12-16T05:57:33.176102Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -56453,6 +56433,26 @@
       "author": "steipete",
       "published_at": "2026-12-22T06:23:03Z",
       "fetched_at": "2026-12-22T08:44:13.302443Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7666dfe84f192d91",
+      "url": "https://x.com/dani_avila7/status/2135388228450480192",
+      "title": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a...",
+      "summary": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
+      "content": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T14:53:21Z",
+      "fetched_at": "2026-12-22T15:11:55.534862Z",
       "score": null,
       "score_reason": "",
       "tier": "",
