@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-22T08:44:17.363827+00:00",
+  "exported_at": "2026-12-22T11:10:41.223570+00:00",
   "period_hours": 168,
-  "total": 2705,
+  "total": 2704,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -41509,28 +41509,6 @@
       "author": "Alberto Dorizza, Giulia Marchiori Pietrosanti, Giulio Rossolini, Alessandro Biondi",
       "published_at": "2026-12-17T05:00:00Z",
       "fetched_at": "2026-12-17T05:54:04.215195Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5efddc4eda891ef0",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "summary": "",
-      "content": "",
-      "source_name": "Google DeepMind",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "deepmind",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-15T09:55:26Z",
-      "fetched_at": "2026-12-16T05:57:35.036800Z",
       "score": null,
       "score_reason": "",
       "tier": "",
