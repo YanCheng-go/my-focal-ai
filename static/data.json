@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-23T11:30:02.717613+00:00",
+  "exported_at": "2026-12-23T13:22:42.608044+00:00",
   "period_hours": 168,
-  "total": 3095,
+  "total": 3091,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -15620,64 +15620,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-16T14:00:25Z",
       "fetched_at": "2026-12-16T17:15:29.749948Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8b3e5de949088a27",
-      "url": "https://www.youtube.com/watch?v=WL6ADemWSUM",
-      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
-      "summary": "Visit Security Intelligence podcast page to get more AI content \u2192 https://ibm.biz/~sehJ6ACpe\n\nWhy would an attacker go after your most secure system when your supplier is easier to reach?\n\nOn this holiday special of Security Intelligence, Sophie Cunningham, Dark Web Analyst at IBM X-Force, joins host Patrick Lucas Austin to look back at 2026 and ahead to 2027.\n\nFirst, Sophie revisits the trends that defined the year: npm supply chain compromises, AI agents with more reach than guardrails and a wave of AI-discovered vulnerabilities she calls the \u201cpatchpocalypse.\u201d When there are more patches than hours, what gets fixed first?\n\nThen, the conversation turns to 2027, from deepfakes that make old phishing red flags useless to why the basics still matter when attackers have AI. Plus, Sophie shares why she thinks defenders deserve more credit than they get.\n\nAll that and more on Security Intelligence.\n \n00:00 \u2013 Intro\n01:08 \u2013 2026: Supply chain & the patchpocalypse\n08:19 \u2013 2027: Deepfake phishing & OT attacks \n\n\"The opinions expressed in this podcast are solely those of the participants and do not necessarily reflect the views of IBM or any other organization or entity. AI tools may be used to transcribe this episode and support selected stages of the production process. All AI-assisted content is reviewed by the production team before publication.\"\n\nLearn more about cybersecurity  \u2192 https://ibm.biz/~E4OMBgFyD\n#cybersecurity #aisecurity #deepfakes\n\nAI was used in the creation of the transcript and metadata for this video.",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-16T09:30:03Z",
-      "fetched_at": "2026-12-16T17:15:29.794393Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d565727971eb5235",
-      "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
-      "title": "I Tested ChatGPT's Skydive. What You Need to Know.",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=skydive&amp;sl=yt_skydive\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=skydive&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI had Skydive build a city in Codex, paint my face in Canva, and put it on a billboard inside the game. I also had it analyze my last five YouTube videos to see when letting AI control my Mac by voice actually saves time.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 How Skydive Works in Codex\n3:34 Scheduling a Meeting\n4:09 Analyzing My Last Five Videos\n6:13 Free First Client SOP\n6:46 Building Tiny City\n10:07 Painting My Face in Canva\n12:03 Updating My Seven-Day AI Challenge\n16:23 Letting Skydive Play Tiny City\n18:12 The Slowdown and Restart\n19:54 When I\u2019d Actually Use Skydive",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-15T15:57:46Z",
-      "fetched_at": "2026-12-16T17:15:27.444321Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "27b15b243e3737ee",
-      "url": "https://www.youtube.com/watch?v=K-ZKr2Icgfg",
-      "title": "What Is AI Existential Risk? Can Today\u2019s Safeguards Address It?",
-      "summary": "Learn more about AI Safety here \u2192 https://ibm.biz/~TpTWw2RuA\n\nWhat happens when advanced AI starts behaving in ways we didn\u2019t intend? Martin Keen explores five existential AI risks, from misalignment and recursive self-improvement to deceptive alignment. Learn which safeguards researchers are exploring and where the gaps remain.\n\n 00:00 \u2013 What Is AI Existential Risk?\n 00:54 \u2013 Risk 1: AI Misalignment & Specification Gaming\n 03:32 \u2013 Safeguard 1: AI Interpretability\n 04:24 \u2013 Risk 2: Recursive Self-Improvement\n 06:20 \u2013 Safeguard 2: Capability Thresholds\n 06:50 \u2013 Risk 3: Deceptive Alignment\n 07:58 \u2013 Safeguard 3: Chain-of-Thought Monitoring\n 08:58 \u2013 Risk 4: Instrumental Convergence & Corrigibility\n 10:36 \u2013 Risk 5: Gradual Disempowerment & Human Oversight\n 12:54 \u2013 Can Today\u2019s AI Safeguards Address These Risks?\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~6PqbyaQCw\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#ai #aialignment #airisk #airesearch \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-15T12:00:27Z",
-      "fetched_at": "2026-12-16T17:15:29.794400Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -50985,27 +50927,6 @@
       "author": "Aditya Sahu",
       "published_at": "2026-12-16T16:00:00Z",
       "fetched_at": "2026-12-16T17:15:35.284145Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "b274f631b75044d1",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "content": "",
-      "source_name": "Hugging Face Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open-source",
-        "huggingface"
-      ],
-      "author": "",
-      "published_at": "2026-12-16T12:20:44Z",
-      "fetched_at": "2026-12-16T17:15:37.301242Z",
       "score": null,
       "score_reason": "",
       "tier": "",
