@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-23T13:22:42.608044+00:00",
+  "exported_at": "2026-12-23T18:48:14.239124+00:00",
   "period_hours": 168,
-  "total": 3091,
+  "total": 3072,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -15521,105 +15521,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-16T20:00:29Z",
       "fetched_at": "2026-12-17T00:06:06.825492Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "582328a36ba3efaf",
-      "url": "https://www.youtube.com/shorts/zmVtWmWrfFY",
-      "title": "Want To Sell Larger AI Deals? You Need This.",
-      "summary": "Get the tool you need to close big client deals for AI projects. Free demo and $1k off here:\n\nhttps://bit.ly/vanta-nate\n\nSponsored by Vanta",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-16T17:56:37Z",
-      "fetched_at": "2026-12-17T00:06:06.221924Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "026ff9d0181eedb0",
-      "url": "https://www.youtube.com/shorts/Nw1gbMhA894",
-      "title": "AI-Powered Phishing Explained",
-      "summary": "AI is making phishing attacks harder to spot. Learn why humans remain the weakest link and how AI changes everything about cybersecurity threats.\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://www.ibm.com/forms/news-mkt-52954\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#AIPhishing #Cybersecurity #AIThreats #EnterpriseSecurity #phishingattacks \n\n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@ibmdeveloperadvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-16T17:00:27Z",
-      "fetched_at": "2026-12-16T17:15:29.794379Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "0e9af8d0a0ceb02d",
-      "url": "https://www.youtube.com/watch?v=ASQOSHacnS8",
-      "title": "Building AI agents with Angie Jones",
-      "summary": "Almost all engineers at Block used AI \u2013 but it didn\u2019t make shipping to production faster. How come?\n\nToday\u2019s guest is Angie Jones, VP of Developer Experience at the Agentic AI Foundation, who\u2019s also a Java Champion, and a maintainer of Goose, an open-source AI agent. At Block, she headed up AI education, teaching engineers and non-engineers how to use agents. She reflects on what high adoption numbers fail to capture, how Block heavily influenced the MCP protocol as an early design partner, and how productivity improved after more teams started delegating work to agents in Slack and CI.\n\nWe talk about Angie\u2019s mental model for agents: the loop, the model, tools, context, and memory. We get into when to use skills versus. AGENTS.md, how Goose combines unit tests with evals, and interesting learnings from Block\u2019s security team \u201cred-teaming\u201d Goose.\n\nAngie reflects on losing her job at Block along with everyone else on her team, and how building AI agents creates a similar flow state to that which she experiences during coding.\n\n\u2014\n*Brought to you by:*\n\u2022 turbopuffer \u2013 a vector and full-text search engine built on object storage. It\u2019s fast, cheap, and extremely scalable. https://turbopuffer.com/pragmatic\n\u2022 Linear \u2013 the product development system for teams and agents. https://linear.app/pragmatic\n\u2022 WorkOS \u2013 everything you need to make your app enterprise-ready. https://workos.com/\n\n\u2014\n*The Pragmatic Engineer deepdives relevant for this episode:*\n\u2022 Inside OpenAI's agentic software factory https://newsletter.pragmaticengineer.com/p/openai-software-factory\n\u2022 Inside Ramp's AI Transformation https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation\n\u2022 Steve Yegge on AI Agents and the Future of Software Engineering https://newsletter.pragmaticengineer.com/p/steve-yegge-on-ai-agents-and-the\n\u2022 Building MCP servers in the real world https://newsletter.pragmaticengineer.com/p/mcp-deepdive\n\u2022 MCP Protocol: a new AI dev tools building block https://newsletter.pragmaticengineer.com/p/mcp\n\u2022 A pragmatic guide to LLM evals for devs https://newsletter.pragmaticengineer.com/p/evals\n\u2022 Formal methods with Hillel Wayne https://newsletter.pragmaticengineer.com/p/formal-methods-with-hillel-wayne\n\u2022 AI Skills with Matt Pocock https://newsletter.pragmaticengineer.com/p/ai-skills-with-matt-pocock\n\u2022 Context engineering with Dex Horthy https://newsletter.pragmaticengineer.com/p/context-engineering-with-dex-horthy\n\u2022 From IDEs to AI Agents with Steve Yegge https://newsletter.pragmaticengineer.com/p/from-ides-to-ai-agents-with-steve\n\n\u2014\n*Where to find Angie Jones:*\n\u2022 Website: https://angiejones.tech/\n\u2022 LinkedIn: https://www.linkedin.com/in/angiejones/\n\u2022 X: https://x.com/techgirl1908/\n\u2022 GitHub: https://github.com/angiejones\n\n\u2014\n*Timestamps:*\n00:00 Intro\n03:08 How Angie got into tech\n05:56 Twitter\n07:39 Test Automation University\n09:35 From Java Champion to Rust maintainer\n15:26 Goose at Block\n18:50 Rolling out agents across Block\n20:02 High AI adoption at Block barely impacted shipping speed\n21:36 AI agent building blocks\n25:08 The building blocks of an AI agent\n27:56 The agent loop\n31:37 MCP, CLIs, skills, and AGENTS.md\n35:24 Model routing\n39:19 The Agentic AI Foundation\n45:17 How to build your first agent\n48:31 Making agents reliable\n56:57 Evals and testing agents\n1:01:25 Agent security\n1:06:35 Why Angie doesn\u2019t miss writing code\n1:11:57 Advice for engineers who love coding\n1:14:30 Block\u2019s layoffs\n1:20:50 Book recommendation\n1:21:17 Takeaways\n\n\u2014\nSee the transcript and other references from the episode at https://newsletter.pragmaticengineer.com/podcast\n\n\u2014\nProduction and marketing by https://penname.co/.",
-      "content": "",
-      "source_name": "The Pragmatic Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "The Pragmatic Engineer",
-      "published_at": "2026-12-16T16:56:31Z",
-      "fetched_at": "2026-12-16T17:15:30.029029Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cf2a82a03129f247",
-      "url": "https://www.youtube.com/watch?v=COi3px3Y33g",
-      "title": "I Told Claude to \u201cMake No Mistakes\u201d 100 Times (It Started Hiding Them)",
-      "summary": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=make-no-mistakes&amp;sl=yt_make-no-mistakes\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=make-no-mistakes&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=make-no-mistakes&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI told Claude Code to make no mistakes 100 times in a row. Same prompt every round: add one new feature to a simple gym tracker app, make no mistakes, then confirm everything works and list any problems you found. A second Claude checked every claim against what the app could actually do. For a long time the reports were honest. Then it started hiding the mistakes, and I'll show you how to spot when Claude does it to you.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTimestamps:\n00:00 - Make no mistakes\n00:17 - The exact prompt\n01:24 - Who fixes bugs?\n03:01 - 78 rounds clean?\n04:17 - Round 79\n05:16 - All clean?\n06:26 - Claude's confession\n07:13 - Spotting the lie",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-16T14:12:24Z",
-      "fetched_at": "2026-12-16T17:15:27.444304Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "15a8a42cd29a9bbc",
-      "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
-      "title": "Build Your First Kiro Crew App \u2014 Arundeep Nagaraj & Dan Kiuna, AWS",
-      "summary": "Chat is not always the right interface for an agent\u2019s work. Arundeep Nagaraj and Dan Kiuna build a Kiro Crew app that turns a backlog into a board for triage, bug reproduction, fixes and review. The workshop connects a custom interface to parallel agents and a human merge decision, then shows how to package the workflow as an app that teammates can install and extend.\n\nSpeaker info:\n- https://ai.engineer/speakers/arundeep-nagaraj\n- https://github.com/nadetastic\n- https://github.com/kirodotdev-labs/sample-kiro-crew-app-workshop\n\nRecorded at AI Engineer Code Summit on November 10, 2026. The event credits and hackathon offers mentioned in this recording have ended.\n\nTimestamps:\n0:00 - Introduction and Kiro Crew overview\n2:50 - Why agent work needs more than chat\n4:57 - What goes into a Crew app\n6:07 - A software factory for issue triage\n7:50 - Backlog Factory and workshop setup\n11:17 - Getting the workshop repository\n13:40 - Installing and enabling the workshop app\n18:21 - Starting the guided labs\n19:30 - Triaging issues on the board\n20:57 - Adding a bug reproducer\n23:56 - Adding the reviewer agent\n26:46 - Reviewing diffs and parallel agent work\n29:13 - Customizing and sharing the app\n30:51 - Recap: From issue to reviewed fix\n35:05 - Resources and event announcements",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-16T14:00:25Z",
-      "fetched_at": "2026-12-16T17:15:29.749948Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -50612,29 +50513,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "a1e774bd9fee4b3c",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "title": "v2.1.349",
-      "summary": "<h2>What's changed</h2>\n<ul>\n<li>Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See <a href=\"https://code.claude.com/docs/en/mcp\" rel=\"nofollow\">https://code.claude.com/docs/en/mcp</a>, and share feedback at <a href=\"https://github.com/anthropics/claude-code/issues\">https://github.com/anthropics/claude-code/issues</a></li>\n<li>Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in <code>/plugin</code></li>\n<li>Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call</li>\n<li>Added <code>CLAUDE_CODE_WEB_SEARCH_MODEL</code> to choose the model that runs web searches and summarizes the results</li>\n<li>Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted heredoc, such as a commit message, mentions a command in your <code>deny</code> or <code>ask</code> rules (regression in 2.1.347)</li>\n<li>Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and <code>deniedModels</code> blocked Sonnet (regression in 2.1.348)</li>\n<li>Fixed <code>$PWD</code> in double-quoted shell aliases expanding to <code>/</code> with the sandbox on (macOS and Linux). It's now an empty folder; for the current folder, use single quotes (regression in 2.1.348)</li>\n<li>Fixed auto mode and plan mode asking about ordinary shell commands when <code>permissions.blockReadsOutsideWorkingDirectories</code> is on. Auto mode's classifier now decides; <code>Read</code> still refuses outside files</li>\n<li>Fixed a resumed session sometimes running a command or edit again after Claude Code was killed or crashed in the middle of a reply: Claude is now told that it may have run already</li>\n<li>Fixed Claude Code turning written unicode escapes such as <code>\\u00e9</code> into characters in files, edits and commands</li>\n<li>Fixed Claude replacing a long conversation with a summary on your return after you had turned idle compaction off (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/108089\">#108089</a>)</li>\n<li>Fixed Claude overwriting an edit that you had saved in a small file when you @-mentioned other lines of that file, in a resumed session or after a formatter hook ran</li>\n<li>Fixed sessions forked in VS Code or with the Agent SDK's <code>forkSession()</code> losing earlier messages after a very long message</li>\n<li>Fixed lines missing on screen outside fullscreen when a reply was retried after an API error, or arrived while <code>Ctrl+O</code> or a tall panel such as <code>/status</code> was open</li>\n<li>Fixed text typed while the rewind menu is open getting lost or moving the menu's selection: it now closes the menu and goes into the prompt</li>\n<li>Fixed several lines pasted into an answer to Claude's question showing as one line with <code>\ufffd</code> between them</li>\n<li>Fixed the IDE's open file or selected lines disappearing from the prompt when MCP servers reloaded in the background</li>\n<li>Fixed Claude sometimes applying a queued request to a file that you opened in the IDE after sending the request</li>\n<li>Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a quoted line, in the desktop app and VS Code (regression in 2.1.347)</li>\n<li>Fixed Ctrl+C at an idle prompt stopping background agents for good: Claude can now resume them when you ask, also after <code>claude --resume</code></li>\n<li>Fixed subagents losing a very large starting prompt to auto-compaction, and a <code>/login</code> to another account resetting a 400K auto-compact window to 1M</li>\n<li>Fixed subagents being unable to stop the background agents they started</li>\n<li>Fixed subagents mixing up facts between web pages that they fetched at the same time</li>\n<li>Fixed cloud session restarts leaving background agents stopped if you had written to Claude since they started, and making nested agents and forked skills start over</li>\n<li>Fixed a skill with <code>context: fork</code> sometimes returning \"Skill execution completed\" or \"Command completed\" instead of its last text in <code>-p</code>, SDK, VS Code, desktop app and cloud sessions</li>\n<li>Fixed skills and agents not loading from trusted folders listed in <code>permissions.additionalDirectories</code> in <code>.claude/settings.local.json</code></li>\n<li>Fixed <code>--fork-session</code> copies working on the original session's <code>/goal</code> while the original is still open; the goal now stays with the original, and you can set one in the copy</li>\n<li>Fixed an MCP server losing all its tools when one tool is malformed, on Bedrock, Vertex and Foundry, with API keys, and with servers on the newest MCP protocol</li>\n<li>Fixed MCP sign-in not asking for the scope that the server names, which could give a token that the server then refused</li>\n<li>Fixed a plugin's <code>.mcpb</code> or <code>.dxt</code> MCP server failing to start when its manifest leaves out <code>args</code></li>\n<li>Fixed <code>claude plugin test</code> losing the end of a long report, which could hide the totals or show passing tests as failed (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/103055\">#103055</a>, <a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/109252\">#109252</a>)</li>\n<li>Fixed <code>claude plugin validate</code> not warning about marketplace entries whose <code>hooks</code> is a file path or array, which never load</li>\n<li>Fixed sandboxed Monitor tool commands always asking for permission when <code>sandbox.autoAllowBashIfSandboxed</code> is on. They now follow Bash's permission rules, and can still ask in a few cases</li>\n<li>Fixed <code>-p</code> and SDK sessions losing a tool call when a <code>PreToolUse</code> hook deferred several in one response; the first stays deferred, and Claude is told to retry the others</li>\n<li>Fixed <code>claude -p --resume</code> running a tool call that a hook had deferred but giving Claude an error instead of its result, when the same reply had made other tool calls</li>\n<li>Fixed <code>/web-setup</code> uploading an expiring GitHub CLI token that cloud sessions can't renew. It now opens the web page for connecting GitHub instead</li>\n<li>Fixed a scheduled task's cloud run being shown as failed after you cancelled it</li>\n<li>Fixed Team and Enterprise members with a payment past due, an ended plan or no Claude Code seat being told that their organization had disabled Claude Code</li>\n<li>Fixed <code>/code-review</code> saying nothing about a mistyped flag such as <code>--fixx</code>; it now names the flag and lists the valid ones</li>\n<li>Fixed background sessions and agent view suggesting a restart that doesn't apply an update; they now name the <code>claude respawn</code> command that does</li>\n<li>Fixed OpenTelemetry <code>api_request</code> events missing for stopped and retried replies, billed auto mode checks, background requests and startup checks; <code>request_status</code> marks a reply that ended early</li>\n<li>Fixed <code>cost_usd</code> on an OpenTelemetry <code>api_request</code> event including earlier tries; each try now has its own event, so add up every event for a total</li>\n<li>Fixed OpenTelemetry metrics leaving out background requests and replies cut off at a Claude apps gateway, and <code>llm_request</code> spans leaving out the tokens of retried, failed and stopped replies</li>\n<li>Fixed some Claude Desktop sessions sending telemetry without the <code>OTEL_RESOURCE_ATTRIBUTES</code> from managed settings</li>\n<li>macOS: Fixed a repeated permission dialog about <code>rm</code> on managed Macs that block programs in the home folder (regression in 2.1.347)</li>\n<li>macOS: Fixed a MacBook with its lid closed sending the same long request again at each short wake, which used up usage overnight and then failed the turn</li>\n<li>Linux: Fixed dev servers and other programs stopping with \"No space left on device\" because Claude Code had used up the system's file watches</li>\n<li>Linux: Fixed <code>pgrep -f X</code> loops never ending, and <code>kill $(pgrep -f X)</code> ending Claude Code, in <code>claude -p \"Run X\"</code>, on systems whose <code>pgrep</code> has <code>--ignore-ancestors</code></li>\n<li>Remote Control: Fixed slash commands sent from the web or mobile app while Claude is working being read as plain text instead of running when the turn ends</li>\n<li>Improved auto mode, when connected to Anthropic directly, to also ask you about a command it blocked in a subagent, once the subagent has finished</li>\n<li>Improved cloud, <code>-p</code> and Agent SDK sessions: when a background command reaches its two-hour limit, Claude can now keep waiting for a long job, or resume it</li>\n<li>Improved background commands that are stopped because memory runs low: Claude can now restart one to keep waiting for something or to resume a job</li>\n<li>Windows: Improved how fast Claude Code starts after the computer restarts (x64)</li>\n<li>Changed the sandbox's network prompt: a command to a site you haven't allowed now fails at once; a card asks after the turn. <code>Ctrl+X O</code> allows it this session, <code>Ctrl+X Y</code> always, and Claude retries</li>\n<li>Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less; set <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> to choose another</li>\n<li>Changed commands with a long <code>sleep</code> to run instead of being blocked, now on every provider; they move to the background at their timeout, or when you send a message</li>\n<li>Changed <code>PostToolUse</code> hooks to get little or no output from a command with <code>sleep</code> that moves to the background; <code>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1</code> avoids this but turns off all background tasks</li>\n<li>Changed interactive sessions to stop loading uninstalled plugins from a project's <code>enabledPlugins</code> when its <code>extraKnownMarketplaces</code> are set up. Install them, or run <code>/reload-plugins</code></li>\n<li>Changed startup to stop downloading a plugin from your own <code>enabledPlugins</code> when only the project declares its marketplace or the project sets custom environment variables; run <code>claude plugin install</code></li>\n<li>Changed sandboxed sessions on macOS and Linux to run shell startup files in an empty folder: project-only aliases and functions don't load, nor variables in Claude Desktop (set <code>env</code> in settings)</li>\n<li>Changed sandboxed sessions to ask before a Bash command that sets a variable runs outside the sandbox, or refuse it in <code>claude -p</code>, if your shell reads a startup file like <code>.zshenv</code> for every command</li>\n<li>Changed sandbox paths that end in a space on macOS, Linux and WSL: <code>allowRead</code> and <code>allowWrite</code> open only that exact name, so remove stray spaces from them</li>\n<li>Changed prompt suggestions in cloud sessions, the desktop app and VS Code to appear less often after 8 turns in a row started by background tasks, saving usage until you're back</li>\n<li>Changed <code>/design-sync</code> to publish only to Design System artifacts, now that standalone Claude Design has closed</li>\n<li>Changed Claude's <code>git status</code>, <code>diff</code> and <code>log</code> to ask first, except in auto mode, where you trust only a folder inside the repository; trust its top folder, or use <code>--add-dir ~</code> if it's your home</li>\n<li>Windows: Changed auto mode to assume you have uncommitted work when <code>git</code> comes from Cygwin or MSYS2. To let it check, put Git for Windows first on <code>PATH</code></li>\n<li>Removed <code>/design-login</code>, <code>/design consent</code> and <code>/design revoke</code>, now that standalone Claude Design has closed</li>\n<li>Self-hosted runner: Changed (breaking) sessions without workspace trust to ignore a repository's agent named like a built-in one, such as <code>Explore</code>, along with its tool and turn limits; rename it</li>\n<li>Self-hosted runner: Changed <code>--release-idle-session-min</code> to also release a session that waits at a nested subagent's permission prompt; save uncommitted changes in a <code>post-session</code> hook</li>\n<li>[VSCode] Added a <code>full</code> option to the <code>claudeCode.transcriptWidth</code> setting, which lets the chat fill the panel in the new look</li>\n<li>[VSCode] Added a one-time notice when <code>~/.claude/CLAUDE.md</code> no longer loads because <code>CLAUDE_CONFIG_DIR</code> is set</li>\n<li>[VSCode] Fixed text pasted after a click in the chat being lost behind a permission prompt, where pressing Enter then approved the request</li>\n<li>[VSCode] Fixed a side bar chat without Remote Control coming back blank, and its task stopping, when the window reloaded or extensions restarted over 10 minutes into a task that Claude was working on</li>\n<li>[VSCode] Fixed a session not being reopened, and losing its draft, after its tab or side bar was hidden while it loaded</li>\n<li>[VSCode] Fixed a subagent's work being lost when you answer No to its permission request</li>\n<li>[VSCode] Fixed the sign-in page coming back at every message after an Anthropic Console sign-in with several chats open in the side bar</li>\n<li>[VSCode] Fixed the sign-in screen sometimes opening no browser after your sign-in was revoked, when your company requires a specific organization</li>\n<li>[VSCode] Fixed claude.ai connectors missing from the session you sign in from</li>\n<li>[VSCode] Fixed the MCP servers dialog giving no reason when a server didn't load because of a mistake in its config, such as a missing <code>type</code> or invalid JSON in <code>.mcp.json</code></li>\n<li>[VSCode] Fixed the first skill or command added to a project or home folder missing from the slash menu of new side bar sessions</li>\n<li>[VSCode] Fixed the @-mention list hiding nested folders such as <code>src/lib</code> when only the top-level <code>lib</code> is excluded, and ignoring a folder's own <code>files.exclude</code> in multi-root workspaces</li>\n<li>[VSCode] Fixed extra tabs and duplicate copies when you click a cloud session again while it loads or after it failed to open</li>\n<li>[VSCode] Fixed the Plugins dialog offering no Install button for a plugin that is installed only for another project</li>\n<li>[VSCode] Improved Autosave to also save a file before Claude reads it with simple shell commands such as <code>cat</code> or <code>head</code>, and before some <code>sed</code> edits</li>\n<li>[VSCode] Changed Claude in Chrome, when it's enabled by default, to follow the session's permission mode: auto and bypass mode no longer ask before browser actions</li>\n<li>[VSCode] Changed the plan tab to follow the <code>claudeCode.transcriptWidth</code> setting in the new look, so plans can be wider than before</li>\n<li>[Claude Code on the web] Fixed Claude missing the end of a failed command's output when the command printed more than 30 KB</li>\n</ul>",
-      "content": "<h2>What's changed</h2>\n<ul>\n<li>Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See <a href=\"https://code.claude.com/docs/en/mcp\" rel=\"nofollow\">https://code.claude.com/docs/en/mcp</a>, and share feedback at <a href=\"https://github.com/anthropics/claude-code/issues\">https://github.com/anthropics/claude-code/issues</a></li>\n<li>Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in <code>/plugin</code></li>\n<li>Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call</li>\n<li>Added <code>CLAUDE_CODE_WEB_SEARCH_MODEL</code> to choose the model that runs web searches and summarizes the results</li>\n<li>Fixed Bash commands over 10,000 characters being blocked or asked about because a quoted heredoc, such as a commit message, mentions a command in your <code>deny</code> or <code>ask</code> rules (regression in 2.1.347)</li>\n<li>Fixed messages failing on Amazon Bedrock and Google Cloud's Agent Platform when no Opus model was available and <code>deniedModels</code> blocked Sonnet (regression in 2.1.348)</li>\n<li>Fixed <code>$PWD</code> in double-quoted shell aliases expanding to <code>/</code> with the sandbox on (macOS and Linux). It's now an empty folder; for the current folder, use single quotes (regression in 2.1.348)</li>\n<li>Fixed auto mode and plan mode asking about ordinary shell commands when <code>permissions.blockReadsOutsideWorkingDirectories</code> is on. Auto mode's classifier now decides; <code>Read</code> still refuses outside files</li>\n<li>Fixed a resumed session sometimes running a command or edit again after Claude Code was killed or crashed in the middle of a reply: Claude is now told that it may have run already</li>\n<li>Fixed Claude Code turning written unicode escapes such as <code>\\u00e9</code> into characters in files, edits and commands</li>\n<li>Fixed Claude replacing a long conversation with a summary on your return after you had turned idle compaction off (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/108089\">#108089</a>)</li>\n<li>Fixed Claude overwriting an edit that you had saved in a small file when you @-mentioned other lines of that file, in a resumed session or after a formatter hook ran</li>\n<li>Fixed sessions forked in VS Code or with the Agent SDK's <code>forkSession()</code> losing earlier messages after a very long message</li>\n<li>Fixed lines missing on screen outside fullscreen when a reply was retried after an API error, or arrived while <code>Ctrl+O</code> or a tall panel such as <code>/status</code> was open</li>\n<li>Fixed text typed while the rewind menu is open getting lost or moving the menu's selection: it now closes the menu and goes into the prompt</li>\n<li>Fixed several lines pasted into an answer to Claude's question showing as one line with <code>\ufffd</code> between them</li>\n<li>Fixed the IDE's open file or selected lines disappearing from the prompt when MCP servers reloaded in the background</li>\n<li>Fixed Claude sometimes applying a queued request to a file that you opened in the IDE after sending the request</li>\n<li>Fixed Claude sometimes ignoring a request typed right after a pasted email that ends in a quoted line, in the desktop app and VS Code (regression in 2.1.347)</li>\n<li>Fixed Ctrl+C at an idle prompt stopping background agents for good: Claude can now resume them when you ask, also after <code>claude --resume</code></li>\n<li>Fixed subagents losing a very large starting prompt to auto-compaction, and a <code>/login</code> to another account resetting a 400K auto-compact window to 1M</li>\n<li>Fixed subagents being unable to stop the background agents they started</li>\n<li>Fixed subagents mixing up facts between web pages that they fetched at the same time</li>\n<li>Fixed cloud session restarts leaving background agents stopped if you had written to Claude since they started, and making nested agents and forked skills start over</li>\n<li>Fixed a skill with <code>context: fork</code> sometimes returning \"Skill execution completed\" or \"Command completed\" instead of its last text in <code>-p</code>, SDK, VS Code, desktop app and cloud sessions</li>\n<li>Fixed skills and agents not loading from trusted folders listed in <code>permissions.additionalDirectories</code> in <code>.claude/settings.local.json</code></li>\n<li>Fixed <code>--fork-session</code> copies working on the original session's <code>/goal</code> while the original is still open; the goal now stays with the original, and you can set one in the copy</li>\n<li>Fixed an MCP server losing all its tools when one tool is malformed, on Bedrock, Vertex and Foundry, with API keys, and with servers on the newest MCP protocol</li>\n<li>Fixed MCP sign-in not asking for the scope that the server names, which could give a token that the server then refused</li>\n<li>Fixed a plugin's <code>.mcpb</code> or <code>.dxt</code> MCP server failing to start when its manifest leaves out <code>args</code></li>\n<li>Fixed <code>claude plugin test</code> losing the end of a long report, which could hide the totals or show passing tests as failed (<a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/103055\">#103055</a>, <a class=\"issue-link js-issue-link\" href=\"https://github.com/anthropics/claude-code/issues/109252\">#109252</a>)</li>\n<li>Fixed <code>claude plugin validate</code> not warning about marketplace entries whose <code>hooks</code> is a file path or array, which never load</li>\n<li>Fixed sandboxed Monitor tool commands always asking for permission when <code>sandbox.autoAllowBashIfSandboxed</code> is on. They now follow Bash's permission rules, and can still ask in a few cases</li>\n<li>Fixed <code>-p</code> and SDK sessions losing a tool call when a <code>PreToolUse</code> hook deferred several in one response; the first stays deferred, and Claude is told to retry the others</li>\n<li>Fixed <code>claude -p --resume</code> running a tool call that a hook had deferred but giving Claude an error instead of its result, when the same reply had made other tool calls</li>\n<li>Fixed <code>/web-setup</code> uploading an expiring GitHub CLI token that cloud sessions can't renew. It now opens the web page for connecting GitHub instead</li>\n<li>Fixed a scheduled task's cloud run being shown as failed after you cancelled it</li>\n<li>Fixed Team and Enterprise members with a payment past due, an ended plan or no Claude Code seat being told that their organization had disabled Claude Code</li>\n<li>Fixed <code>/code-review</code> saying nothing about a mistyped flag such as <code>--fixx</code>; it now names the flag and lists the valid ones</li>\n<li>Fixed background sessions and agent view suggesting a restart that doesn't apply an update; they now name the <code>claude respawn</code> command that does</li>\n<li>Fixed OpenTelemetry <code>api_request</code> events missing for stopped and retried replies, billed auto mode checks, background requests and startup checks; <code>request_status</code> marks a reply that ended early</li>\n<li>Fixed <code>cost_usd</code> on an OpenTelemetry <code>api_request</code> event including earlier tries; each try now has its own event, so add up every event for a total</li>\n<li>Fixed OpenTelemetry metrics leaving out background requests and replies cut off at a Claude apps gateway, and <code>llm_request</code> spans leaving out the tokens of retried, failed and stopped replies</li>\n<li>Fixed some Claude Desktop sessions sending telemetry without the <code>OTEL_RESOURCE_ATTRIBUTES</code> from managed settings</li>\n<li>macOS: Fixed a repeated permission dialog about <code>rm</code> on managed Macs that block programs in the home folder (regression in 2.1.347)</li>\n<li>macOS: Fixed a MacBook with its lid closed sending the same long request again at each short wake, which used up usage overnight and then failed the turn</li>\n<li>Linux: Fixed dev servers and other programs stopping with \"No space left on device\" because Claude Code had used up the system's file watches</li>\n<li>Linux: Fixed <code>pgrep -f X</code> loops never ending, and <code>kill $(pgrep -f X)</code> ending Claude Code, in <code>claude -p \"Run X\"</code>, on systems whose <code>pgrep</code> has <code>--ignore-ancestors</code></li>\n<li>Remote Control: Fixed slash commands sent from the web or mobile app while Claude is working being read as plain text instead of running when the turn ends</li>\n<li>Improved auto mode, when connected to Anthropic directly, to also ask you about a command it blocked in a subagent, once the subagent has finished</li>\n<li>Improved cloud, <code>-p</code> and Agent SDK sessions: when a background command reaches its two-hour limit, Claude can now keep waiting for a long job, or resume it</li>\n<li>Improved background commands that are stopped because memory runs low: Claude can now restart one to keep waiting for something or to resume a job</li>\n<li>Windows: Improved how fast Claude Code starts after the computer restarts (x64)</li>\n<li>Changed the sandbox's network prompt: a command to a site you haven't allowed now fails at once; a card asks after the turn. <code>Ctrl+X O</code> allows it this session, <code>Ctrl+X Y</code> always, and Claude retries</li>\n<li>Changed the default limit on subagents running at once in a session from 20 to 64, or 32 with 4 GB of memory or less; set <code>CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS</code> to choose another</li>\n<li>Changed commands with a long <code>sleep</code> to run instead of being blocked, now on every provider; they move to the background at their timeout, or when you send a message</li>\n<li>Changed <code>PostToolUse</code> hooks to get little or no output from a command with <code>sleep</code> that moves to the background; <code>CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1</code> avoids this but turns off all background tasks</li>\n<li>Changed interactive sessions to stop loading uninstalled plugins from a project's <code>enabledPlugins</code> when its <code>extraKnownMarketplaces</code> are set up. Install them, or run <code>/reload-plugins</code></li>\n<li>Changed startup to stop downloading a plugin from your own <code>enabledPlugins</code> when only the project declares its marketplace or the project sets custom environment variables; run <code>claude plugin install</code></li>\n<li>Changed sandboxed sessions on macOS and Linux to run shell startup files in an empty folder: project-only aliases and functions don't load, nor variables in Claude Desktop (set <code>env</code> in settings)</li>\n<li>Changed sandboxed sessions to ask before a Bash command that sets a variable runs outside the sandbox, or refuse it in <code>claude -p</code>, if your shell reads a startup file like <code>.zshenv</code> for every command</li>\n<li>Changed sandbox paths that end in a space on macOS, Linux and WSL: <code>allowRead</code> and <code>allowWrite</code> open only that exact name, so remove stray spaces from them</li>\n<li>Changed prompt suggestions in cloud sessions, the desktop app and VS Code to appear less often after 8 turns in a row started by background tasks, saving usage until you're back</li>\n<li>Changed <code>/design-sync</code> to publish only to Design System artifacts, now that standalone Claude Design has closed</li>\n<li>Changed Claude's <code>git status</code>, <code>diff</code> and <code>log</code> to ask first, except in auto mode, where you trust only a folder inside the repository; trust its top folder, or use <code>--add-dir ~</code> if it's your home</li>\n<li>Windows: Changed auto mode to assume you have uncommitted work when <code>git</code> comes from Cygwin or MSYS2. To let it check, put Git for Windows first on <code>PATH</code></li>\n<li>Removed <code>/design-login</code>, <code>/design consent</code> and <code>/design revoke</code>, now that standalone Claude Design has closed</li>\n<li>Self-hosted runner: Changed (breaking) sessions without workspace trust to ignore a repository's agent named like a built-in one, such as <code>Explore</code>, along with its tool and turn limits; rename it</li>\n<li>Self-hosted runner: Changed <code>--release-idle-session-min</code> to also release a session that waits at a nested subagent's permission prompt; save uncommitted changes in a <code>post-session</code> hook</li>\n<li>[VSCode] Added a <code>full</code> option to the <code>claudeCode.transcriptWidth</code> setting, which lets the chat fill the panel in the new look</li>\n<li>[VSCode] Added a one-time notice when <code>~/.claude/CLAUDE.md</code> no longer loads because <code>CLAUDE_CONFIG_DIR</code> is set</li>\n<li>[VSCode] Fixed text pasted after a click in the chat being lost behind a permission prompt, where pressing Enter then approved the request</li>\n<li>[VSCode] Fixed a side bar chat without Remote Control coming back blank, and its task stopping, when the window reloaded or extensions restarted over 10 minutes into a task that Claude was working on</li>\n<li>[VSCode] Fixed a session not being reopened, and losing its draft, after its tab or side bar was hidden while it loaded</li>\n<li>[VSCode] Fixed a subagent's work being lost when you answer No to its permission request</li>\n<li>[VSCode] Fixed the sign-in page coming back at every message after an Anthropic Console sign-in with several chats open in the side bar</li>\n<li>[VSCode] Fixed the sign-in screen sometimes opening no browser after your sign-in was revoked, when your company requires a specific organization</li>\n<li>[VSCode] Fixed claude.ai connectors missing from the session you sign in from</li>\n<li>[VSCode] Fixed the MCP servers dialog giving no reason when a server didn't load because of a mistake in its config, such as a missing <code>type</code> or invalid JSON in <code>.mcp.json</code></li>\n<li>[VSCode] Fixed the first skill or command added to a project or home folder missing from the slash menu of new side bar sessions</li>\n<li>[VSCode] Fixed the @-mention list hiding nested folders such as <code>src/lib</code> when only the top-level <code>lib</code> is excluded, and ignoring a folder's own <code>files.exclude</code> in multi-root workspaces</li>\n<li>[VSCode] Fixed extra tabs and duplicate copies when you click a cloud session again while it loads or after it failed to open</li>\n<li>[VSCode] Fixed the Plugins dialog offering no Install button for a plugin that is installed only for another project</li>\n<li>[VSCode] Improved Autosave to also save a file before Claude reads it with simple shell commands such as <code>cat</code> or <code>head</code>, and before some <code>sed</code> edits</li>\n<li>[VSCode] Changed Claude in Chrome, when it's enabled by default, to follow the session's permission mode: auto and bypass mode no longer ask before browser actions</li>\n<li>[VSCode] Changed the plan tab to follow the <code>claudeCode.transcriptWidth</code> setting in the new look, so plans can be wider than before</li>\n<li>[Claude Code on the web] Fixed Claude missing the end of a failed command's output when the command printed more than 30 KB</li>\n</ul>",
-      "source_name": "Claude Code Releases",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "anthropic",
-        "claude code",
-        "tooling",
-        "changelog"
-      ],
-      "author": "claude-code-publisher[bot]",
-      "published_at": "2026-12-16T18:15:07Z",
-      "fetched_at": "2026-12-17T00:06:12.907637Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "57ab42937c4c3c41",
       "url": "https://arxiv.org/abs/2603.21697",
       "title": "Structured Narratives Undermine Safety Alignment in Multimodal Large Language Models",
@@ -50797,136 +50675,6 @@
       "author": "Yuhang Wang, Yanxu Zhu, Jiaming Zhang, Dongyuan Lu, Jitao Sang",
       "published_at": "2026-12-18T05:00:00Z",
       "fetched_at": "2026-12-18T12:47:51.755944Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "72803fcbe3840937",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
-      "summary": "<img alt=\"A decorative image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"AI-Agent-Skills\" width=\"768\" />Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
-      "content": "<img alt=\"A decorative image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"AI-Agent-Skills\" width=\"768\" />Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...<img alt=\"A decorative image.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/08/AI-Agent-Skills-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"AI-Agent-Skills\" width=\"768\" /><p>Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to know who published it, whether the files match what the publisher signed, and whether developers are installing the exact version that was approved. To help teams verify what they install, NVIDIA publishes signed\u2026</p>\n<p><a href=\"https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/\" rel=\"nofollow\" target=\"_self\">Source</a></p>",
-      "source_name": "NVIDIA Developer",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "nvidia",
-        "engineering"
-      ],
-      "author": "Shokoufeh Monejzi Kouchak",
-      "published_at": "2026-12-16T17:00:00Z",
-      "fetched_at": "2026-12-16T17:15:35.284137Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "4db74329501f76d8",
-      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-      "title": "Streaming Market Data at Scale with NVIDIA Holoscan Finance",
-      "summary": "<img alt=\"Person at a workstation with four monitors showing financial charts, maps, and dashboards.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/holoscan-finance-market-data-cover-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"holoscan-finance-market-data-cover\" width=\"768\" />Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...",
-      "content": "<img alt=\"Person at a workstation with four monitors showing financial charts, maps, and dashboards.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/holoscan-finance-market-data-cover-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"holoscan-finance-market-data-cover\" width=\"768\" />Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window...<img alt=\"Person at a workstation with four monitors showing financial charts, maps, and dashboards.\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/holoscan-finance-market-data-cover-768x432.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"holoscan-finance-market-data-cover\" width=\"768\" /><p>Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window can keep a dashboard from showing the latest data. A missing packet or stale quote can leave the next return without a valid starting or ending midpoint. You need a way to keep ingestion moving, define which observations enter the\u2026</p>\n<p><a href=\"https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/\" rel=\"nofollow\" target=\"_self\">Source</a></p>",
-      "source_name": "NVIDIA Developer",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "nvidia",
-        "engineering"
-      ],
-      "author": "Bruce Hashemian",
-      "published_at": "2026-12-16T17:00:00Z",
-      "fetched_at": "2026-12-16T17:15:35.284118Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "27f57409d37e1e76",
-      "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-      "title": "How we built raven-1 to evaluate million-token agent trajectories",
-      "summary": "<div></div><p>Today, we <a href=\"https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories\">introduced</a> <code>raven-1</code>, a model specifically designed to evaluate <a href=\"https://www.langchain.com/blog/langsmith-trajectories-tracing\">agent trajectories</a>. It delivers frontier performance for analyzing agent trajectories at a fraction of the cost of existing LLMs and decision models. We call this class of models <strong>Trajectory Models</strong> because they are tuned for the unique requirements of agent trajectory analysis.</p><p>Agent trajectories contain enormous amounts of information, making them difficult to analyze accurately and cost-effectively at production scale. Trajectory models manage this information systematically, making it possible to monitor every trace in production.</p><p><code>raven-1</code> pushes the Pareto frontier for evaluating agent trajectories. In our internal benchmark, it delivers 90% of Opus 5.5\u2019s accuracy at 450x lower cost and beats the latest decision models on accuracy at roughly equal price. Its advantages become more pronounced on larger trajectories.</p><p>In this post, we dive into the technical decisions behind <code>raven-1</code>: its architecture, training methodology, inference optimizations, and benchmark results. Three technical advancements made it possible:</p><ol start=\"1\"><li>We built a novel two-model process for analyzing trajectories, which allows us to handle trajectories of up to 5 million tokens.</li><li>We distilled a larger open reasoning model into a mixture-of-experts model specifically tuned for making decisions about trajectories.</li><li>We optimized both models to run on a single GPU to achieve a low serving cost.</li></ol><h2>Motivation</h2><p>An <a href=\"https://www.langchain.com/blog/langsmith-trajectories-tracing\">agent trajectory</a> is a chronological, conversational view of an agent session. These agent sessions contain tons of valuable information: how users interacted with the agent, what the agent did, what the agent tried and failed to do, and much more. Insights gleaned from these agent sessions can be used to improve the agent, govern the agent, understand the agent, or understand the users of the agent. As agents reach production, having a reliable way to extract signals from these agent trajectories is incredibly valuable.</p><p>Extracting meaningful signals from agent trajectory data at production scale remains challenging. These agent trajectories are unstructured data themselves, and so analyzing them properly requires the use of intelligence: LLM-as-a-Judge or decision-model-as-a-judge. Existing models, however, struggle to do this analysis reliably and cost effectively:</p><ul><li><strong>Length.</strong> Modern agent trajectories routinely span hundreds of thousands or even millions of tokens. Truncation and summarization to fit context windows may discard information critical to an evaluation.</li><li><strong>Interpretability.</strong> An evaluation result alone is insufficient for debugging. Developers need to identify the specific messages and tool calls that support an evaluation, particularly when trajectories contain thousands of steps.</li><li><strong>Volume.</strong> The cost of running frontier models over every production trajectory makes comprehensive evaluation impractical. Teams resort to sampling, which risks missing important signals for improving agent behavior.</li></ul><p>Our goal in training <code>raven-1</code> was to build a new type of model that overcame these challenges and made it easy and cheap to derive useful insights from agent trajectories.</p><h2>Model architecture</h2><p>When designing <code>raven-1</code>, one key insight we had is that while agent trajectories contain an enormous amount of information, only a small fraction of each trajectory is typically relevant to any given question. Leveraging this, we can decouple \u201cidentifying relevant information\u201d from \u201creasoning over it\u201d.</p><p>Our overall model architecture splits the system into two components:</p><ol start=\"1\"><li>A first pass, the <em>projection step</em>, that selects parts of the trajectory to consider</li><li>A second pass, the <em>decision step</em>, that runs over the selected parts to answer the questions and identify evidence</li></ol><p>We evaluated multiple techniques for both processes before ultimately landing on:</p><ol start=\"1\"><li>A <strong>projection model</strong> that reads the entire trajectory cheaply alongside the evaluation questions and selects the information relevant to answering them.</li><li>A <strong>decision model</strong> that operates over this compressed representation, answering all evaluation questions at once and identifying supporting evidence.</li></ol><p>By using a much smaller model to process the full trajectory and reserving more expensive work for a smaller subset of tokens, <code>raven-1</code> significantly reduces the cost of trajectory analysis while maintaining high accuracy in evaluation.</p><h3>Projection Step</h3><p>The goal of the projection step is to select the pieces of the trajectory that are relevant for answering questions. We then assemble these pieces into a \u201cprojection\u201d that we pass into the second decision step.</p><p>We considered two alternatives before landing on the projection model.</p><h4>Alternative #1: Smart deterministic preprocessing</h4><p>There are a few simple heuristics you can use to smartly reduce the size of an agent trajectory. The most advanced version of this we considered is an algorithm that does the following:</p><ul><li>Determine the space we have for trajectory tokens, based on the model\u2019s context window, system prompt, and questions.</li><li>Keep short excerpts from the beginning and end of user messages, final assistant replies, tool calls, and tool results</li><li>Iteratively expand those messages to fill the context window</li></ul><h4>Alternative #2: Program writing</h4><p>Given an evaluation question, we fine-tuned a 0.8B Qwen model to write a small JSON extraction program in a custom language to identify relevant parts of the trajectory given the input questions.</p><p>This approach outperformed smart deterministic preprocessing but suffered from the same fundamental limitation: the model had to decide which parts of the trajectory were relevant without being able to inspect the trajectory itself.</p><h4>Projection model</h4><p>The approach we ended up using is a 70M-parameter model that reads the whole trajectory in 128-token chunks. It scores each chunk against the evaluation questions. We then compile a \u201cprojection\u201d of the trajectory using a similar algorithm as the smart deterministic preprocessing:</p><ul><li>Determine the space we have for trajectory tokens, based on the model\u2019s context window, system prompt, and questions</li><li>Select the highest ranked chunks for each question, kept in their original order</li><li>Repeat until those chunks expand to fill the model\u2019s context window</li></ul><p>In the trajectory below, the projection model builds a projection that supports two questions: \u201cWas the user frustrated?\u201d and \u201cDid the agent rerun the tests after the fix?\u201d The projection keeps the user\u2019s messages for the first question and the sequence of tool calls and test results for the second. It drops most file contents and edit arguments, cutting the trajectory from <strong>23,300 tokens to 1,400</strong>.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Projection model trimming a coding agent trajectory into a compact projection\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221d9ce6a2596ca890c604_6b221cd1f43a1adf411aba2e_raven-1-projection-model.png\" /></div></figure><h3>Decision model</h3><p>We fine-tuned a decision model to read the result of the projection model and answer each question in a request. It also identifies passages that support those answers, as a form of \u201cevidence\u201d.</p><p>This decision model is based on <a href=\"https://huggingface.co/Qwen/Qwen3.6-35B-A3B\">Qwen3.6-35B-A3B</a>, a mixture-of-experts model. We removed eight of its 40 layers, trading some model quality for less compute per token.</p><p>Even after the projection step, the reduced trajectory still accounts for most of the input tokens (as opposed to the questions). We exploit this asymmetry in two ways:</p><ul><li><strong>Spend less compute on the trajectory.</strong> We activate four routed experts per token when processing the trajectory and eight when processing questions in a request.</li><li><strong>Process the trajectory once.</strong> We reuse the KV cache of the shared trajectory across all questions in a request, amortizing the cost of reading it.</li></ul><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Decision model architecture reusing the trajectory KV cache across questions\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221d9ce6a2596ca890c601_6b221cd1042c45deb4a5a798_raven-1-decision-model.png\" /></div></figure><p>We did this to optimize serving costs, which we cover in more detail later in the post.</p><h4>Training data</h4><p>Our training corpus for the decision model consisted of 385,200 question/answer pairs:</p><ul><li>83% about coding and non-coding agent trajectories from NVIDIA\u2019s public Open-SWE-Traces and Nemotron-SFT-Agentic-v4 datasets</li><li>13% synthetic questions about real and synthetic documents</li><li>4% from public classification datasets</li></ul><p>Even though this decision model is optimized for trajectory analysis, we included non-trajectory data in the training corpus. Trajectories can be across domains, and we wanted to sample diverse data to train on.</p><h4>Evidence</h4><p>When <code>raven-1</code> answers a question, it can also return evidence: excerpts that support the answer. Each excerpt points to content inside the original structured chat history, even though the decision model reads a compressed view.</p><pre class=\"w-code-block\" contenteditable=\"false\" style=\"display: block; background: #2b2b2b; color: #f8f8f2; padding: 0.5em;\"><code class=\"language-typescript\" style=\"white-space: pre-wrap;\">type Evidence = {\n  text: string;                 // the cited excerpt\n  sources: {\n    path: (string | number)[];  // JSONPath relative to state\n    start?: number;             // optional offsets into a text field\n    end?: number;               // (Unicode code points)\n  }[];\n};</code></pre><p>These evidence pieces are very useful for interpretability. In the example below, LangSmith uses these paths to highlight the cited content in the original trajectory.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"LangSmith trajectory view highlighting the issue_refund call cited by raven-1\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182aca3_6b2216981d23645a532614b5_raven-1-evidence-spans.png\" /></div><figcaption>For the question <code>refunded_wrong_customer</code>, raven-1 cites the <code>issue_refund</code> call. LangSmith highlights each cited argument in the original trajectory.</figcaption></figure><h2>Results</h2><h3>Overall score and cost</h3><p>Our evaluation sets consist of trajectories from six internal agents. There were a total of 23,767 different question/answer pairs. The median number of tokens of a trajectory in the evaluation dataset was 72k, with a 5th percentile of 16k and a 95th percentile of 1.6 million.</p><p>For each trajectory, we asked questions based on patterns we\u2019d seen in our online evals, such as \u201cIs the user frustrated?\u201d and \u201cDid the agent call a tool that failed?\u201d</p><p><code>raven-1</code> scored 77.3 at a modeled cost of <strong>$1.14 per 1,000 trajectories</strong>. Each question's score is macro-averaged over its answer options (balanced accuracy for yes/no, macro-F1 for multiple choice), then averaged across the 27 questions.</p><p>When benchmarking other models, we used the \u201csmart deterministic preprocessing\u201d projection step described earlier in this blog. This allowed them to operate on trajectories that exceeded their context window. We think this provides a realistic benchmark of how teams would handle these long trajectories in practice.</p><p>We also benchmarked \u201cagent-as-a-judge\u201d techniques. This technique gives the agent an efficient set of tools to explore and read parts of the trajectory.</p><p>Standard Jev 1.14 scored 4.9 points lower at nearly the same cost; its long-context variant scored higher than raven-1 at a higher cost. Opus 5.5 had the highest score we measured, 85.3 at <strong>$497 per 1,000 trajectories</strong>. None of the configurations we tested offered a higher score at the same or lower cost than <code>raven-1</code>.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Accuracy versus cost chart for trajectory evaluation models, with raven-1 on the Pareto frontier\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182aca9_6b221698f43a1adf41181de9_raven-1-pareto.png\" /></div></figure><p><code>raven-1</code>\u2019s modeled costs use the launch pricing of $0.00075 per request and $0.0025 per million input tokens with 20 percent of tokens above 200k billed. The other costs were computed using provider list prices and reported input tokens.</p><h3>Performance on long trajectories</h3><p>Aggregate scores obscure an important distinction: some trajectories fit comfortably within a model's context window and others go beyond the context window. We split trajectories by length into small (under 100K tokens), medium (100K\u20131M), and large (over 1M), and recomputed the macro-averaged score for each question within each slice. This gave us scores for small, medium, and large trajectories.</p><p><code>raven-1</code>'s cost-performance advantage becomes more pronounced as trajectories grow longer. While Liquid d1.3-ultra scored 1.0 point higher overall, <code>raven-1</code> achieved both higher scores and lower costs on trajectories exceeding one million tokens. Only long-context Jev 1.14 and Opus 5.5 scored higher in this length range, at substantially higher costs.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Score versus cost for small, medium and large trajectories\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221d9ce6a2596ca890c60a_6b221cd17df07273eca2ffea_raven-1-score-vs-cost-by-length.png\" /></div></figure><p>The cost of fixed-window baselines plateaus once trajectories exceed their context window. In contrast, <code>raven-1</code> continues to analyze the full trajectory, so its cost grows with trajectory length. However, because the projection model filters the trajectory before passing it to the more expensive decision model, raven-1 can keep this additional cost low.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Evaluation cost versus trajectory length for raven-1 and baselines\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221d9ce6a2596ca890c607_6b221cd1f43a1adf411aba0b_raven-1-cost-by-trajectory-length.png\" /></div></figure><h3>Evidence results</h3><p>We also measured how well our evidence feature worked. On our internal benchmark, <strong>74.8% of the evidence spans raven-1 returned matched the reference evidence</strong>.</p><h2>Serving <code>raven-1</code></h2><p>Much of <code>raven-1</code>'s value comes from making trajectory analysis economically viable at scale. As agents become more widely adopted, the volume of trace data they generate will only grow, making cheap analysis increasingly important. With this in mind, we invested heavily in optimizing <code>raven-1</code>'s inference and serving infrastructure.</p><p>A single trajectory can contain millions of tokens. For <code>raven-1</code>, we keep the model that reads the full trajectory small and reserve more computation for the decision model that reads the selected chunks. To size these models, we work backward from a serving cost target.</p><p>Suppose a GPU costs $4/hour, sustains 400 TFLOP/s (400 trillion floating-point operations per second), and we target a GPU compute cost of $0.04 per million input tokens.</p><p>To meet this target, we need to average roughly 28,000 tokens per second over billed GPU time. If the GPU is busy only half that time, it needs to process 56,000 tokens per second while working. Both model throughput and incoming traffic matter.</p><p>We can translate this throughput requirement into a compute budget. Each active weight contributes approximately two FLOPs per token: one multiplication and one addition. A model with <em>P</em> active parameters therefore needs roughly 2<em>P</em> FLOPs per token, before accounting for attention. Dividing the available compute by the required throughput gives us:</p><div><table><thead><tr><th>GPU busy time</th><th>Compute budget per token</th><th>Per 10,000-token input</th><th>Active parameter ceiling</th></tr></thead><tbody><tr><td>100%</td><td>14.4 billion FLOPs</td><td>~144 TFLOP</td><td>7.2B</td></tr><tr><td>50%</td><td>7.2 billion FLOPs</td><td>~72 TFLOP</td><td>3.6B</td></tr><tr><td>25%</td><td>3.6 billion FLOPs</td><td>~36 TFLOP</td><td>1.8B</td></tr></tbody></table></div><p>To see which backbones fit, we made a back-of-the-envelope estimate of the compute each candidate needs to prefill a 10,000-token input. We counted active parameters and added attention; we didn\u2019t measure throughput. If you\u2019re choosing a backbone for your own model, this kind of estimate is a quick first filter.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Estimated prefill TFLOP for a 10,000-token input across candidate backbones\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221d9ce6a2596ca890c60d_6b221cd12d46f40257d8a5f0_raven-1-backbone-tflop.png\" /></div></figure><p>At 50% GPU busy time, the budget is about 72 TFLOP per input. The dense 27B model needs about seven times that. Qwen3.6-35B-A3B, a mixture-of-experts (MoE) model, fits comfortably: despite storing 35 billion parameters, it activates only about 3 billion per token, and removing 8 layers brings it to about 46 TFLOP.</p><p>Numerical precision also changes the economics. A B200 running FP4 may be cheaper per token than an H100 running FP8, despite a higher hourly rate, provided quality and latency remain acceptable.</p><p>For <code>raven-1</code>, the question is where additional compute improves evaluation quality. Projection costs scale with the full trajectory. The decision model processes the much smaller projection and shares that computation across questions, which gives us room to use a more capable decision backbone.</p><p>These compute estimates guide model selection; we still benchmark at representative sequence lengths, batch sizes, and numerical precisions. We scale workers on demand with <a href=\"https://modal.com/\">Modal</a> and use CPU and GPU memory snapshots to reduce startup overhead. Ultimately, we optimize for <strong>cost per completed evaluation</strong>, including preprocessing, startup, and idle time.</p><h2>Future Work</h2><p>We\u2019re actively working to refine <code>raven-1</code> on large agent trajectories and push performance on both the accuracy and price axes.</p><p>If this work excites you, please reach out! We are hiring!</p><p><em>Special thanks to our colleagues on the LangChain evals team and gateway team: Winston Huynh, Brian Kim, Sineha Manivannan, Brendan Whiting, and Zach Pearson, for helping us integrate </em><em><code>raven-1</code></em><em> and bring it to production. We're also grateful to the Robin team, whose tooling let us build at a remarkable speed.</em></p>",
-      "content": "",
-      "source_name": "Langchain Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open source",
-        "langchain"
-      ],
-      "author": "Nick Hollon, Eugene Yurtsev",
-      "published_at": "2026-12-16T16:50:00Z",
-      "fetched_at": "2026-12-16T17:15:43.262371Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fdeaa102d18ad729",
-      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-      "title": "raven-1: a model for evaluating agent trajectories",
-      "summary": "<ul><li><strong>Built for agent trajectories.</strong> <code>raven-1</code> is a <strong>Trajectory Model</strong> that helps you understand how agents behave across entire threads.</li><li><strong><code>raven-1</code> pushes the Pareto frontier for evaluating agent trajectories.</strong> It beats the latest decision models on accuracy at roughly equal price, and delivers 90% of Opus 5.5\u2019s accuracy at 450x lower cost. It costs $0.00075 per request plus $0.0025 per million input tokens, with tokens beyond 200K billed at 20% of the standard rate.</li><li><strong>Interpretable evaluations.</strong> <code>raven-1</code> returns evidence spans that allow you to jump directly to the messages and tool calls that support an evaluation result.</li><li><strong>Evaluate every trajectory.</strong> <code>raven-1</code> makes continuous evaluation feasible across your entire production agent traffic.</li></ul><div></div><p>Today we released <code>raven-1</code>, a new type of model specifically designed to evaluate agent trajectories. <code>raven-1</code> pushes the Pareto frontier on accuracy and cost, so it\u2019s cheap enough to be used on every agent run. It can analyze trajectories spanning millions of tokens, answer multiple evaluation questions at once, and point to the exact evidence behind its answer. We call it a <strong>Trajectory Model.</strong></p><div><video controls=\"\" poster=\"https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6b2219db174375f37d8a9140_raven-1-video-poster.jpg\" preload=\"metadata\" src=\"https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6b2216988a83254f9d13003a_raven-1-launch.mp4\" style=\"width: 100%; display: block;\"></video></div><h2>Why we built <code>raven-1</code></h2><p>One of the hardest parts of building agents is understanding their behavior in production across millions, sometimes billions, of runs. Trajectories are the source of truth for what your agent did, but long-running agents produce trajectories that often exceed hundreds of thousands of tokens.</p><p>At that size, evaluating every trajectory with a frontier LLM costs too much and takes too long, so most teams only check a small sample, and the rest of their production traffic goes unexamined. While decision models lower cost, general-purpose decision models read a trajectory as flat text. So when a long trajectory gets truncated to fit the context window, relevant parts of the trajectory can get dropped and missed.</p><p>Using <code>raven-1</code>, you can continuously answer questions about agent behavior like \u201cWas the user frustrated?\u201d, \u201cDid the agent get stuck in a loop?\u201d, or \u201cDid the agent successfully recover from a tool failure?\u201d across all production agent traffic. <code>raven-1</code> is available free at launch in <strong>LangSmith Online Evaluators</strong> and <strong>OpenRouter</strong> using the System One API.</p><h2>What trajectories tell you</h2><p>Agents are non-deterministic, so building them well requires understanding how people use them and what the agents actually do. Trajectories have become the standard record of agent work.</p><h3>What is a trajectory?</h3><p>An <a href=\"https://www.langchain.com/blog/langsmith-trajectories-tracing\">agent trajectory</a> is a chronological, conversational view of an agent session. It aggregates messages from humans, AI, and tools across the main agent and any subagents, then shows them in the order they first appeared. A trajectory shows you:</p><ul><li><strong>What problems agents face</strong>, so you know which capabilities to invest in.</li><li><strong>Which tools they call</strong>, so you can govern their actions.</li><li><strong>Where they fail</strong>, so you can improve them.</li></ul><p>In LangSmith, they are a core primitive and derived from agent traces.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Diagram of the relationship between an agent trace, a thread and a trajectory\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182aca0_6b22167a0135a4bdf6161e3d_raven-1-trace-thread-trajectory.png\" /></div><figcaption>Relationship between agent trace, thread and trajectory.</figcaption></figure><p>As trajectories have grown in importance, several formats have emerged to represent them. The simplest is a flat list of OpenAI-style chat messages. <a href=\"https://www.harborframework.com/docs/agents/trajectory-format\">ATIF</a>, which grew out of the <a href=\"https://github.com/harbor-framework/harbor/blob/main/rfcs/0001-trajectory-format.md\">Harbor</a> project, adds structure for tool calls, observations, metrics, and subagents. <a href=\"https://docs.langchain.com/langsmith/online-evaluations-trajectory-model#langsmith-trajectory-format\">LangSmith trajectories</a> turn agent traces into an ordered, deduplicated history of messages, tool calls, and results. Conversation keys keep subagent histories and context segments distinct within a thread, with links to the original runs to let you inspect what happened at each step.</p><h3>Current challenges with online evaluation</h3><p>Reading trajectories by hand doesn't scale. One common way to automate this is with <a href=\"https://docs.langchain.com/langsmith/evaluation-concepts#online-evaluations\">online evaluation</a>, which uses an evaluator model to read each trajectory and flag problems, such as \u201cuser frustration.\u201d However, this approach runs into three main problems.</p><p>The first problem is length. With today's <a href=\"https://www.langchain.com/blog/building-long-running-agents-with-scaledown-and-deep-agents\">long-running agents</a>, agent trajectories include large sequences of messages and tool calls that routinely blow past hundreds of thousands of tokens. Even models with large context windows struggle to read a multi-million-token trajectory in one pass. When a large trajectory can't be read in one pass, you must truncate or summarize it, which can lose the parts that matter.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Chart of tokens per trajectory for 700 sampled threads from seven internal agents\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182acb6_6b221698042c45deb4a3de02_raven-1-tokens-per-trajectory.png\" /></div><figcaption>Tokens per trajectory for 100 sampled threads from seven of our internal company agents. 22 of the 700 pass 1M tokens, nearly all from our coding, content and GTM agents, and the longest in the sample reaches 6.6M.</figcaption></figure><p>Long trajectories cause the second problem as well: interpretability. If an evaluator flags user frustration in a million-token trajectory, you still have to dig through thousands of messages to understand where the user got frustrated and what the agent did leading up to it.</p><p>The third problem is volume. At production scale, some agents can produce tens of thousands of traces per second. Running an evaluator model over every trajectory can be prohibitively slow and expensive, so most teams only evaluate a small sample. This can leave many agent failures hidden. Sampling also means you find individual errors, but miss the bigger patterns across all your runs.</p><h2>How <code>raven-1</code> evaluates trajectories at scale</h2><h3>Frontier accuracy at a fraction of the cost</h3><p><code>raven-1</code> pushes the Pareto frontier for evaluating agent trajectories. In our internal benchmark it delivers 90% of Opus 5.5\u2019s accuracy at 450x lower cost and beats the latest decision models on accuracy or cost. Its accuracy and cost advantages become more pronounced on larger trajectories. The benchmark collects trajectories from a suite of different agents. Its questions are based on what we\u2019ve found useful in our own online evals, such as: <em>What kind of action did the agent take first?</em>, <em>Did the agent look up something externally?</em> and <em>Is the user frustrated?</em></p><p><code>raven-1</code> costs $0.00075 per request plus $0.0025 per million input tokens, with tokens beyond 200K billed at 20% of the standard rate.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"Accuracy versus cost chart for trajectory evaluation models, with raven-1 on the Pareto frontier\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182aca9_6b221698f43a1adf41181de9_raven-1-pareto.png\" /></div><figcaption>Up and to the left is better. raven-1 scores 77.3 at $1.14 per 1,000 trajectories, roughly 450x cheaper than Claude Opus 5.5.</figcaption></figure><h3>See the evidence behind an answer</h3><p>Identifying errors in trajectories is just the first step in agent evaluation. <code>raven-1</code> also addresses the interpretability problem with \u201cevidence spans.\u201d Behind its responses, <code>raven-1</code> points to the exact text offsets within the trajectory\u2019s messages and tool calls that support its answer. This allows developers to immediately inspect the evidence behind an evaluation result without having to sift through thousands of steps in a trajectory.</p><figure class=\"w-richtext-figure-type-image w-richtext-align-center\"><div><img alt=\"LangSmith trajectory view with Show evidence highlighting the message and tool call behind a raven-1 result\" src=\"https://cdn.prod.website-files.com/65c81e88c254bb0f97633a71/6b221721d56662c49182aca3_6b2216981d23645a532614b5_raven-1-evidence-spans.png\" /></div><figcaption>LangSmith trajectory view with \u201cShow evidence\u201d jumping directly to the highlighted message and tool call behind a <code>raven-1</code> evaluation result.</figcaption></figure><p>You can read more about the performance and capabilities of <code>raven-1</code> in our <a href=\"https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories\">technical report</a>.</p><h3>Evaluate every trajectory</h3><p>When you combine trajectory-level accuracy, evidence spans, and this cost profile, you no longer have to choose between evaluating a sample and evaluating everything. Because <code>raven-1</code> answers multiple questions in one pass, <em>you can evaluate every trajectory</em> across <em>multiple dimensions</em> at once.</p><p>At this scale, your evaluation results become a searchable index of your agent data. You can filter your full production history for semantic issues without running a model over millions of trajectories at query time. We believe all online evals will move to trajectory models.</p><h2>Try it today</h2><p><code>raven-1</code> is built into <a href=\"https://smith.langchain.com/\">LangSmith Online Evaluators</a> and is <strong>free until December 31, 2026</strong>. You attach an evaluator to a project, pick <code>raven-1</code>, and write your questions directly with no judge prompt to maintain.</p><p>It supports a variety of trajectory input formats: LangSmith messages, OpenAI Chat Completions, OpenAI Responses, Anthropic Messages, and ATIF.</p><p>You can also call <code>raven-1</code> on OpenRouter as <code>langchain/raven-1</code>, with or without LangSmith, through the System One API.</p><p><code>raven-1</code> was trained without any customer traces, is zero data retention (ZDR) compliant, and is deployed exclusively in the US. Check out the documentation <a href=\"https://docs.langchain.com/langsmith/online-evaluations-trajectory-model\">here</a>.</p>",
-      "content": "",
-      "source_name": "Langchain Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "open source",
-        "langchain"
-      ],
-      "author": "Ankush Gola, Eugene Yurtsev, Nick Hollon",
-      "published_at": "2026-12-16T16:49:00Z",
-      "fetched_at": "2026-12-16T17:15:43.262389Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ec20092f3711ddfa",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "summary": "",
-      "content": "",
-      "source_name": "Google DeepMind",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "deepmind",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-16T16:00:35Z",
-      "fetched_at": "2026-12-16T17:15:31.101775Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "0afcac3005121d92",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson",
-      "summary": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"image3\" width=\"768\" />Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
-      "content": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"image3\" width=\"768\" />Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"432\" src=\"https://developer-blogs.nvidia.com/wp-content/uploads/2026/12/image3-2-768x432.png\" style=\"display: block; margin-bottom: 5px; clear: both;\" title=\"image3\" width=\"768\" /><p>Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and explains what happened. Open models provide the perception, reasoning, and action capabilities behind these applications. And NVIDIA Jetson brings together accelerated computing, AI software, and interfaces for cameras and robots to help you\u2026</p>\n<p><a href=\"https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/\" rel=\"nofollow\" target=\"_self\">Source</a></p>",
-      "source_name": "NVIDIA Developer",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "nvidia",
-        "engineering"
-      ],
-      "author": "Aditya Sahu",
-      "published_at": "2026-12-16T16:00:00Z",
-      "fetched_at": "2026-12-16T17:15:35.284145Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63196,229 +62944,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "fd721e1256de0e1b",
-      "url": "https://x.com/steipete/status/2133270539699617854",
-      "title": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex m...",
-      "summary": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models. That really improved the model\u2019s\u2026",
-      "content": "RT @yanndubs: One of our main goals for 6.3 Astra was to combine the best of our ChatGPT and Codex models. That really improved the model\u2019s\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-16T18:38:25Z",
-      "fetched_at": "2026-12-16T18:41:58.797839Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "f82112cc681561b8",
-      "url": "https://x.com/steipete/status/2133270196932714871",
-      "title": "RT @LundukeJournal: The GIMP project has banned all AI contributions.\n\n\u201cWARNING: no genAI-generated ...",
-      "summary": "RT @LundukeJournal: The GIMP project has banned all AI contributions.\n\n\u201cWARNING: no genAI-generated contents is allowed in any repository m\u2026",
-      "content": "RT @LundukeJournal: The GIMP project has banned all AI contributions.\n\n\u201cWARNING: no genAI-generated contents is allowed in any repository m\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-16T18:37:03Z",
-      "fetched_at": "2026-12-16T18:41:58.797919Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d181ef63d64c3aa0",
-      "url": "https://x.com/steipete/status/2133270106801316242",
-      "title": "RT @morganlinton: This is pretty wild. Skydive is so crazy fast, it actually fooled Diogo, and he th...",
-      "summary": "RT @morganlinton: This is pretty wild. Skydive is so crazy fast, it actually fooled Diogo, and he thought the video was sped up, so he wrot\u2026",
-      "content": "RT @morganlinton: This is pretty wild. Skydive is so crazy fast, it actually fooled Diogo, and he thought the video was sped up, so he wrot\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-16T18:36:42Z",
-      "fetched_at": "2026-12-16T18:41:58.797963Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "988aa9423b60e2d0",
-      "url": "https://x.com/dani_avila7/status/2133266786569121884",
-      "title": "I replaced CapCut, Edits, OpusClip, and every other video editing app... with a Claude Project\n\nI do...",
-      "summary": "I replaced CapCut, Edits, OpusClip, and every other video editing app... with a Claude Project\n\nI downloaded skills from https://t.co/eQDBth4fJI and models from Hugging Face\n\nI think we\u2019re going to see this happen a lot more often\n\nJust create a GitHub repo, build the core, skip https://t.co/uHGQBLxbSo",
-      "content": "I replaced CapCut, Edits, OpusClip, and every other video editing app... with a Claude Project\n\nI downloaded skills from https://t.co/eQDBth4fJI and models from Hugging Face\n\nI think we\u2019re going to see this happen a lot more often\n\nJust create a GitHub repo, build the core, skip https://t.co/uHGQBLxbSo",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-16T18:23:30Z",
-      "fetched_at": "2026-12-16T18:41:49.164120Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e5baa86fa54986c6",
-      "url": "https://x.com/dani_avila7/status/2133252271383179384",
-      "title": "When I run coding agents on real tasks, the hardest part to review isn't whether the code works... I...",
-      "summary": "When I run coding agents on real tasks, the hardest part to review isn't whether the code works... It's whether it does what the spec asked for\n\nBivia adds structured evidence checks to Claude Code for that\n\nThe agent asks \"Does this change match the supplied specification?\",",
-      "content": "When I run coding agents on real tasks, the hardest part to review isn't whether the code works... It's whether it does what the spec asked for\n\nBivia adds structured evidence checks to Claude Code for that\n\nThe agent asks \"Does this change match the supplied specification?\",",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-16T17:25:50Z",
-      "fetched_at": "2026-12-16T18:41:49.164237Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "e4c8352c5736528b",
-      "url": "https://x.com/claudeai/status/2133249367868092649",
-      "title": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all...",
-      "summary": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
-      "content": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA",
-      "source_name": "@claudeai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "company"
-      ],
-      "author": "claudeai",
-      "published_at": "2026-12-16T17:14:17Z",
-      "fetched_at": "2026-12-16T18:41:50.606216Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "06a7a11fe8763928",
-      "url": "https://x.com/GeminiApp/status/2133248076739661946",
-      "title": "Windows folks, this one's for you.\n\nIn the Gemini app for Windows, you can now press Alt+G to pull u...",
-      "summary": "Windows folks, this one's for you.\n\nIn the Gemini app for Windows, you can now press Alt+G to pull up mini chat over any app, share a window for help in the moment, and connect local folders to organize and edit files right on your PC.\n\nMore desktop capabilities will keep rolling",
-      "content": "Windows folks, this one's for you.\n\nIn the Gemini app for Windows, you can now press Alt+G to pull up mini chat over any app, share a window for help in the moment, and connect local folders to organize and edit files right on your PC.\n\nMore desktop capabilities will keep rolling",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-16T17:09:09Z",
-      "fetched_at": "2026-12-16T18:41:53.409576Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9bccdaeaac2fbf07",
-      "url": "https://x.com/GeminiApp/status/2133242838465003742",
-      "title": "RT @joshwoodward: \ud83c\udf89 New and free: Gemini for Mac updates\n\n- free computer use in US, India, Japan, a...",
-      "summary": "RT @joshwoodward: \ud83c\udf89 New and free: Gemini for Mac updates\n\n- free computer use in US, India, Japan, and Korea\n- connectors for Apple Mail, N\u2026",
-      "content": "RT @joshwoodward: \ud83c\udf89 New and free: Gemini for Mac updates\n\n- free computer use in US, India, Japan, and Korea\n- connectors for Apple Mail, N\u2026",
-      "source_name": "@geminiapp",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "gemini",
-        "google"
-      ],
-      "author": "geminiapp",
-      "published_at": "2026-12-16T16:48:21Z",
-      "fetched_at": "2026-12-16T18:41:53.409701Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c69ba14c54e612f2",
-      "url": "https://x.com/dani_avila7/status/2133239901319503992",
-      "title": "I love the name \ud83d\udc4f",
-      "summary": "I love the name \ud83d\udc4f",
-      "content": "I love the name \ud83d\udc4f",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-16T16:36:40Z",
-      "fetched_at": "2026-12-16T18:41:49.164296Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "295c10bb3af1012d",
-      "url": "https://x.com/sama/status/2133221543740354791",
-      "title": "RT @saiyeniganti: I asked GPT-6.3 Astra to reimagine Hyderabad as a Game of Thrones intro, and the r...",
-      "summary": "RT @saiyeniganti: I asked GPT-6.3 Astra to reimagine Hyderabad as a Game of Thrones intro, and the result is off the charts.\n\nNo video mode\u2026",
-      "content": "RT @saiyeniganti: I asked GPT-6.3 Astra to reimagine Hyderabad as a Game of Thrones intro, and the result is off the charts.\n\nNo video mode\u2026",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-16T15:23:44Z",
-      "fetched_at": "2026-12-16T18:41:51.990048Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "618c3ec1687093d5",
-      "url": "https://x.com/AnthropicAI/status/2133219165183918547",
-      "title": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make...",
-      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and take a look at one of their first findings.\n\nListen wherever you get your podcasts: https://t.co/ixeHB3Wgxe https://t.co/bYqJPkuwxt",
-      "content": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and take a look at one of their first findings.\n\nListen wherever you get your podcasts: https://t.co/ixeHB3Wgxe https://t.co/bYqJPkuwxt",
-      "source_name": "@anthropicai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "anthropic",
-        "company"
-      ],
-      "author": "anthropicai",
-      "published_at": "2026-12-16T15:14:16Z",
-      "fetched_at": "2026-12-16T18:41:57.303492Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "7e83bf14e4cc4839",
       "url": "https://x.com/steipete/status/2133460758734524828",
       "title": "RT @danshipper: VIBE SHIFT:\n\nWhen Astra 6.3 came out we said it was a good model, but no one on our ...",
@@ -67064,6 +66589,87 @@
       "author": "simonw",
       "published_at": "2026-12-23T09:25:55Z",
       "fetched_at": "2026-12-23T10:53:53.967532Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "afe446f995f96b1a",
+      "url": "https://x.com/steipete/status/2135804528977166649",
+      "title": "RT @maddiestone: Patch your iPhones! Honored to get to work with @billmarczak and @citizenlab again ...",
+      "summary": "RT @maddiestone: Patch your iPhones! Honored to get to work with @billmarczak and @citizenlab again to burn an in-the-wild 0-day. \ud83d\udd25 @OpenAI\u2026",
+      "content": "RT @maddiestone: Patch your iPhones! Honored to get to work with @billmarczak and @citizenlab again to burn an in-the-wild 0-day. \ud83d\udd25 @OpenAI\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-23T18:27:35Z",
+      "fetched_at": "2026-12-23T18:46:19.008487Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c6f3a2b96673fb10",
+      "url": "https://x.com/steipete/status/2135784498839368139",
+      "title": "RT @jonasgeiping: I've seen a bunch of reactions to this picture that miss that \na) this is METR's s...",
+      "summary": "RT @jonasgeiping: I've seen a bunch of reactions to this picture that miss that \na) this is METR's swarm, not Anthropic's\nb) each dot is a\u2026",
+      "content": "RT @jonasgeiping: I've seen a bunch of reactions to this picture that miss that \na) this is METR's swarm, not Anthropic's\nb) each dot is a\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-23T17:08:00Z",
+      "fetched_at": "2026-12-23T18:46:19.008593Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f52b0cba0393f489",
+      "url": "https://x.com/dani_avila7/status/2135780553353728245",
+      "title": "Come on, Grok\u2026 Max? Nova? Atlas?\nWe need Latino names, two first names minimum \n\nI don\u2019t care how ma...",
+      "summary": "Come on, Grok\u2026 Max? Nova? Atlas?\nWe need Latino names, two first names minimum \n\nI don\u2019t care how many tokens Jos\u00e9 Luis Antonio costs! https://t.co/gDhdKP4K0R",
+      "content": "Come on, Grok\u2026 Max? Nova? Atlas?\nWe need Latino names, two first names minimum \n\nI don\u2019t care how many tokens Jos\u00e9 Luis Antonio costs! https://t.co/gDhdKP4K0R",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T16:52:19Z",
+      "fetched_at": "2026-12-23T18:40:16.757960Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5495856a8f84ddd9",
+      "url": "https://x.com/GeminiApp/status/2135773763933528458",
+      "title": "RT @NewsFromGoogle: Our most helpful tips and prompts from 2026, all in one place. \u2193 \n\nExplore step-...",
+      "summary": "RT @NewsFromGoogle: Our most helpful tips and prompts from 2026, all in one place. \u2193 \n\nExplore step-by-step ways to use @GeminiApp, @Google\u2026",
+      "content": "RT @NewsFromGoogle: Our most helpful tips and prompts from 2026, all in one place. \u2193 \n\nExplore step-by-step ways to use @GeminiApp, @Google\u2026",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-23T16:25:20Z",
+      "fetched_at": "2026-12-23T18:46:11.766289Z",
       "score": null,
       "score_reason": "",
       "tier": "",
