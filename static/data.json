@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-26T19:40:21.755442+00:00",
+  "exported_at": "2026-12-26T21:40:48.102735+00:00",
   "period_hours": 168,
-  "total": 2942,
+  "total": 2941,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -12246,27 +12246,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-20T12:00:27Z",
       "fetched_at": "2026-12-20T14:33:20.881598Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fb6677406a4b5fc0",
-      "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
-      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | The Psychology of Engagement-Maximizing Technologies",
-      "summary": "For more information about Stanford\u2019s graduate programs, visit: https://online.stanford.edu/graduate-education\n\nNovember 6, 2026\nThis lecture covers:\n\n\u2022  What drives engagement with social media, including how out-group animosity and other negative, high-arousal content boost it\n\u2022  Findings from a year-long field experiment on the causal effects of reducing exposure to that content\n\u2022  Early results from a 25-country field experiment on cross-cultural differences in social media's effects\n\u2022  Why AI chatbot sycophancy (excessive agreeableness and flattery) increases enjoyment and continued use, based on seven experiments\n\u2022  How sycophantic chatbots entrench attitudes and fuel overconfidence, and how to design technology that better supports psychological well-being\n\nAbout the speaker: \nSteve Rathje is an Assistant Professor of Human-Computer Interaction in the School of Computer Science at Carnegie Mellon University, with a courtesy appointment in the Department of Social and Decision Sciences. \n\nFollow the seminar schedule here: https://hci.stanford.edu/courses/\n\nAccess the CS547 playlist here: https://www.youtube.com/playlist?list=PLoROMvodv4rMP76_zoOzbTqL69c938yo2\n\n#HumanCenteredAI #ResponsibleAI",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-19T21:00:36Z",
-      "fetched_at": "2026-12-19T21:20:00.334158Z",
       "score": null,
       "score_reason": "",
       "tier": "",
