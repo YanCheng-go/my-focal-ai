@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-26T23:41:09.530598+00:00",
+  "exported_at": "2026-12-26T23:41:23.877340+00:00",
   "period_hours": 168,
   "total": 2936,
   "all_tags": [
@@ -12246,27 +12246,6 @@
       "author": "",
       "published_at": "2026-12-21T00:00:00Z",
       "fetched_at": "2026-12-21T23:01:15.417931Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cb335a570ca5c6d2",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "title": "Firmware Vulnerability Research With Codex",
-      "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.</p>",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T00:00:00Z",
-      "fetched_at": "2026-12-21T23:01:15.418168Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63752,6 +63731,27 @@
       "author": "bcherny",
       "published_at": "2026-12-26T19:11:17Z",
       "fetched_at": "2026-12-26T19:40:05.595457Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c01b1a2dde4e5eb7",
+      "url": "https://x.com/trq212/status/2136965333894443166",
+      "title": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple thi...",
+      "summary": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it.",
+      "content": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it.",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-26T23:20:13Z",
+      "fetched_at": "2026-12-26T23:40:56.468492Z",
       "score": null,
       "score_reason": "",
       "tier": "",
