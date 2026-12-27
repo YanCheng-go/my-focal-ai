@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T18:53:23.831997+00:00",
+  "exported_at": "2026-12-27T20:53:07.316968+00:00",
   "period_hours": 168,
-  "total": 2928,
+  "total": 2930,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11345,27 +11345,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "20211478798775bf",
-      "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
-      "title": "Regularization & Fine-Tuning with Limited Data | Stanford CS312 Lecture 10 with Suhas Kotha",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN\n\nWhat should you do when compute keeps growing but your data does not? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization when pre-training is data-constrained: the bias-variance tradeoff, double descent, implicit and explicit regularization, weight decay, ensembling, and self-distillation. He then turns to fine-tuning, including in-context learning as implicit inference, learning rate handoffs between training stages, catastrophic forgetting, and out-of-distribution generalization.\n\nKey questions answered in this lecture:\nQ: Why does pre-training need to be rethought when data is limited?\nA: Most recipes assume fresh data on every step, so overfitting never appears and validation loss is all that matters. Kotha notes that finance, personalization, and DNA are data-limited, and web text grows only about 3% per year while compute keeps increasing.\n\nQ: What are double descent and implicit regularization?\nA: When parameters outnumber data points, many solutions fit the training set, and gradient descent converges to the minimum-norm one. Loss rises as parameters approach the number of data points, then falls again, which Kotha says explained deep learning for many people around 2018 to 2020 but is not where the story stops.\n\nQ: How does weight decay improve scaling in the data-constrained regime?\nA: In a ridge regression analogy, explicit regularization removes double descent. In language model experiments with 200M tokens, tuning weight decay far above the usual value gives monotonic power-law scaling with an exponent near one, and lowers the extrapolated best loss from 3.76 to 3.43.\n\nQ: Is an ensemble better than training a bigger model?\nA: When models are much larger than the data, five independently trained models averaged together beat one model with the same total parameters and reach a lower asymptote. Varying only the data seed captures most of the benefit, and the gains compose with parameter scaling for roughly 5x data efficiency.\n\nQ: Can a model improve by training on its own samples?\nA: Yes. Training a second model of the same size on samples from the first plus the original data beats the original, and Kotha describes it as an implicit two-member ensemble. It adds no benefit beyond ensembling, and an ensemble can also be distilled into a single model that keeps most of its gains.\n\nQ: How should you hand off from pre-training to fine-tuning?\nA: A single decaying learning rate schedule across both stages leaves the fine-tuning data with tiny updates. Kotha recommends keeping the learning rate high and decaying sharply with the target data last, or rewarming a released checkpoint. Mixing in samples from the original model largely avoids catastrophic forgetting.\n\nAbout the speaker:\nSuhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when compute is abundant relative to data. Suhas co-created CS312: Deep Learning Alchemy and previously studied at Carnegie Mellon University.\n\nCourse website: https://deep-learning-alchemy.github.io/\nWatch the full CS312 playlist: https://www.youtube.com/playlist?list=PLXRTcAYPI4AU\n\nRecorded November 12, 2026, in CS312: Deep Learning Alchemy, a Stanford University course taught by Tatsunori Hashimoto and Suhas Kotha.\n\n#DeepLearning #MachineLearning #Stanford",
-      "content": "",
-      "source_name": "Stanford Online",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "research",
-        "course"
-      ],
-      "author": "Stanford Online",
-      "published_at": "2026-12-20T18:00:35Z",
-      "fetched_at": "2026-12-20T20:05:58.048956Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "cf480c31f40ebb28",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "title": "v2.1.358",
@@ -12195,27 +12174,6 @@
       "author": "",
       "published_at": "2026-12-21T00:00:00Z",
       "fetched_at": "2026-12-21T23:01:15.417931Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cb335a570ca5c6d2",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "title": "Firmware Vulnerability Research With Codex",
-      "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.</p>",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T00:00:00Z",
-      "fetched_at": "2026-12-21T23:01:15.418168Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63596,6 +63554,87 @@
       "author": "dani_avila7",
       "published_at": "2026-12-27T17:13:19Z",
       "fetched_at": "2026-12-27T18:51:50.479092Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "934a5e551aaf5f5f",
+      "url": "https://x.com/dani_avila7/status/2137275624951595444",
+      "title": "I've been migrating my services to Cloudflare and built a Claude Code skill to automate it\n\nBookmark...",
+      "summary": "I've been migrating my services to Cloudflare and built a Claude Code skill to automate it\n\nBookmark this and give it a run... The entire planning phase is read only\n\nIt analyzes your repo and creates a migration plan showing what can move, what should stay and how much you could",
+      "content": "I've been migrating my services to Cloudflare and built a Claude Code skill to automate it\n\nBookmark this and give it a run... The entire planning phase is read only\n\nIt analyzes your repo and creates a migration plan showing what can move, what should stay and how much you could",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-27T19:53:12Z",
+      "fetched_at": "2026-12-27T20:52:32.024841Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "779f8a6507b2a7ec",
+      "url": "https://x.com/bcherny/status/2137271142243254659",
+      "title": "RT @WIRED: After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone ...",
+      "summary": "RT @WIRED: After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps an\u2026",
+      "content": "RT @WIRED: After I used Anthropic\u2019s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps an\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-27T19:35:23Z",
+      "fetched_at": "2026-12-27T20:52:23.830813Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8652469cfb3f8e07",
+      "url": "https://x.com/dani_avila7/status/2134708822023266670",
+      "title": "I\u2019m deleting channels in Claude Duet\n\n(Save this post if you\u2019re trying Duet)\n\nI got to the point whe...",
+      "summary": "I\u2019m deleting channels in Claude Duet\n\n(Save this post if you\u2019re trying Duet)\n\nI got to the point where I had to think about which channel to use every time I wanted to ask for something\n\nI started with a channel for each category, roughly copying how I organize things in Claude https://t.co/rgBxvGCjSu",
+      "content": "I\u2019m deleting channels in Claude Duet\n\n(Save this post if you\u2019re trying Duet)\n\nI got to the point where I had to think about which channel to use every time I wanted to ask for something\n\nI started with a channel for each category, roughly copying how I organize things in Claude https://t.co/rgBxvGCjSu",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T17:53:38Z",
+      "fetched_at": "2026-12-21T08:15:52.348938Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "34f09cbf2c5ec130",
+      "url": "https://x.com/dani_avila7/status/2134662751624499303",
+      "title": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges thi...",
+      "summary": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
+      "content": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T14:50:34Z",
+      "fetched_at": "2026-12-21T08:15:52.348971Z",
       "score": null,
       "score_reason": "",
       "tier": "",
