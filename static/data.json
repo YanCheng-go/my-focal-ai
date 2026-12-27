@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T13:20:00.635867+00:00",
+  "exported_at": "2026-12-27T14:51:05.638067+00:00",
   "period_hours": 168,
-  "total": 2927,
+  "total": 2926,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11369,45 +11369,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "d03c3d0164e06ca6",
-      "url": "https://www.youtube.com/watch?v=xrNpxpGz_os",
-      "title": "I Tested 7 Github Repos the FBI Wishes It Could Ban",
-      "summary": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=github-repos-fbi&amp;sl=yt_github-repos-fbi\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=github-repos-fbi&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=github-repos-fbi&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nThese 7 Github repos are built to make any investigator's job as hard as possible, and I'm honestly surprised they're still up. I tested each one to show you how it hides your files, your messages or your phone from anyone who wants to get to them. The code behind one held off the FBI for 12 months before they gave up, which is probably why the FBI wishes it could ban them. You don't need to be technical to set any of them up.\n\nHere are the 7 repos I mentioned in today\u2019s video \ud83d\udc47\n\n1. OnionShare\nhttps://github.com/onionshare/onionshare\n\n2. VeraCrypt\nhttps://github.com/veracrypt/VeraCrypt\n\n3. Signal\nAndroid: https://github.com/signalapp/Signal-Android\niPhone: https://github.com/signalapp/Signal-iOS\n\n4. Mobile Verification Toolkit (MVT)\nhttps://github.com/mvt-project/mvt\n\n5. Mullvad VPN\nhttps://github.com/mullvad/mullvadvpn-app\n\n6. Tor Browser\nhttps://gitlab.torproject.org/tpo/applications/tor-browser\n\n7. GrapheneOS\nhttps://github.com/GrapheneOS/platform_manifest\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTimestamps:\n00:00 - FBI hates these\n00:17 - Who's watching?\n01:38 - FBI gave up\n03:50 - Texts exposed?\n05:14 - Phone bugged?\n06:39 - Police found nothing\n07:55 - Still alive?\n08:59 - The panic PIN",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-20T13:59:37Z",
-      "fetched_at": "2026-12-20T14:33:19.685196Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "7f1a77fdfae26de4",
-      "url": "https://www.youtube.com/watch?v=tIbaq35JIe8",
-      "title": "Open-Weight vs. Open-Source AI: What's the Difference?",
-      "summary": "Learn more about Open-Source AI here \u2192 https://ibm.biz/~vbgD2mGDk\n\nNot every open AI model is truly open source. Jeff Crume explains the differences between open-weight AI, open-source models, and open APIs, including model weights, training-data transparency, and licensing. Learn why access, deployment control, and security assurance aren't the same thing.\n\n00:00 \u2013 What Does Open Mean for AI Models?\n00:59 \u2013 Understand AI Model Weights\n02:33 \u2013 See What Open-Weight Models Allow\n03:30 \u2013 Understand the Limits of Open Weights\n04:08 \u2013 Define Open-Source AI\n05:15 \u2013 Compare Open-Weight vs. Open-Source AI\n06:12 \u2013 Understand Open APIs and Black-Box Models\n06:49 \u2013 Compare AI Openness with the Cake Analogy\n09:03 \u2013 Evaluate Open AI Models for Security\n10:56 \u2013 Choose the Right Open AI Model for Your Workload\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~PgWulWblb\n\nAI was used in the creation of the transcript and metadata for this video.\n\n#opensourceai #openweights #aimodels #machinelearning #ai \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-20T12:00:27Z",
-      "fetched_at": "2026-12-20T14:33:20.881598Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "cf480c31f40ebb28",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
       "title": "v2.1.358",
@@ -12237,27 +12198,6 @@
       "author": "",
       "published_at": "2026-12-21T00:00:00Z",
       "fetched_at": "2026-12-21T23:01:15.417931Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cb335a570ca5c6d2",
-      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "title": "Firmware Vulnerability Research With Codex",
-      "summary": "<p>Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they\u2019re authorized to test.</p>",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-10T00:00:00Z",
-      "fetched_at": "2026-12-21T23:01:15.418168Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -61025,26 +60965,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "34f09cbf2c5ec130",
-      "url": "https://x.com/dani_avila7/status/2134662751624499303",
-      "title": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges thi...",
-      "summary": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
-      "content": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-20T14:50:34Z",
-      "fetched_at": "2026-12-21T08:15:52.348971Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "5283ae5d3b0185cc",
       "url": "https://x.com/steipete/status/2134957636571533349",
       "title": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies...",
@@ -63574,6 +63494,66 @@
       "author": "dani_avila7",
       "published_at": "2026-12-26T23:41:03Z",
       "fetched_at": "2026-12-27T03:17:17.069585Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7da221ad6c94c67e",
+      "url": "https://x.com/steipete/status/2137076434560786874",
+      "title": "RT @superalesha: A new House bill says downloading DeepSeek or Qwen should work the same as opening ...",
+      "summary": "RT @superalesha: A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.\n\nLook at the actual tex\u2026",
+      "content": "RT @superalesha: A new House bill says downloading DeepSeek or Qwen should work the same as opening a bank account.\n\nLook at the actual tex\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-27T06:41:41Z",
+      "fetched_at": "2026-12-27T14:51:00.626968Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e3b6a4c11db4171b",
+      "url": "https://x.com/dani_avila7/status/2137047241437106281",
+      "title": "Switching hosting providers is now a matter of hours (maybe even minutes) and a few tokens\n\nThe host...",
+      "summary": "Switching hosting providers is now a matter of hours (maybe even minutes) and a few tokens\n\nThe hosting market is going to get a lot more competitive next year\n\nMy bet is on whoever makes it easiest for coding agents to deploy and manage apps",
+      "content": "Switching hosting providers is now a matter of hours (maybe even minutes) and a few tokens\n\nThe hosting market is going to get a lot more competitive next year\n\nMy bet is on whoever makes it easiest for coding agents to deploy and manage apps",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-27T04:45:41Z",
+      "fetched_at": "2026-12-27T14:50:50.738524Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "34f09cbf2c5ec130",
+      "url": "https://x.com/dani_avila7/status/2134662751624499303",
+      "title": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges thi...",
+      "summary": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
+      "content": "Keeping up with the PRs coming into Claude Code Templates has been one of my favorite challenges this year\n\nIn the 12 months through Dec 14, we received 1,695 PRs, up from 92 in the previous 12 months\n\nThat\u2019s about 18 times as many. November alone went from 11 PRs in 2025 to 447 https://t.co/plXWTQ2oLd",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T14:50:34Z",
+      "fetched_at": "2026-12-21T08:15:52.348971Z",
       "score": null,
       "score_reason": "",
       "tier": "",
