@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-27T20:53:07.316968+00:00",
+  "exported_at": "2026-12-27T23:00:58.202552+00:00",
   "period_hours": 168,
-  "total": 2930,
+  "total": 2931,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -60944,27 +60944,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "6750af76a7a45781",
-      "url": "https://x.com/trq212/status/2134763663517200446",
-      "title": "doing full Recursive Self Improvement today (hit a new bench press PR)",
-      "summary": "doing full Recursive Self Improvement today (hit a new bench press PR)",
-      "content": "doing full Recursive Self Improvement today (hit a new bench press PR)",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-12-20T21:31:34Z",
-      "fetched_at": "2026-12-21T08:15:47.476192Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "5283ae5d3b0185cc",
       "url": "https://x.com/steipete/status/2134957636571533349",
       "title": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies...",
@@ -63595,6 +63574,47 @@
       "author": "bcherny",
       "published_at": "2026-12-27T19:35:23Z",
       "fetched_at": "2026-12-27T20:52:23.830813Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c9f28b68114abb0b",
+      "url": "https://x.com/dani_avila7/status/2137308112927535552",
+      "title": "Don\u2019t forget to change both the Coordinator and Threads models in Claude Projects\n\nHere are my favor...",
+      "summary": "Don\u2019t forget to change both the Coordinator and Threads models in Claude Projects\n\nHere are my favorite combinations:\n\n1- Simple tasks\nCoordinator: Opus 5.6\nThreads: Sonnet 5.6\n\n2- Projects that involve more writing and planning\nCoordinator: Mythos 5.2\nThreads: Opus 5.6\n\n3- Large https://t.co/b7R2gNAsJ8",
+      "content": "Don\u2019t forget to change both the Coordinator and Threads models in Claude Projects\n\nHere are my favorite combinations:\n\n1- Simple tasks\nCoordinator: Opus 5.6\nThreads: Sonnet 5.6\n\n2- Projects that involve more writing and planning\nCoordinator: Mythos 5.2\nThreads: Opus 5.6\n\n3- Large https://t.co/b7R2gNAsJ8",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-27T22:02:18Z",
+      "fetched_at": "2026-12-27T23:00:44.876744Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6750af76a7a45781",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "title": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "summary": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "content": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-20T21:31:34Z",
+      "fetched_at": "2026-12-21T08:15:47.476192Z",
       "score": null,
       "score_reason": "",
       "tier": "",
