@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-26T23:41:23.877340+00:00",
+  "exported_at": "2026-12-27T03:21:18.865621+00:00",
   "period_hours": 168,
-  "total": 2936,
+  "total": 2937,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -60681,27 +60681,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "44d3520e01e5898a",
-      "url": "https://www.aitmpl.com/loops/loop-quality-streak-loop#loops",
-      "title": "#10 quality-streak-loop",
-      "summary": "Category: evaluation | Week: 2 | Month: 17 | Total: 29",
-      "content": "",
-      "source_name": "AI Templates Trending (loops)",
-      "source_type": "aitmpl_loops",
-      "tags": [
-        "claude-code",
-        "trending",
-        "tools"
-      ],
-      "author": "",
-      "published_at": "2026-12-20T00:00:00Z",
-      "fetched_at": "2026-12-20T08:12:11.138620Z",
-      "score": 0.1,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "5bf2296880ca79c1",
       "url": "https://x.com/steipete/status/2134558957700259966",
       "title": "RT @BenShindel: We\u2019re experiencing a mass psychosis event with applying formal verification to utter...",
@@ -60916,106 +60895,6 @@
       "author": "dani_avila7",
       "published_at": "2026-12-20T04:25:37Z",
       "fetched_at": "2026-12-20T14:11:50.654304Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "708aeedd16e5015f",
-      "url": "https://x.com/dani_avila7/status/2134476102408233318",
-      "title": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and ho...",
-      "summary": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and how they work, I wrote a full article about it \ud83d\udc47\n\nhttps://t.co/M4OILfhkRh https://t.co/3MbDAnFpRd",
-      "content": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and how they work, I wrote a full article about it \ud83d\udc47\n\nhttps://t.co/M4OILfhkRh https://t.co/3MbDAnFpRd",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-20T02:28:54Z",
-      "fetched_at": "2026-12-20T14:11:50.654383Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "dbf56c1155ab58fa",
-      "url": "https://x.com/sama/status/2134460488209863127",
-      "title": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
-      "summary": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
-      "content": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-20T01:26:51Z",
-      "fetched_at": "2026-12-20T14:11:53.460943Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "7e17bee9cd0bdf4e",
-      "url": "https://x.com/sama/status/2134459705598894566",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8...",
-      "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
-      "content": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-20T01:23:44Z",
-      "fetched_at": "2026-12-20T14:11:53.461060Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "a7c74370ce7cb3a5",
-      "url": "https://x.com/dani_avila7/status/2134459047328047470",
-      "title": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cl...",
-      "summary": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cloudflare, and Clerk\n\nFull article below \ud83d\udc47 https://t.co/3Gqid6Qrcf",
-      "content": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cloudflare, and Clerk\n\nFull article below \ud83d\udc47 https://t.co/3Gqid6Qrcf",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-20T01:21:07Z",
-      "fetched_at": "2026-12-20T14:11:50.654426Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "464c03e96893f290",
-      "url": "https://x.com/dani_avila7/status/2134451910065233956",
-      "title": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article...",
-      "summary": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article on AI in 2027\n\n(Personally, I\u2019m most interested in points 3, 5, and 6)\n\n1- The gap between AI capabilities and real-world adoption will keep growing\n\n2- The 99% will use chatbots,",
-      "content": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article on AI in 2027\n\n(Personally, I\u2019m most interested in points 3, 5, and 6)\n\n1- The gap between AI capabilities and real-world adoption will keep growing\n\n2- The 99% will use chatbots,",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-20T00:52:46Z",
-      "fetched_at": "2026-12-20T14:11:50.654461Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -63752,6 +63631,147 @@
       "author": "trq212",
       "published_at": "2026-12-26T23:20:13Z",
       "fetched_at": "2026-12-26T23:40:56.468492Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8228c6eed75635e0",
+      "url": "https://x.com/bcherny/status/2136982002243101156",
+      "title": "A fun prompt to try on large brownfield codebases",
+      "summary": "A fun prompt to try on large brownfield codebases",
+      "content": "A fun prompt to try on large brownfield codebases",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-27T00:26:27Z",
+      "fetched_at": "2026-12-27T03:17:14.098341Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "659b6d0601b9a481",
+      "url": "https://x.com/dani_avila7/status/2136970578007605342",
+      "title": "Testing blood\u2026 I\u2019ll let you know what I find\n\nhttps://t.co/KGrmerdPyj",
+      "summary": "Testing blood\u2026 I\u2019ll let you know what I find\n\nhttps://t.co/KGrmerdPyj",
+      "content": "Testing blood\u2026 I\u2019ll let you know what I find\n\nhttps://t.co/KGrmerdPyj",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-26T23:41:03Z",
+      "fetched_at": "2026-12-27T03:17:17.069585Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "708aeedd16e5015f",
+      "url": "https://x.com/dani_avila7/status/2134476102408233318",
+      "title": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and ho...",
+      "summary": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and how they work, I wrote a full article about it \ud83d\udc47\n\nhttps://t.co/M4OILfhkRh https://t.co/3MbDAnFpRd",
+      "content": "Cloudflare MCP Portals now support MCP Events!\n\nIf you want to understand what MCP Events are and how they work, I wrote a full article about it \ud83d\udc47\n\nhttps://t.co/M4OILfhkRh https://t.co/3MbDAnFpRd",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T02:28:54Z",
+      "fetched_at": "2026-12-20T14:11:50.654383Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dbf56c1155ab58fa",
+      "url": "https://x.com/sama/status/2134460488209863127",
+      "title": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
+      "summary": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
+      "content": "RT @danintheory: We made a millennial update to our math repo.\n\nhttps://t.co/L9PlM2pi8K",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-20T01:26:51Z",
+      "fetched_at": "2026-12-20T14:11:53.460943Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7e17bee9cd0bdf4e",
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8...",
+      "summary": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+      "content": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://t.co/pm80XGnt8h",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-20T01:23:44Z",
+      "fetched_at": "2026-12-20T14:11:53.461060Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a7c74370ce7cb3a5",
+      "url": "https://x.com/dani_avila7/status/2134459047328047470",
+      "title": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cl...",
+      "summary": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cloudflare, and Clerk\n\nFull article below \ud83d\udc47 https://t.co/3Gqid6Qrcf",
+      "content": "Here\u2019s the full flow for integrating Sign in with Claude into your app\n\nI\u2019m using Claude Console, Cloudflare, and Clerk\n\nFull article below \ud83d\udc47 https://t.co/3Gqid6Qrcf",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T01:21:07Z",
+      "fetched_at": "2026-12-20T14:11:50.654426Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "464c03e96893f290",
+      "url": "https://x.com/dani_avila7/status/2134451910065233956",
+      "title": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article...",
+      "summary": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article on AI in 2027\n\n(Personally, I\u2019m most interested in points 3, 5, and 6)\n\n1- The gap between AI capabilities and real-world adoption will keep growing\n\n2- The 99% will use chatbots,",
+      "content": "The perfect article to wrap up 2026 and kick off 2027.\n\nHere are 10 key points from @eladgil article on AI in 2027\n\n(Personally, I\u2019m most interested in points 3, 5, and 6)\n\n1- The gap between AI capabilities and real-world adoption will keep growing\n\n2- The 99% will use chatbots,",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-20T00:52:46Z",
+      "fetched_at": "2026-12-20T14:11:50.654461Z",
       "score": null,
       "score_reason": "",
       "tier": "",
