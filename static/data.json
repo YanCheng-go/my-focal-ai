@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T21:24:49.928249+00:00",
+  "exported_at": "2026-12-28T23:27:43.907744+00:00",
   "period_hours": 168,
-  "total": 2362,
+  "total": 2359,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -48835,47 +48835,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "ef074e532da66733",
-      "url": "https://x.com/dani_avila7/status/2135127920641519860",
-      "title": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of...",
-      "summary": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of cost vs performance\n\nTry it:\nclaude --model sonnet --advisor claude-opus-5-6 https://t.co/76veiYVN8E",
-      "content": "I wonder how Sonnet 5.6 would perform with Opus 5.6 or Mythos as its advisor\n\nEspecially in terms of cost vs performance\n\nTry it:\nclaude --model sonnet --advisor claude-opus-5-6 https://t.co/76veiYVN8E",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-21T21:38:59Z",
-      "fetched_at": "2026-12-21T22:13:52.017615Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "3029601b3fed29f0",
-      "url": "https://x.com/trq212/status/2135125305446859146",
-      "title": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% ...",
-      "summary": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my",
-      "content": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-12-21T21:28:36Z",
-      "fetched_at": "2026-12-21T22:13:44.361811Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "dee60d895a69ffa3",
       "url": "https://x.com/simonw/status/2135160944611459135",
       "title": "My review of Claude Opus and Sonnet 5.6 - Opus seems to have caught up with GPT-6.3 Astra on video c...",
@@ -48891,130 +48850,6 @@
       "author": "simonw",
       "published_at": "2026-12-21T23:50:13Z",
       "fetched_at": "2026-12-22T00:46:54.934858Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "6b681c63b955aff7",
-      "url": "https://x.com/bcherny/status/2135152711888973960",
-      "title": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now o...",
-      "summary": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious.\n\nI have many things to share. In th\u2026",
-      "content": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious.\n\nI have many things to share. In th\u2026",
-      "source_name": "@bcherny",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "bcherny",
-      "published_at": "2026-12-21T23:17:30Z",
-      "fetched_at": "2026-12-22T00:46:51.352271Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "04cdbd21418ecf81",
-      "url": "https://x.com/bcherny/status/2135152203510009937",
-      "title": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it...",
-      "summary": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it: my daughter asked for an football-sha\u2026",
-      "content": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it: my daughter asked for an football-sha\u2026",
-      "source_name": "@bcherny",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "bcherny",
-      "published_at": "2026-12-21T23:15:29Z",
-      "fetched_at": "2026-12-22T00:46:51.352503Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5a25a1c937d70ca4",
-      "url": "https://x.com/bcherny/status/2135152128192881130",
-      "title": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building somethin...",
-      "summary": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building something more personal: I've turned my hometow\u2026",
-      "content": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building something more personal: I've turned my hometow\u2026",
-      "source_name": "@bcherny",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "bcherny",
-      "published_at": "2026-12-21T23:15:11Z",
-      "fetched_at": "2026-12-22T00:46:51.352628Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "09c75be935cca29f",
-      "url": "https://x.com/bcherny/status/2135152082537885906",
-      "title": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environmen...",
-      "summary": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environments and games. But I actually think Clau\u2026",
-      "content": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environments and games. But I actually think Clau\u2026",
-      "source_name": "@bcherny",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "bcherny",
-      "published_at": "2026-12-21T23:15:00Z",
-      "fetched_at": "2026-12-22T00:46:51.352730Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ab1b8f7ea9aba09e",
-      "url": "https://x.com/steipete/status/2135150573771202839",
-      "title": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
-      "summary": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
-      "content": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-21T23:09:00Z",
-      "fetched_at": "2026-12-22T00:47:24.262552Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "826f596ac890d022",
-      "url": "https://x.com/dani_avila7/status/2135138146287288545",
-      "title": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skil...",
-      "summary": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skill goes through several reviews before being added to the catalog\n\nTrusted sources for agent resources will be key to keeping the ecosystem clean and reliable\n\nIn a few months, we https://t.co/zoYRO8AyGU",
-      "content": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skill goes through several reviews before being added to the catalog\n\nTrusted sources for agent resources will be key to keeping the ecosystem clean and reliable\n\nIn a few months, we https://t.co/zoYRO8AyGU",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-21T22:19:37Z",
-      "fetched_at": "2026-12-22T00:46:59.341741Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -51286,31 +51121,31 @@
       "is_duplicate_of": null
     },
     {
-      "id": "6c0a021d215f64f9",
-      "url": "https://x.com/GoogleAI/status/2135124030265098310",
-      "title": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology...",
-      "summary": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress.\n\nOur year in review \u2014 from frontier models, to scientific discovery, to a TPU in space, and beyond: https://t.co/TOB6e2T5ai",
-      "content": "AI is often framed in future terms, but the advances our teams made in 2026 show how this technology is already improving lives and accelerating progress.\n\nOur year in review \u2014 from frontier models, to scientific discovery, to a TPU in space, and beyond: https://t.co/TOB6e2T5ai",
-      "source_name": "@googleai",
+      "id": "9e319532f7e942b4",
+      "url": "https://x.com/dani_avila7/status/2137672067633811774",
+      "title": "The official MCP Registry is now open on the Model Context Protocol website\n\nI published the https:/...",
+      "summary": "The official MCP Registry is now open on the Model Context Protocol website\n\nI published the https://t.co/eQDBth4fJI MCP server in less than 10 minutes\n\nIn this article, I show you how to publish yours too \ud83d\udc47 https://t.co/mQuyfpRPNh",
+      "content": "The official MCP Registry is now open on the Model Context Protocol website\n\nI published the https://t.co/eQDBth4fJI MCP server in less than 10 minutes\n\nIn this article, I show you how to publish yours too \ud83d\udc47 https://t.co/mQuyfpRPNh",
+      "source_name": "@dani_avila7",
       "source_type": "twitter",
       "tags": [
         "ai",
-        "google"
+        "engineering"
       ],
-      "author": "googleai",
-      "published_at": "2026-12-21T21:23:32Z",
-      "fetched_at": "2026-12-21T22:14:00.741619Z",
+      "author": "dani_avila7",
+      "published_at": "2026-12-28T22:08:31Z",
+      "fetched_at": "2026-12-28T23:27:27.599098Z",
       "score": null,
       "score_reason": "",
       "tier": "",
       "is_duplicate_of": null
     },
     {
-      "id": "242cb6083db69e71",
-      "url": "https://x.com/bcherny/status/2135104183485501802",
-      "title": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonn...",
-      "summary": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
-      "content": "We\u2019re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
+      "id": "6b681c63b955aff7",
+      "url": "https://x.com/bcherny/status/2135152711888973960",
+      "title": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now o...",
+      "summary": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious.\n\nI have many things to share. In th\u2026",
+      "content": "RT @emollick: I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious.\n\nI have many things to share. In th\u2026",
       "source_name": "@bcherny",
       "source_type": "twitter",
       "tags": [
@@ -51319,8 +51154,111 @@
         "claude code"
       ],
       "author": "bcherny",
-      "published_at": "2026-12-21T20:04:40Z",
-      "fetched_at": "2026-12-21T22:13:48.506674Z",
+      "published_at": "2026-12-21T23:17:30Z",
+      "fetched_at": "2026-12-22T00:46:51.352271Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "04cdbd21418ecf81",
+      "url": "https://x.com/bcherny/status/2135152203510009937",
+      "title": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it...",
+      "summary": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it: my daughter asked for an football-sha\u2026",
+      "content": "RT @mikeyk: We're launching a new kind of artifact today called 3D Builds. I've had a blast using it: my daughter asked for an football-sha\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-21T23:15:29Z",
+      "fetched_at": "2026-12-22T00:46:51.352503Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "5a25a1c937d70ca4",
+      "url": "https://x.com/bcherny/status/2135152128192881130",
+      "title": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building somethin...",
+      "summary": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building something more personal: I've turned my hometow\u2026",
+      "content": "RT @felixrieseberg: Instead of making some one-shot demos with Opus 5.6, I've been building something more personal: I've turned my hometow\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-21T23:15:11Z",
+      "fetched_at": "2026-12-22T00:46:51.352628Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "09c75be935cca29f",
+      "url": "https://x.com/bcherny/status/2135152082537885906",
+      "title": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environmen...",
+      "summary": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environments and games. But I actually think Clau\u2026",
+      "content": "RT @ehsanik: I know a lot of us have been sharing very cool results of Claude building 3D environments and games. But I actually think Clau\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-21T23:15:00Z",
+      "fetched_at": "2026-12-22T00:46:51.352730Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ab1b8f7ea9aba09e",
+      "url": "https://x.com/steipete/status/2135150573771202839",
+      "title": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
+      "summary": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
+      "content": "RT @aliceisplaying: yeah sure that's sens\u2014 wait what https://t.co/oLrMk2eMoc",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-21T23:09:00Z",
+      "fetched_at": "2026-12-22T00:47:24.262552Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "826f596ac890d022",
+      "url": "https://x.com/dani_avila7/status/2135138146287288545",
+      "title": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skil...",
+      "summary": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skill goes through several reviews before being added to the catalog\n\nTrusted sources for agent resources will be key to keeping the ecosystem clean and reliable\n\nIn a few months, we https://t.co/zoYRO8AyGU",
+      "content": "Check where your agents are installing their skills from\n\nAt https://t.co/eQDBth4fJI, every new skill goes through several reviews before being added to the catalog\n\nTrusted sources for agent resources will be key to keeping the ecosystem clean and reliable\n\nIn a few months, we https://t.co/zoYRO8AyGU",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-21T22:19:37Z",
+      "fetched_at": "2026-12-22T00:46:59.341741Z",
       "score": null,
       "score_reason": "",
       "tier": "",
