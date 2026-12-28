@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T08:51:09.035358+00:00",
+  "exported_at": "2026-12-28T13:22:46.698518+00:00",
   "period_hours": 168,
-  "total": 2380,
+  "total": 2377,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11319,25 +11319,6 @@
       "author": "Nate Herk | AI Automation",
       "published_at": "2026-12-21T16:26:06Z",
       "fetched_at": "2026-12-21T23:01:13.617502Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "3ae98a2560db0fd4",
-      "url": "https://www.youtube.com/watch?v=2esNdX4-djY",
-      "title": "AI Trends 2027: What's Next for AI Agents & Agentic AI?",
-      "summary": "Learn more about AI Agents here \u2192 https://ibm.biz/~354SS6HyY\n\nWhat's next for AI in 2027? Martin Keen and Aaron Baughman explore eight AI predictions spanning AI-native architecture, continual learning, long-horizon agents, and autonomous scientific discovery. Learn how these emerging trends could reshape AI systems, software, and human-AI collaboration.\n\n00:00 \u2013 Explore the Biggest AI Trends for 2027\n00:53 \u2013 Organize AI Predictions Around Build, Think & Act\n01:40 \u2013 Build AI-Native Architecture with Agent Swarms\n04:00 \u2013 Design the Agent-Native Web\n06:15 \u2013 Explore Neuro-Architected AI Models\n08:39 \u2013 Enable Continual Learning for AI Agents\n10:49 \u2013 Scale Long-Horizon AI Agents\n12:51 \u2013 Accelerate Scientific Discovery with AI Agents\n14:14 \u2013 Secure AI Agent Identity & Certification\n15:53 \u2013 Expand Human-AI Pairing Beyond Coding\n\nAI news moves fast. Sign up for a monthly newsletter for AI updates from IBM \u2192 https://ibm.biz/~2fbBMpQRP\n\nAI was used in the creation of the transcript, thumbnail, and metadata for this video.\n\n#ai #aitrends #aiagents #aiengineering #aifuture \n---------------------------------------------------------------------------------------------------------\nFind us on YouTube:\n\ud83d\udd35 IBM Technology: https://www.youtube.com/@IBMTechnology\n\ud83d\udd35 IBM: https://www.youtube.com/@IBM \n\ud83d\udd35 IBM Developer: https://youtube.com/@IBMDeveloperAdvocates",
-      "content": "",
-      "source_name": "IBM Technology",
-      "source_type": "youtube",
-      "tags": [
-        "ai"
-      ],
-      "author": "IBM Technology",
-      "published_at": "2026-12-21T12:00:04Z",
-      "fetched_at": "2026-12-21T15:25:51.050198Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -48918,46 +48899,6 @@
       "author": "Nicolas Rakela, Man Shi, Chloe Wong, Ruohan Richard Yan, Hansung Kim, Agustin Coppari Hollman, Jack Burd, Coleman Hooper, Yakun Sophia Shao",
       "published_at": "2026-12-22T05:00:00Z",
       "fetched_at": "2026-12-22T15:53:57.525102Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "5283ae5d3b0185cc",
-      "url": "https://x.com/steipete/status/2134957636571533349",
-      "title": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies...",
-      "summary": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies, is going to hurt the Open Source comm\u2026",
-      "content": "RT @mitsuhiko: A license that tries to be Open Source but comes with restrictions for some companies, is going to hurt the Open Source comm\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-21T10:22:20Z",
-      "fetched_at": "2026-12-21T10:29:37.281829Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "eca4b9c0a1f4b560",
-      "url": "https://x.com/steipete/status/2134955673494630474",
-      "title": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier m...",
-      "summary": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier models: Muse-Glimmer 30B, Qwen4-35B, Dee\u2026",
-      "content": "RT @lasse_ai: After finding 33.27 GiB of exact zeros in Mistral's 422B, we scanned 4 more frontier models: Muse-Glimmer 30B, Qwen4-35B, Dee\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-21T10:14:32Z",
-      "fetched_at": "2026-12-21T10:29:37.281904Z",
       "score": null,
       "score_reason": "",
       "tier": "",
