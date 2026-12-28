@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T13:22:46.698518+00:00",
+  "exported_at": "2026-12-28T15:23:11.676370+00:00",
   "period_hours": 168,
-  "total": 2377,
+  "total": 2374,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11881,27 +11881,6 @@
       "author": "Joel Strickland",
       "published_at": "2026-12-21T16:00:00Z",
       "fetched_at": "2026-12-23T19:00:21.577368Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9935b53850acd722",
-      "url": "https://openai.com/index/voyager",
-      "title": "Introducing OpenAI Voyager",
-      "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
-      "content": "",
-      "source_name": "OpenAI Blog",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "openai",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-21T14:00:00Z",
-      "fetched_at": "2026-12-21T15:25:52.968249Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -48905,46 +48884,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "f40aa92b05acf5aa",
-      "url": "https://x.com/sama/status/2135018874408239401",
-      "title": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier ...",
-      "summary": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as",
-      "content": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-21T14:25:41Z",
-      "fetched_at": "2026-12-21T14:31:50.792252Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "02b52d1b6e924783",
-      "url": "https://x.com/sama/status/2135014465955570026",
-      "title": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are...",
-      "summary": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everythin\u2026",
-      "content": "RT @thsottiaux: I\u2019ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everythin\u2026",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-21T14:08:09Z",
-      "fetched_at": "2026-12-21T14:31:50.792332Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "ea6a6848aaebed5e",
       "url": "https://x.com/dani_avila7/status/2135043740712808646",
       "title": "Is there a log of each step? If I come back hours later I want to see what it actually did",
@@ -48959,26 +48898,6 @@
       "author": "dani_avila7",
       "published_at": "2026-12-21T16:04:29Z",
       "fetched_at": "2026-12-21T16:36:30.230272Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "d0e77e1fc80f1746",
-      "url": "https://x.com/sama/status/2135021283524161643",
-      "title": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours...",
-      "summary": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours truly https://t.co/SOPNBknEOm",
-      "content": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours truly https://t.co/SOPNBknEOm",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-21T14:35:15Z",
-      "fetched_at": "2026-12-21T16:36:34.181015Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -51635,6 +51554,26 @@
       "author": "steipete",
       "published_at": "2026-12-27T23:10:34Z",
       "fetched_at": "2026-12-28T08:51:04.565142Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d0e77e1fc80f1746",
+      "url": "https://x.com/sama/status/2135021283524161643",
+      "title": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours...",
+      "summary": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours truly https://t.co/SOPNBknEOm",
+      "content": "RT @cloud11665: Ada also plays piano!! (video is not sped up)\n*on a custom inference engine by yours truly https://t.co/SOPNBknEOm",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-21T14:35:15Z",
+      "fetched_at": "2026-12-21T16:36:34.181015Z",
       "score": null,
       "score_reason": "",
       "tier": "",
