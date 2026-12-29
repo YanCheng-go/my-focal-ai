@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-29T12:52:44.193315+00:00",
+  "exported_at": "2026-12-29T14:53:23.791503+00:00",
   "period_hours": 168,
-  "total": 2375,
+  "total": 2374,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -12725,28 +12725,6 @@
       "author": "",
       "published_at": "2026-12-22T15:57:40Z",
       "fetched_at": "2026-12-22T21:28:53.543703Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "3df0162a4f68cdb9",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "title": "Bringing real-time security oversight to AI agents",
-      "summary": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
-      "content": "",
-      "source_name": "Google DeepMind",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "deepmind",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-22T14:02:46Z",
-      "fetched_at": "2026-12-22T15:53:58.394454Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -49454,26 +49432,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "7666dfe84f192d91",
-      "url": "https://x.com/dani_avila7/status/2135388228450480192",
-      "title": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a...",
-      "summary": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
-      "content": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-22T14:53:21Z",
-      "fetched_at": "2026-12-22T15:11:55.534862Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "790749cc9034952e",
       "url": "https://x.com/steipete/status/2135460476347924791",
       "title": "Been wondering this for a while. I\u2019m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agen...",
@@ -51634,6 +51592,26 @@
       "author": "geminiapp",
       "published_at": "2026-12-29T02:05:34Z",
       "fetched_at": "2026-12-29T10:15:41.684864Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7666dfe84f192d91",
+      "url": "https://x.com/dani_avila7/status/2135388228450480192",
+      "title": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a...",
+      "summary": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
+      "content": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T14:53:21Z",
+      "fetched_at": "2026-12-22T15:11:55.534862Z",
       "score": null,
       "score_reason": "",
       "tier": "",
