@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-29T14:53:23.791503+00:00",
+  "exported_at": "2026-12-29T17:55:55.575929+00:00",
   "period_hours": 168,
-  "total": 2374,
+  "total": 2377,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -12709,28 +12709,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "55a0adcd6d2da976",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-      "title": "Embedding-free topic discovery in Google Shopping",
-      "summary": "Machine Intelligence",
-      "content": "",
-      "source_name": "Google Research",
-      "source_type": "rss",
-      "tags": [
-        "ai",
-        "research",
-        "google",
-        "company"
-      ],
-      "author": "",
-      "published_at": "2026-12-22T15:57:40Z",
-      "fetched_at": "2026-12-22T21:28:53.543703Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "fb76e1f99bae84ac",
       "url": "https://www.aitmpl.com/skills/senior-fullstack#skills",
       "title": "#10 senior-fullstack",
@@ -15841,26 +15819,6 @@
       "author": "Stanford Online",
       "published_at": "2026-12-22T18:00:17Z",
       "fetched_at": "2026-12-22T21:28:51.131163Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c63f6d75440b4358",
-      "url": "https://www.youtube.com/shorts/lPZQhJBZIHw",
-      "title": "\u201cFine tuning is a bet against AI model scaling\u201d",
-      "summary": "with Rahul Sengottuvelu, CTO at Ramp\n\nSee the full episode on The Pragmatic Engineer Podcast",
-      "content": "",
-      "source_name": "The Pragmatic Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "The Pragmatic Engineer",
-      "published_at": "2026-12-22T17:00:19Z",
-      "fetched_at": "2026-12-22T21:28:51.401153Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -49512,107 +49470,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "396d94fa16af4881",
-      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
-      "title": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this gues...",
-      "summary": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
-      "content": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
-      "source_name": "@anthropicai",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "anthropic",
-        "company"
-      ],
-      "author": "anthropicai",
-      "published_at": "2026-12-22T17:54:27Z",
-      "fetched_at": "2026-12-22T20:02:13.755708Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ead460470479f769",
-      "url": "https://x.com/dani_avila7/status/2135433014637195509",
-      "title": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in C...",
-      "summary": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
-      "content": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-22T17:51:19Z",
-      "fetched_at": "2026-12-22T20:02:03.473913Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "dfdf1c1c42e037c9",
-      "url": "https://x.com/dani_avila7/status/2135425771741102465",
-      "title": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom...",
-      "summary": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
-      "content": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-22T17:22:32Z",
-      "fetched_at": "2026-12-22T20:02:03.473997Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "52f44b31fba7fc8f",
-      "url": "https://x.com/steipete/status/2135422863930995115",
-      "title": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLi...",
-      "summary": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
-      "content": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-22T17:10:59Z",
-      "fetched_at": "2026-12-22T20:02:15.942875Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "cd78f41b2a5183bc",
-      "url": "https://x.com/steipete/status/2135422459197460811",
-      "title": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t...",
-      "summary": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
-      "content": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-22T17:09:23Z",
-      "fetched_at": "2026-12-22T20:02:15.942911Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "c798391956d18cdb",
       "url": "https://x.com/dani_avila7/status/2135493417765314931",
       "title": "I\u2019ve been testing this all day\u2026 I love what\u2019s coming with Rex and how I managed to distribute each p...",
@@ -51598,11 +51455,51 @@
       "is_duplicate_of": null
     },
     {
-      "id": "7666dfe84f192d91",
-      "url": "https://x.com/dani_avila7/status/2135388228450480192",
-      "title": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a...",
-      "summary": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
-      "content": "I think we\u2019re missing an important step when evaluating skills\n\nAn agent can successfully complete a task and still request data and permissions it never needed\n\nPatch Bench measures exactly that across 100 coding tasks running in Docker environments, with separate verifiers for https://t.co/TTgzrNbP9U",
+      "id": "cf6fb3af066466c4",
+      "url": "https://x.com/steipete/status/2137967899335856578",
+      "title": "RT @nateliason: I gotta say\u2026 \n\n@openclaw with Astra 6.3 is incredible.\n\nExtremely glad I gave it a t...",
+      "summary": "RT @nateliason: I gotta say\u2026 \n\n@openclaw with Astra 6.3 is incredible.\n\nExtremely glad I gave it a try after not using OC for ~6 months.",
+      "content": "RT @nateliason: I gotta say\u2026 \n\n@openclaw with Astra 6.3 is incredible.\n\nExtremely glad I gave it a try after not using OC for ~6 months.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-29T17:44:03Z",
+      "fetched_at": "2026-12-29T17:55:52.409143Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "84a0dce14f63f334",
+      "url": "https://x.com/steipete/status/2137967645140140221",
+      "title": "RT @F0rtuneL0wT1er: hilarious side effect of the changes done to the series is that with the movies ...",
+      "summary": "RT @F0rtuneL0wT1er: hilarious side effect of the changes done to the series is that with the movies harry had some kind of reason to be afr\u2026",
+      "content": "RT @F0rtuneL0wT1er: hilarious side effect of the changes done to the series is that with the movies harry had some kind of reason to be afr\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-29T17:43:02Z",
+      "fetched_at": "2026-12-29T17:55:52.409233Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dc389d997f2d31d9",
+      "url": "https://x.com/dani_avila7/status/2137964369203855650",
+      "title": "Google confirms its Gemini 4 models were hacked... this is really bad\n\n- Code stolen from Hydrogen a...",
+      "summary": "Google confirms its Gemini 4 models were hacked... this is really bad\n\n- Code stolen from Hydrogen and Carbon\n- An employee credential was involved\n- No signs of user data being compromised\n\nGoogle hasn\u2019t clarified whether the model weights were stolen too https://t.co/1R04SXyMZq",
+      "content": "Google confirms its Gemini 4 models were hacked... this is really bad\n\n- Code stolen from Hydrogen and Carbon\n- An employee credential was involved\n- No signs of user data being compromised\n\nGoogle hasn\u2019t clarified whether the model weights were stolen too https://t.co/1R04SXyMZq",
       "source_name": "@dani_avila7",
       "source_type": "twitter",
       "tags": [
@@ -51610,8 +51507,169 @@
         "engineering"
       ],
       "author": "dani_avila7",
-      "published_at": "2026-12-22T14:53:21Z",
-      "fetched_at": "2026-12-22T15:11:55.534862Z",
+      "published_at": "2026-12-29T17:30:01Z",
+      "fetched_at": "2026-12-29T17:55:41.088024Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1639d4f6e9eb5ce8",
+      "url": "https://x.com/steipete/status/2137949856346108118",
+      "title": "RT @giffmana: That insane tension between updating everyting daily to avoid getting exploited by the...",
+      "summary": "RT @giffmana: That insane tension between updating everyting daily to avoid getting exploited by the recent flood of CVEs and not updating\u2026",
+      "content": "RT @giffmana: That insane tension between updating everyting daily to avoid getting exploited by the recent flood of CVEs and not updating\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-29T16:32:21Z",
+      "fetched_at": "2026-12-29T17:55:52.409273Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "84299313864ac90e",
+      "url": "https://x.com/steipete/status/2137944054944210990",
+      "title": "RT @synthwavedd: \ud83d\udea8 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtaine...",
+      "summary": "RT @synthwavedd: \ud83d\udea8 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained \"copies of code from [...] Gemini 4 H\u2026",
+      "content": "RT @synthwavedd: \ud83d\udea8 BREAKING: DeepMind was the victim of an attack in which a malicious actor obtained \"copies of code from [...] Gemini 4 H\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-29T16:09:18Z",
+      "fetched_at": "2026-12-29T17:55:52.409305Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7e9410911877f4f7",
+      "url": "https://x.com/dani_avila7/status/2137934907309424855",
+      "title": "Good news! OpenAI just added native support for Skills and Plugins to its Agents SDK in both Python ...",
+      "summary": "Good news! OpenAI just added native support for Skills and Plugins to its Agents SDK in both Python and TypeScript\n\nThink about this for a second...\n\nThe same SKILL.md you wrote for Claude or Gemini can now be used by your own agents built with the OpenAI Agents SDK\n\nI'm loving https://t.co/j2BbKctAGA",
+      "content": "Good news! OpenAI just added native support for Skills and Plugins to its Agents SDK in both Python and TypeScript\n\nThink about this for a second...\n\nThe same SKILL.md you wrote for Claude or Gemini can now be used by your own agents built with the OpenAI Agents SDK\n\nI'm loving https://t.co/j2BbKctAGA",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-29T15:32:57Z",
+      "fetched_at": "2026-12-29T17:55:41.088117Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "396d94fa16af4881",
+      "url": "https://x.com/AnthropicAI/status/2135433803820892562",
+      "title": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this gues...",
+      "summary": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
+      "content": "Dark matter makes up most of the matter in the universe, yet we don\u2019t know what it is.\n\nIn this guest post, Prof. Ben Safdi describes working with Claude across theory, computation, and experimental design to look for the axion, a dark matter candidate.\n\nhttps://t.co/MYjhx5Xgka",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-22T17:54:27Z",
+      "fetched_at": "2026-12-22T20:02:13.755708Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ead460470479f769",
+      "url": "https://x.com/dani_avila7/status/2135433014637195509",
+      "title": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in C...",
+      "summary": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
+      "content": "Sign in with Claude is now live on https://t.co/eQDBth4fJI!\n\nI\u2019ve completed the OAuth app setup in Claude Console and the entire authentication flow with Clerk\n\nIf you want to integrate it into your own app, here\u2019s the full tutorial:\nhttps://t.co/NNV98jL2xg https://t.co/oVKYaVn7Nk",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T17:51:19Z",
+      "fetched_at": "2026-12-22T20:02:03.473913Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "dfdf1c1c42e037c9",
+      "url": "https://x.com/dani_avila7/status/2135425771741102465",
+      "title": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom...",
+      "summary": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
+      "content": "Testing Claude 5.6 across different workflows is pretty simple in the Playground\n\nIf you have custom tools and want to see how Claude behaves when using them alongside other tools, you can experiment with different prompts and workflows directly in the Claude Console Playground https://t.co/ldwKKuu0bQ",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-22T17:22:32Z",
+      "fetched_at": "2026-12-22T20:02:03.473997Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "52f44b31fba7fc8f",
+      "url": "https://x.com/steipete/status/2135422863930995115",
+      "title": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLi...",
+      "summary": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
+      "content": "RT @Exomnium: You are conducting illegal number theory research, are you not? https://t.co/OQDtR4CLip",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T17:10:59Z",
+      "fetched_at": "2026-12-22T20:02:15.942875Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cd78f41b2a5183bc",
+      "url": "https://x.com/steipete/status/2135422459197460811",
+      "title": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t...",
+      "summary": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
+      "content": "RT @fede_k: Remember goto fail; \n\nProper TLS on public wi-fi has been optional since 2018\n\nhttps://t.co/u0IUoijb8y",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-22T17:09:23Z",
+      "fetched_at": "2026-12-22T20:02:15.942911Z",
       "score": null,
       "score_reason": "",
       "tier": "",
