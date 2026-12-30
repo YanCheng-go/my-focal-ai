@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-30T12:15:16.973813+00:00",
+  "exported_at": "2026-12-30T14:15:41.607276+00:00",
   "period_hours": 168,
-  "total": 2362,
+  "total": 2363,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -51331,6 +51331,26 @@
       "author": "dani_avila7",
       "published_at": "2026-12-30T00:08:39Z",
       "fetched_at": "2026-12-30T09:44:30.268158Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "144947b7926f9b7f",
+      "url": "https://x.com/dani_avila7/status/2138277722485108890",
+      "title": "They\u2019re written in Lua and are super easy to build\n\nI\u2019m writing an article to walk you through the p...",
+      "summary": "They\u2019re written in Lua and are super easy to build\n\nI\u2019m writing an article to walk you through the process and make it even easier \ud83d\udc40",
+      "content": "They\u2019re written in Lua and are super easy to build\n\nI\u2019m writing an article to walk you through the process and make it even easier \ud83d\udc40",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-30T14:15:10Z",
+      "fetched_at": "2026-12-30T14:15:30.164806Z",
       "score": null,
       "score_reason": "",
       "tier": "",
