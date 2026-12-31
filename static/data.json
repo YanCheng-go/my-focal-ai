@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-31T17:55:12.744745+00:00",
+  "exported_at": "2026-12-31T19:16:01.165199+00:00",
   "period_hours": 168,
-  "total": 2346,
+  "total": 2372,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -14217,26 +14217,6 @@
       "author": "Nate Herk | AI Automation",
       "published_at": "2026-12-24T19:42:47Z",
       "fetched_at": "2026-12-24T22:56:54.197244Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fdb37b1b8a9e6532",
-      "url": "https://www.youtube.com/watch?v=tQfzIHSw2ds",
-      "title": "I Had Opus 5.6 Build Me the Same Game at Every Effort Level",
-      "summary": "FREE First Client SOP: https://app.aiautomationsociety.ai/optin/first-client-SOP/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=opus-56-ski&amp;sl=yt_opus-56-ski\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=opus-56-ski&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=opus-56-ski&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI gave Claude Opus 5.6 the same prompt and 72 hours to build a skiing game at four different effort levels. I played all four games and compared what each one would've cost on the API to see if turning up the effort was worth it.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 One Prompt, Four Effort Levels\n1:17 Low Effort\n5:40 Medium Effort\n8:35 High Effort\n12:29 Extra High Effort\n15:32 How I'd Rank the Games",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-24T19:12:39Z",
-      "fetched_at": "2026-12-24T22:56:54.197265Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -49896,46 +49876,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "ef06826ec222c56e",
-      "url": "https://x.com/dani_avila7/status/2136171300779373045",
-      "title": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nReme...",
-      "summary": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
-      "content": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-24T18:45:00Z",
-      "fetched_at": "2026-12-26T15:19:50.723591Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "2e9427e3fe77870f",
-      "url": "https://x.com/sama/status/2136163636779642958",
-      "title": "Whoa",
-      "summary": "Whoa",
-      "content": "Whoa",
-      "source_name": "@sama",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openai"
-      ],
-      "author": "sama",
-      "published_at": "2026-12-24T18:14:33Z",
-      "fetched_at": "2026-12-26T15:19:53.594191Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "93f06278c7ca0c57",
       "url": "https://x.com/dani_avila7/status/2136903309453635880",
       "title": "If Claude keeps bringing up a project you finished months ago, check what it has saved about you\n\nSa...",
@@ -51021,6 +50961,591 @@
       "author": "steipete",
       "published_at": "2026-12-31T00:55:11Z",
       "fetched_at": "2026-12-31T10:42:51.090827Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "adeaa5468710af47",
+      "url": "https://x.com/dani_avila7/status/2138686460286865708",
+      "title": "Step by step tutorial on how to build Lua plugins for Rex\n\nBookmark my last article of 2026, you\u2019re ...",
+      "summary": "Step by step tutorial on how to build Lua plugins for Rex\n\nBookmark my last article of 2026, you\u2019re definitely going to need it in 2027\n\nI walk you through building your own Rex plugin without writing a single line of Lua\n\n- Create custom panels and keyboard shortcuts\n- React to https://t.co/0ymc4rIHIP",
+      "content": "Step by step tutorial on how to build Lua plugins for Rex\n\nBookmark my last article of 2026, you\u2019re definitely going to need it in 2027\n\nI walk you through building your own Rex plugin without writing a single line of Lua\n\n- Create custom panels and keyboard shortcuts\n- React to https://t.co/0ymc4rIHIP",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T17:19:21Z",
+      "fetched_at": "2026-12-31T19:15:46.835344Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "605ec9442632031b",
+      "url": "https://x.com/simonw/status/2138678946267029788",
+      "title": "RT @Khazix0918: \u5982\u679c\u4e00\u5b9a\u8981\u7ed92026\u5e74\u7684AI\u8d2f\u7a7f\u5168\u5e74\u7684\u4e8b\u4ef6\u7684\u8bdd\uff0c\u6211\u89c9\u5f97\u5c31\u662f\uff0c\u9e48\u9e55\u9a91\u8f66\u3002\n\u5982\u679c\uff0c\u628a\u4e00\u6574\u5e74\u7684\u9e48\u9e55\u9a91\u8f66\uff0c\u5168\u90e8\u4e32\u8d77\u6765\uff0c\u4f1a\u662f\u4ec0\u4e48\u6837\u5b50\uff1f\n\u4e8e\u662f\uff0c\u6211\u82b1\u4e86\u51e0\u5929\u7684\u65f6\u95f4\uff0c\u7528\u7eaf3D+\u6e32\u67d3\uff0c\u505a...",
+      "summary": "RT @Khazix0918: \u5982\u679c\u4e00\u5b9a\u8981\u7ed92026\u5e74\u7684AI\u8d2f\u7a7f\u5168\u5e74\u7684\u4e8b\u4ef6\u7684\u8bdd\uff0c\u6211\u89c9\u5f97\u5c31\u662f\uff0c\u9e48\u9e55\u9a91\u8f66\u3002\n\u5982\u679c\uff0c\u628a\u4e00\u6574\u5e74\u7684\u9e48\u9e55\u9a91\u8f66\uff0c\u5168\u90e8\u4e32\u8d77\u6765\uff0c\u4f1a\u662f\u4ec0\u4e48\u6837\u5b50\uff1f\n\u4e8e\u662f\uff0c\u6211\u82b1\u4e86\u51e0\u5929\u7684\u65f6\u95f4\uff0c\u7528\u7eaf3D+\u6e32\u67d3\uff0c\u505a\u4e86\u8fd9\u4e48\u4e00\u652f2\u520643 \u79d2\u7684\u52a8\u753b\u3002\n\u7247\u5b50\u91cc\uff0c\u6211\u7ed9\u9e48\u9e55\u529e\u4e86\u573a\u5c55\uff0c11\u4ef6\u8d2f\u7a7f\u5168\u5e74\u4f5c\u54c1\uff0c\u2026",
+      "content": "RT @Khazix0918: \u5982\u679c\u4e00\u5b9a\u8981\u7ed92026\u5e74\u7684AI\u8d2f\u7a7f\u5168\u5e74\u7684\u4e8b\u4ef6\u7684\u8bdd\uff0c\u6211\u89c9\u5f97\u5c31\u662f\uff0c\u9e48\u9e55\u9a91\u8f66\u3002\n\u5982\u679c\uff0c\u628a\u4e00\u6574\u5e74\u7684\u9e48\u9e55\u9a91\u8f66\uff0c\u5168\u90e8\u4e32\u8d77\u6765\uff0c\u4f1a\u662f\u4ec0\u4e48\u6837\u5b50\uff1f\n\u4e8e\u662f\uff0c\u6211\u82b1\u4e86\u51e0\u5929\u7684\u65f6\u95f4\uff0c\u7528\u7eaf3D+\u6e32\u67d3\uff0c\u505a\u4e86\u8fd9\u4e48\u4e00\u652f2\u520643 \u79d2\u7684\u52a8\u753b\u3002\n\u7247\u5b50\u91cc\uff0c\u6211\u7ed9\u9e48\u9e55\u529e\u4e86\u573a\u5c55\uff0c11\u4ef6\u8d2f\u7a7f\u5168\u5e74\u4f5c\u54c1\uff0c\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-31T16:49:30Z",
+      "fetched_at": "2026-12-31T19:15:45.483921Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "7a33d0d01fa447f5",
+      "url": "https://x.com/dani_avila7/status/2138667948315156757",
+      "title": "Last bit of news for the year! https://t.co/eQDBth4fJI is now part of @ExaAILabs Open Source Program...",
+      "summary": "Last bit of news for the year! https://t.co/eQDBth4fJI is now part of @ExaAILabs Open Source Program!\n\nI\u2019m getting credits AND cash payments. Yes, CASH! Straight into my bank account for maintaining my open source project\n\nRunning https://t.co/eQDBth4fJI takes a lot of time and https://t.co/6QEC1LSzgF",
+      "content": "Last bit of news for the year! https://t.co/eQDBth4fJI is now part of @ExaAILabs Open Source Program!\n\nI\u2019m getting credits AND cash payments. Yes, CASH! Straight into my bank account for maintaining my open source project\n\nRunning https://t.co/eQDBth4fJI takes a lot of time and https://t.co/6QEC1LSzgF",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T16:05:48Z",
+      "fetched_at": "2026-12-31T19:15:46.835446Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "01c88a94d1474ec7",
+      "url": "https://x.com/steipete/status/2138662643292606794",
+      "title": "RT @TrungTPhan: \u201cRouting a third-party tracker behind a first-party subdomain like https://t.co/NYUh...",
+      "summary": "RT @TrungTPhan: \u201cRouting a third-party tracker behind a first-party subdomain like https://t.co/NYUhOGsE4B bypasses DNS filters, ad blocker\u2026",
+      "content": "RT @TrungTPhan: \u201cRouting a third-party tracker behind a first-party subdomain like https://t.co/NYUhOGsE4B bypasses DNS filters, ad blocker\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-31T15:44:43Z",
+      "fetched_at": "2026-12-31T19:15:56.237002Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1aa593ebc90e4cc3",
+      "url": "https://x.com/dani_avila7/status/2138651891638906992",
+      "title": "RT @dani_avila7: The NSA just issued a new warning about post-quantum cryptography TODAY\n\nI\u2019ve alrea...",
+      "summary": "RT @dani_avila7: The NSA just issued a new warning about post-quantum cryptography TODAY\n\nI\u2019ve already updated this Claude Code skill to co\u2026",
+      "content": "RT @dani_avila7: The NSA just issued a new warning about post-quantum cryptography TODAY\n\nI\u2019ve already updated this Claude Code skill to co\u2026",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T15:01:59Z",
+      "fetched_at": "2026-12-31T19:15:46.835495Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "66f54320ed8a9dc5",
+      "url": "https://x.com/dani_avila7/status/2138635224066183180",
+      "title": "RT @dani_avila7: After the last few days\u2026 2026 ends with a big WTF https://t.co/FX1U5EbLMM",
+      "summary": "RT @dani_avila7: After the last few days\u2026 2026 ends with a big WTF https://t.co/FX1U5EbLMM",
+      "content": "RT @dani_avila7: After the last few days\u2026 2026 ends with a big WTF https://t.co/FX1U5EbLMM",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T13:55:45Z",
+      "fetched_at": "2026-12-31T19:15:46.835541Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ef06826ec222c56e",
+      "url": "https://x.com/dani_avila7/status/2136171300779373045",
+      "title": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nReme...",
+      "summary": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
+      "content": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T18:45:00Z",
+      "fetched_at": "2026-12-26T15:19:50.723591Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2e9427e3fe77870f",
+      "url": "https://x.com/sama/status/2136163636779642958",
+      "title": "Whoa",
+      "summary": "Whoa",
+      "content": "Whoa",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-24T18:14:33Z",
+      "fetched_at": "2026-12-26T15:19:53.594191Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "26abccf5818544f5",
+      "url": "https://x.com/dani_avila7/status/2136152989324959862",
+      "title": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "summary": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "content": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T17:32:15Z",
+      "fetched_at": "2026-12-26T15:19:50.723615Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "92cbe289692910cc",
+      "url": "https://x.com/simonw/status/2136130717159416226",
+      "title": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on ...",
+      "summary": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on it.\n\nSimon Willison says that got him a\u2026",
+      "content": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on it.\n\nSimon Willison says that got him a\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-24T16:03:45Z",
+      "fetched_at": "2026-12-26T15:19:49.324247Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6fbbcd00cddb97d4",
+      "url": "https://x.com/steipete/status/2136117038989111452",
+      "title": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened i...",
+      "summary": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened it as \"working as designed\". I didn't no\u2026",
+      "content": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened it as \"working as designed\". I didn't no\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T15:09:23Z",
+      "fetched_at": "2026-12-26T15:20:00.782991Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "62427df41c24a4b9",
+      "url": "https://x.com/steipete/status/2135991298658320879",
+      "title": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. ...",
+      "summary": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. I think the form of regulation that we\u2026",
+      "content": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. I think the form of regulation that we\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:49:45Z",
+      "fetched_at": "2026-12-26T15:20:00.783022Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "488286a0683411c2",
+      "url": "https://x.com/steipete/status/2135990556505653729",
+      "title": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive fe...",
+      "summary": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive feeling that most of what you spend your\u2026",
+      "content": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive feeling that most of what you spend your\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:46:48Z",
+      "fetched_at": "2026-12-26T15:20:00.783053Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "367221ac016702e8",
+      "url": "https://x.com/steipete/status/2135981490005815641",
+      "title": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ES...",
+      "summary": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ESI",
+      "content": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ESI",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:10:46Z",
+      "fetched_at": "2026-12-26T15:20:00.783084Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bedcc5a00eb7ee26",
+      "url": "https://x.com/steipete/status/2135978846604468297",
+      "title": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "summary": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "content": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:00:16Z",
+      "fetched_at": "2026-12-26T15:20:00.783115Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ce2c5e9879846570",
+      "url": "https://x.com/steipete/status/2135978803906367982",
+      "title": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced ...",
+      "summary": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. the positions of the errors\u2026",
+      "content": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. the positions of the errors\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:00:06Z",
+      "fetched_at": "2026-12-26T15:20:00.783146Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e691f852ebe96927",
+      "url": "https://x.com/steipete/status/2135978440868409450",
+      "title": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal mo...",
+      "summary": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal model *every 4 weeks*(!)\n\nElectra interna\u2026",
+      "content": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal model *every 4 weeks*(!)\n\nElectra interna\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T05:58:39Z",
+      "fetched_at": "2026-12-26T15:20:00.783177Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e5d9253dcb0927a8",
+      "url": "https://x.com/dani_avila7/status/2135968558244868500",
+      "title": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear ...",
+      "summary": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear from someone with a completely different background who knows so much about startups and software\n\nI don\u2019t think SaaS is going away either. I could probably build my own CRM over",
+      "content": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear from someone with a completely different background who knows so much about startups and software\n\nI don\u2019t think SaaS is going away either. I could probably build my own CRM over",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T05:19:23Z",
+      "fetched_at": "2026-12-26T15:19:50.723641Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "056f46ce1b5a3b7c",
+      "url": "https://x.com/steipete/status/2135919578891128952",
+      "title": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYq...",
+      "summary": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYqZizXEB",
+      "content": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYqZizXEB",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T02:04:45Z",
+      "fetched_at": "2026-12-26T15:20:00.783208Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a5918c722de71d5b",
+      "url": "https://x.com/sama/status/2135919259754942579",
+      "title": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts...",
+      "summary": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generati\u2026",
+      "content": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generati\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-24T02:03:29Z",
+      "fetched_at": "2026-12-26T15:19:53.594279Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2a3d698dff64d5c6",
+      "url": "https://x.com/dani_avila7/status/2135913058480296173",
+      "title": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to ...",
+      "summary": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to have completed tasks they hadn't actually finished\n\nThe experiment is pretty simple, give an agent a coding task and inject failures into its tools (errors, empty responses, https://t.co/1pILB1ooHb",
+      "content": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to have completed tasks they hadn't actually finished\n\nThe experiment is pretty simple, give an agent a coding task and inject failures into its tools (errors, empty responses, https://t.co/1pILB1ooHb",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T01:38:51Z",
+      "fetched_at": "2026-12-26T15:19:50.723668Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2a1924a22c6c25b3",
+      "url": "https://x.com/trq212/status/2135902019483480122",
+      "title": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recordin...",
+      "summary": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)",
+      "content": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-24T00:54:59Z",
+      "fetched_at": "2026-12-26T15:19:45.399542Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "39427b6d68391a2e",
+      "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+      "title": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which ...",
+      "summary": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+      "content": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-23T21:17:06Z",
+      "fetched_at": "2026-12-26T15:19:58.892955Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "eb6937614ac32700",
+      "url": "https://x.com/dani_avila7/status/2135845892569608289",
+      "title": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026...",
+      "summary": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026 the timing was perfect \ud83d\udc4c\nOver 1 million views in two days\n\nLink: https://t.co/siF98TchHw https://t.co/oNj42N7FsJ",
+      "content": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026 the timing was perfect \ud83d\udc4c\nOver 1 million views in two days\n\nLink: https://t.co/siF98TchHw https://t.co/oNj42N7FsJ",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T21:11:57Z",
+      "fetched_at": "2026-12-26T15:19:50.723694Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "24c5a5b894e13d81",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this...",
+      "summary": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI\u2019s commitment to safety does not depend on whether or how governments regulate",
+      "content": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI\u2019s commitment to safety does not depend on whether or how governments regulate",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-23T20:56:00Z",
+      "fetched_at": "2026-12-26T15:19:53.594323Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e1fb657c4f55c6d5",
+      "url": "https://x.com/dani_avila7/status/2135841108848423101",
+      "title": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone throu...",
+      "summary": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone through a few courses and everything is really well structured and explained\n\nI'd recommend it to anyone curious about Grok and what you can do with it \ud83d\udc47\nhttps://t.co/fRdBSEL6QL https://t.co/9dEnmeCjo4",
+      "content": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone through a few courses and everything is really well structured and explained\n\nI'd recommend it to anyone curious about Grok and what you can do with it \ud83d\udc47\nhttps://t.co/fRdBSEL6QL https://t.co/9dEnmeCjo4",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T20:52:57Z",
+      "fetched_at": "2026-12-26T15:19:50.723720Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "17cb8a3ce827b14b",
+      "url": "https://x.com/bcherny/status/2135835756379918367",
+      "title": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, ...",
+      "summary": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another\u2026",
+      "content": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-23T20:31:40Z",
+      "fetched_at": "2026-12-26T15:19:48.039789Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "76c08f3e39455360",
+      "url": "https://x.com/dani_avila7/status/2135833896126407061",
+      "title": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other proje...",
+      "summary": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other projects\u2026 and it would always give me a Markdown file to copy and paste into the other project\u2019s main agent\n\nThey can finally talk to each other!",
+      "content": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other projects\u2026 and it would always give me a Markdown file to copy and paste into the other project\u2019s main agent\n\nThey can finally talk to each other!",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T20:24:17Z",
+      "fetched_at": "2026-12-26T15:19:50.723746Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0397111c75ff211b",
+      "url": "https://x.com/claudeai/status/2135828725987987575",
+      "title": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to...",
+      "summary": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to match\n\u2022 Add them to your Lock Screen, Control Center, or the Action button on iPhone\n\u2022 Change their settings, like city or \u00b0F/\u00b0C\n\nUpdate the Claude app to try them.",
+      "content": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to match\n\u2022 Add them to your Lock Screen, Control Center, or the Action button on iPhone\n\u2022 Change their settings, like city or \u00b0F/\u00b0C\n\nUpdate the Claude app to try them.",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-23T20:03:44Z",
+      "fetched_at": "2026-12-26T15:19:52.026863Z",
       "score": null,
       "score_reason": "",
       "tier": "",
