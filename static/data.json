@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-31T19:16:01.165199+00:00",
+  "exported_at": "2026-12-31T21:16:26.338412+00:00",
   "period_hours": 168,
   "total": 2372,
   "all_tags": [
@@ -14197,26 +14197,6 @@
       "author": "IBM Technology",
       "published_at": "2026-12-25T09:30:28Z",
       "fetched_at": "2026-12-25T13:49:21.837515Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "f5318bfd72ffe1a1",
-      "url": "https://www.youtube.com/shorts/F3jDSASTx6w",
-      "title": "Opus 5.6 Built Me the Same Game at Every Effort Level",
-      "summary": "",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-24T19:42:47Z",
-      "fetched_at": "2026-12-24T22:56:54.197244Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -49815,67 +49795,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "9fc1506f63bcece6",
-      "url": "https://x.com/steipete/status/2136202544720568553",
-      "title": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
-      "summary": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
-      "content": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-24T20:49:10Z",
-      "fetched_at": "2026-12-26T15:20:00.782927Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "f508229b32eaec45",
-      "url": "https://x.com/trq212/status/2136201139758444925",
-      "title": "just like me fr",
-      "summary": "just like me fr",
-      "content": "just like me fr",
-      "source_name": "@trq212",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "trq212",
-      "published_at": "2026-12-24T20:43:35Z",
-      "fetched_at": "2026-12-26T15:19:45.399353Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "ccc0e7d2cfdfa36a",
-      "url": "https://x.com/steipete/status/2136201081411522931",
-      "title": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
-      "summary": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
-      "content": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-24T20:43:21Z",
-      "fetched_at": "2026-12-26T15:20:00.782960Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "93f06278c7ca0c57",
       "url": "https://x.com/dani_avila7/status/2136903309453635880",
       "title": "If Claude keeps bringing up a project you finished months ago, check what it has saved about you\n\nSa...",
@@ -51082,6 +51001,87 @@
       "author": "dani_avila7",
       "published_at": "2026-12-31T13:55:45Z",
       "fetched_at": "2026-12-31T19:15:46.835541Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "46daf79674bdc5a4",
+      "url": "https://x.com/dani_avila7/status/2138727487547023485",
+      "title": "I love animating tutorials about how I build plugins and features\n\nPlease watch this one with the so...",
+      "summary": "I love animating tutorials about how I build plugins and features\n\nPlease watch this one with the sound on\n\nIt's a simple breakdown of my Deploys &amp; CI plugin for Rex: the panel that shows your GitHub Actions runs, the parts of Rex you can change with Lua, and how pressing Enter https://t.co/vnNQ97puV0",
+      "content": "I love animating tutorials about how I build plugins and features\n\nPlease watch this one with the sound on\n\nIt's a simple breakdown of my Deploys &amp; CI plugin for Rex: the panel that shows your GitHub Actions runs, the parts of Rex you can change with Lua, and how pressing Enter https://t.co/vnNQ97puV0",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T20:02:23Z",
+      "fetched_at": "2026-12-31T21:16:14.130356Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9fc1506f63bcece6",
+      "url": "https://x.com/steipete/status/2136202544720568553",
+      "title": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "summary": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "content": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T20:49:10Z",
+      "fetched_at": "2026-12-26T15:20:00.782927Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f508229b32eaec45",
+      "url": "https://x.com/trq212/status/2136201139758444925",
+      "title": "just like me fr",
+      "summary": "just like me fr",
+      "content": "just like me fr",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-24T20:43:35Z",
+      "fetched_at": "2026-12-26T15:19:45.399353Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ccc0e7d2cfdfa36a",
+      "url": "https://x.com/steipete/status/2136201081411522931",
+      "title": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "summary": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "content": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T20:43:21Z",
+      "fetched_at": "2026-12-26T15:20:00.782960Z",
       "score": null,
       "score_reason": "",
       "tier": "",
