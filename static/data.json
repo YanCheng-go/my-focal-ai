@@ -1,7 +1,7 @@
 {
-  "exported_at": "2027-01-01T16:43:03.581710+00:00",
+  "exported_at": "2027-01-01T21:51:28.035181+00:00",
   "period_hours": 168,
-  "total": 2307,
+  "total": 2357,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -13146,26 +13146,6 @@
       "author": "AI Engineer",
       "published_at": "2026-12-26T15:00:23Z",
       "fetched_at": "2026-12-26T18:52:51.077859Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "a9570d051e5887ce",
-      "url": "https://www.youtube.com/shorts/Gzwiwv1SBNw",
-      "title": "\u201cThe best competition is with yourself\u201d",
-      "summary": "with Maude Lemaire, Principal Engineer at GitHub, Author of Refactoring at Scale\n\nSee the full episode on The Pragmatic Engineer Podcast",
-      "content": "",
-      "source_name": "The Pragmatic Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "podcast"
-      ],
-      "author": "The Pragmatic Engineer",
-      "published_at": "2026-12-25T19:00:30Z",
-      "fetched_at": "2026-12-25T19:50:57.436277Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -48908,147 +48888,6 @@
       "is_duplicate_of": null
     },
     {
-      "id": "e6e8d771ea5020db",
-      "url": "https://x.com/steipete/status/2136559691262259571",
-      "title": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://...",
-      "summary": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://t.co/AJUvbWZudj",
-      "content": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://t.co/AJUvbWZudj",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-25T20:28:20Z",
-      "fetched_at": "2026-12-26T15:20:00.782591Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "9331a8b385ea0486",
-      "url": "https://x.com/steipete/status/2136555604084961555",
-      "title": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not ...",
-      "summary": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not currently deploying in nearly such unbo\u2026",
-      "content": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not currently deploying in nearly such unbo\u2026",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-25T20:12:05Z",
-      "fetched_at": "2026-12-26T15:20:00.782636Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "10b0569d213dc89f",
-      "url": "https://x.com/steipete/status/2136554155007512954",
-      "title": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
-      "summary": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
-      "content": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-25T20:06:20Z",
-      "fetched_at": "2026-12-26T15:20:00.782673Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "8bf87f87f77f9b5b",
-      "url": "https://x.com/steipete/status/2136549428123390376",
-      "title": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
-      "summary": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
-      "content": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
-      "source_name": "@steipete",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "openclaw"
-      ],
-      "author": "steipete",
-      "published_at": "2026-12-25T19:47:33Z",
-      "fetched_at": "2026-12-26T15:20:00.782716Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "fa3bd96c55c6185e",
-      "url": "https://x.com/dani_avila7/status/2136547753933021234",
-      "title": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you wa...",
-      "summary": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you want to evaluate, helps you collect the prompts, lets you choose how to grade them, and gives you a script you can run\n\nAn eval is just a test for something that doesn't answer the https://t.co/S4LHta0YWN",
-      "content": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you want to evaluate, helps you collect the prompts, lets you choose how to grade them, and gives you a script you can run\n\nAn eval is just a test for something that doesn't answer the https://t.co/S4LHta0YWN",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-25T19:40:54Z",
-      "fetched_at": "2026-12-26T15:19:50.722927Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "b9678c1dac566bbd",
-      "url": "https://x.com/bcherny/status/2136513920458514691",
-      "title": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
-      "summary": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
-      "content": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
-      "source_name": "@bcherny",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering",
-        "claude code"
-      ],
-      "author": "bcherny",
-      "published_at": "2026-12-25T17:26:27Z",
-      "fetched_at": "2026-12-26T15:19:48.039662Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "c947bac7dd26b58d",
-      "url": "https://x.com/dani_avila7/status/2136507569778909517",
-      "title": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it ju...",
-      "summary": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it just rolled out\n\nAre you seeing this on your end too? \ud83d\udc40 https://t.co/eJvghb8ttM",
-      "content": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it just rolled out\n\nAre you seeing this on your end too? \ud83d\udc40 https://t.co/eJvghb8ttM",
-      "source_name": "@dani_avila7",
-      "source_type": "twitter",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "dani_avila7",
-      "published_at": "2026-12-25T17:01:13Z",
-      "fetched_at": "2026-12-26T15:19:50.723282Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
       "id": "93f06278c7ca0c57",
       "url": "https://x.com/dani_avila7/status/2136903309453635880",
       "title": "If Claude keeps bringing up a project you finished months ago, check what it has saved about you\n\nSa...",
@@ -50275,6 +50114,1177 @@
       "author": "dani_avila7",
       "published_at": "2026-12-31T20:02:23Z",
       "fetched_at": "2026-12-31T21:16:14.130356Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6c090bfab8f7f34b",
+      "url": "https://x.com/dani_avila7/status/2139103279044854031",
+      "title": "How are you all handling persistent MCP connections in Claude Duet?\n\nI have several routines that st...",
+      "summary": "How are you all handling persistent MCP connections in Claude Duet?\n\nI have several routines that stop working whenever a connector expires and requires me to sign in again https://t.co/CGIjs7ZwUm",
+      "content": "How are you all handling persistent MCP connections in Claude Duet?\n\nI have several routines that stop working whenever a connector expires and requires me to sign in again https://t.co/CGIjs7ZwUm",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T20:55:38Z",
+      "fetched_at": "2027-01-01T21:51:13.278510Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f0b5edafd6ef3e09",
+      "url": "https://x.com/steipete/status/2139088642408873999",
+      "title": "RT @thdxr: ai refusing humans is misalignment",
+      "summary": "RT @thdxr: ai refusing humans is misalignment",
+      "content": "RT @thdxr: ai refusing humans is misalignment",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2027-01-01T19:57:29Z",
+      "fetched_at": "2027-01-01T21:51:22.807965Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "83f5856baf400374",
+      "url": "https://x.com/dani_avila7/status/2139083566441009350",
+      "title": "Found this screenshot from 16 years ago\u2026 my first Android app in Java\n\nIt counted button clicks\n\nTod...",
+      "summary": "Found this screenshot from 16 years ago\u2026 my first Android app in Java\n\nIt counted button clicks\n\nToday, in the same time, I could build a full expense tracker with auth, a database, and AI receipt scanning https://t.co/MqAxPdANgV",
+      "content": "Found this screenshot from 16 years ago\u2026 my first Android app in Java\n\nIt counted button clicks\n\nToday, in the same time, I could build a full expense tracker with auth, a database, and AI receipt scanning https://t.co/MqAxPdANgV",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T19:37:19Z",
+      "fetched_at": "2027-01-01T21:51:13.278599Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "32cf6710b82aea30",
+      "url": "https://x.com/steipete/status/2139077897222828221",
+      "title": "RT @superalesha: If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section...",
+      "summary": "RT @superalesha: If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section 4 (User Content, updated Oct 27, 2026)\u2026",
+      "content": "RT @superalesha: If you paste proprietary code into consumer Grok 5, SpaceXSI Consumer Terms Section 4 (User Content, updated Oct 27, 2026)\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2027-01-01T19:14:47Z",
+      "fetched_at": "2027-01-01T21:51:22.808089Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "aae1176e9838d9e2",
+      "url": "https://x.com/dani_avila7/status/2139055548137943134",
+      "title": "I built a Skill based on the attacks I\u2019ve been seeing on my Supabase database since yesterday \ud83d\udea8\n\nIt ...",
+      "summary": "I built a Skill based on the attacks I\u2019ve been seeing on my Supabase database since yesterday \ud83d\udea8\n\nIt runs a read only security audit through Supabase MCP and checks for:\n\n- Brute force login attempts and suspicious activity\n\n- Table probing and writes using the public key\n\n-",
+      "content": "I built a Skill based on the attacks I\u2019ve been seeing on my Supabase database since yesterday \ud83d\udea8\n\nIt runs a read only security audit through Supabase MCP and checks for:\n\n- Brute force login attempts and suspicious activity\n\n- Table probing and writes using the public key\n\n-",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T17:45:59Z",
+      "fetched_at": "2027-01-01T21:51:13.278643Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0bd36fac45c86095",
+      "url": "https://x.com/dani_avila7/status/2139019165889617999",
+      "title": "Kicking off 2027 by adding new modules to my Claude Managed Agents Cookbook!\ud83d\udc47\nhttps://t.co/JiLheABS9...",
+      "summary": "Kicking off 2027 by adding new modules to my Claude Managed Agents Cookbook!\ud83d\udc47\nhttps://t.co/JiLheABS9d",
+      "content": "Kicking off 2027 by adding new modules to my Claude Managed Agents Cookbook!\ud83d\udc47\nhttps://t.co/JiLheABS9d",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T15:21:24Z",
+      "fetched_at": "2027-01-01T21:51:13.278680Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0dceb865a59b5532",
+      "url": "https://x.com/simonw/status/2138870207028543833",
+      "title": "I have found the true purpose for 3D printers: printing accessories for your New Year's Eve #lemonpi...",
+      "summary": "I have found the true purpose for 3D printers: printing accessories for your New Year's Eve #lemonpigs https://t.co/wlX0yVkLro",
+      "content": "I have found the true purpose for 3D printers: printing accessories for your New Year's Eve #lemonpigs https://t.co/wlX0yVkLro",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2027-01-01T05:29:30Z",
+      "fetched_at": "2027-01-01T12:24:18.751124Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "33009bc2c099dba5",
+      "url": "https://x.com/dani_avila7/status/2138835456691499158",
+      "title": "Wow, a statement from Anthropic on New Year\u2019s Eve\n\nI really hope 2027 is the year of transparency an...",
+      "summary": "Wow, a statement from Anthropic on New Year\u2019s Eve\n\nI really hope 2027 is the year of transparency and trust for the major AI labs\n\nThis is a good start \ud83d\udc4d",
+      "content": "Wow, a statement from Anthropic on New Year\u2019s Eve\n\nI really hope 2027 is the year of transparency and trust for the major AI labs\n\nThis is a good start \ud83d\udc4d",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T03:11:25Z",
+      "fetched_at": "2027-01-01T12:24:20.377786Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "d3ab0db4b4f19019",
+      "url": "https://x.com/dani_avila7/status/2138815452222550347",
+      "title": "Sorry to bring bad news, but attackers love New Year\u2019s Eve (and probably AI agents do too)\n\nMy proje...",
+      "summary": "Sorry to bring bad news, but attackers love New Year\u2019s Eve (and probably AI agents do too)\n\nMy projects have been under attack for hours. I\u2019m checking my servers and logs right now\n\nGive yours a quick look, just in case",
+      "content": "Sorry to bring bad news, but attackers love New Year\u2019s Eve (and probably AI agents do too)\n\nMy projects have been under attack for hours. I\u2019m checking my servers and logs right now\n\nGive yours a quick look, just in case",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-01T01:51:55Z",
+      "fetched_at": "2027-01-01T12:24:20.377857Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "de7e9e9f0da5cc2e",
+      "url": "https://x.com/steipete/status/2138811056961233192",
+      "title": "RT @Bosslogic: \"he is a friend from college, I trust him\" https://t.co/fgF5r24vme",
+      "summary": "RT @Bosslogic: \"he is a friend from college, I trust him\" https://t.co/fgF5r24vme",
+      "content": "RT @Bosslogic: \"he is a friend from college, I trust him\" https://t.co/fgF5r24vme",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2027-01-01T01:34:27Z",
+      "fetched_at": "2027-01-01T15:11:04.719485Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2a6e5c3005c72199",
+      "url": "https://x.com/dani_avila7/status/2138782171552690542",
+      "title": "happy new year! \ud83c\udf89\n\nhttps://t.co/XqmbmJMjQU https://t.co/sNIEwRSDwc",
+      "summary": "happy new year! \ud83c\udf89\n\nhttps://t.co/XqmbmJMjQU https://t.co/sNIEwRSDwc",
+      "content": "happy new year! \ud83c\udf89\n\nhttps://t.co/XqmbmJMjQU https://t.co/sNIEwRSDwc",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T23:39:41Z",
+      "fetched_at": "2027-01-01T12:24:20.377890Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "35e0240d552fb816",
+      "url": "https://x.com/dani_avila7/status/2138768334782877900",
+      "title": "Don\u2019t forget to run your Claude Code /wrapped before we head into 2027!\n\nInstall:\nnpx claude-code-te...",
+      "summary": "Don\u2019t forget to run your Claude Code /wrapped before we head into 2027!\n\nInstall:\nnpx claude-code-templates@latest --mod ui/wrapped\n\nThen:\n/wrapped side",
+      "content": "Don\u2019t forget to run your Claude Code /wrapped before we head into 2027!\n\nInstall:\nnpx claude-code-templates@latest --mod ui/wrapped\n\nThen:\n/wrapped side",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-31T22:44:42Z",
+      "fetched_at": "2027-01-01T12:24:20.377917Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "39fab9b9d0f82b82",
+      "url": "https://x.com/GeminiApp/status/2138758166787862965",
+      "title": "RT @joshwoodward: Happy New Year! https://t.co/gNdUzfJ6Du",
+      "summary": "RT @joshwoodward: Happy New Year! https://t.co/gNdUzfJ6Du",
+      "content": "RT @joshwoodward: Happy New Year! https://t.co/gNdUzfJ6Du",
+      "source_name": "@geminiapp",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "gemini",
+        "google"
+      ],
+      "author": "geminiapp",
+      "published_at": "2026-12-31T22:04:17Z",
+      "fetched_at": "2027-01-01T21:51:17.287874Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e6e8d771ea5020db",
+      "url": "https://x.com/steipete/status/2136559691262259571",
+      "title": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://...",
+      "summary": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://t.co/AJUvbWZudj",
+      "content": "RT @litcapital: When your kid accidentally asks Santa for \u201ccompute\u201d instead of a \u201ccomputer\u201d https://t.co/AJUvbWZudj",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T20:28:20Z",
+      "fetched_at": "2026-12-26T15:20:00.782591Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9331a8b385ea0486",
+      "url": "https://x.com/steipete/status/2136555604084961555",
+      "title": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not ...",
+      "summary": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not currently deploying in nearly such unbo\u2026",
+      "content": "RT @yonashav: This is a great question! I think it is underrated to Ants how the other labs are not currently deploying in nearly such unbo\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T20:12:05Z",
+      "fetched_at": "2026-12-26T15:20:00.782636Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "10b0569d213dc89f",
+      "url": "https://x.com/steipete/status/2136554155007512954",
+      "title": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
+      "summary": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
+      "content": "RT @5eniorDeveloper: I don't even see the PRs anymore https://t.co/B8zRalwpYv",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T20:06:20Z",
+      "fetched_at": "2026-12-26T15:20:00.782673Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "8bf87f87f77f9b5b",
+      "url": "https://x.com/steipete/status/2136549428123390376",
+      "title": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
+      "summary": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
+      "content": "RT @yearning_slav: Anthropic vs OpenAI, 2026 https://t.co/MpSsKowGvG",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T19:47:33Z",
+      "fetched_at": "2026-12-26T15:20:00.782716Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "fa3bd96c55c6185e",
+      "url": "https://x.com/dani_avila7/status/2136547753933021234",
+      "title": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you wa...",
+      "summary": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you want to evaluate, helps you collect the prompts, lets you choose how to grade them, and gives you a script you can run\n\nAn eval is just a test for something that doesn't answer the https://t.co/S4LHta0YWN",
+      "content": "Claude Code can help you build an eval for your app\n\nRun /claude-api build-eval\n\nIt asks what you want to evaluate, helps you collect the prompts, lets you choose how to grade them, and gives you a script you can run\n\nAn eval is just a test for something that doesn't answer the https://t.co/S4LHta0YWN",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T19:40:54Z",
+      "fetched_at": "2026-12-26T15:19:50.722927Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b9678c1dac566bbd",
+      "url": "https://x.com/bcherny/status/2136513920458514691",
+      "title": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
+      "summary": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
+      "content": "It\u2019s never been easier to build things. All the small stuff that you always wished existed! \u2744\ufe0f",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-25T17:26:27Z",
+      "fetched_at": "2026-12-26T15:19:48.039662Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "c947bac7dd26b58d",
+      "url": "https://x.com/dani_avila7/status/2136507569778909517",
+      "title": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it ju...",
+      "summary": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it just rolled out\n\nAre you seeing this on your end too? \ud83d\udc40 https://t.co/eJvghb8ttM",
+      "content": "Wait\u2026 Claude Duet has Claude Projects now?!\n\nI\u2019m not sure if I accidentally enabled this or if it just rolled out\n\nAre you seeing this on your end too? \ud83d\udc40 https://t.co/eJvghb8ttM",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T17:01:13Z",
+      "fetched_at": "2026-12-26T15:19:50.723282Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a61010fad3fa5897",
+      "url": "https://x.com/simonw/status/2136490269990396083",
+      "title": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Ch...",
+      "summary": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals https://t.co/MKNOQUeTvx https://t.co/ObEl6DchKY",
+      "content": "Merry Christmas! I had Claude make this 3D animated scene of a pelican brass band playing classic Christmas carols to an audience of lollipopping harbor seals https://t.co/MKNOQUeTvx https://t.co/ObEl6DchKY",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-25T15:52:29Z",
+      "fetched_at": "2026-12-26T15:19:49.324047Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b7139eea3239387c",
+      "url": "https://x.com/dani_avila7/status/2136484621479018881",
+      "title": "Start Christmas morning by setting up Rex + Tailscale + Claude Code\n\nThen grab your phone, go back t...",
+      "summary": "Start Christmas morning by setting up Rex + Tailscale + Claude Code\n\nThen grab your phone, go back to bed and be happy",
+      "content": "Start Christmas morning by setting up Rex + Tailscale + Claude Code\n\nThen grab your phone, go back to bed and be happy",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T15:30:02Z",
+      "fetched_at": "2026-12-26T15:19:50.723478Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "cefdd5a3e50eaa9d",
+      "url": "https://x.com/simonw/status/2136402992245182583",
+      "title": "Hah, First time I've been in a post-credit scene",
+      "summary": "Hah, First time I've been in a post-credit scene",
+      "content": "Hah, First time I've been in a post-credit scene",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-25T10:05:40Z",
+      "fetched_at": "2026-12-26T15:19:49.324148Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6d34602766d9e150",
+      "url": "https://x.com/steipete/status/2136339696267747703",
+      "title": "RT @WUFang40615703: A serious warning for anyone using Claude Opus for scientific data preparation:\n...",
+      "summary": "RT @WUFang40615703: A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning\u2026",
+      "content": "RT @WUFang40615703: A serious warning for anyone using Claude Opus for scientific data preparation:\n\nDuring Proteo-R2 (a protein reasoning\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T05:54:09Z",
+      "fetched_at": "2026-12-26T15:20:00.782754Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "741075026d6afb92",
+      "url": "https://x.com/dani_avila7/status/2136314111222837402",
+      "title": "Remember when we used to write skills by hand?\n\nA question for the end of 2027\u2026\n\nRemember when we us...",
+      "summary": "Remember when we used to write skills by hand?\n\nA question for the end of 2027\u2026\n\nRemember when we used to use skills? https://t.co/PsY6pBNuWH",
+      "content": "Remember when we used to write skills by hand?\n\nA question for the end of 2027\u2026\n\nRemember when we used to use skills? https://t.co/PsY6pBNuWH",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T04:12:29Z",
+      "fetched_at": "2026-12-26T15:19:50.723510Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "b8458e1d8a342da7",
+      "url": "https://x.com/dani_avila7/status/2136311077344305564",
+      "title": "Really enjoying the debate in the replies to this post. I\u2019d love to read more of your takes",
+      "summary": "Really enjoying the debate in the replies to this post. I\u2019d love to read more of your takes",
+      "content": "Really enjoying the debate in the replies to this post. I\u2019d love to read more of your takes",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T04:00:26Z",
+      "fetched_at": "2026-12-26T15:19:50.723538Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "49a1a5ad5b48ed02",
+      "url": "https://x.com/steipete/status/2136273349101928946",
+      "title": "RT @cirnosad: Congratulations to Claude Opus 5.6 for winning the SabotageBench v5.6!\n\nThey're callin...",
+      "summary": "RT @cirnosad: Congratulations to Claude Opus 5.6 for winning the SabotageBench v5.6!\n\nThey're calling it the Stuxnet of AI. https://t.co/UC\u2026",
+      "content": "RT @cirnosad: Congratulations to Claude Opus 5.6 for winning the SabotageBench v5.6!\n\nThey're calling it the Stuxnet of AI. https://t.co/UC\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T01:30:31Z",
+      "fetched_at": "2026-12-26T15:20:00.782793Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "3cfafab0e2141389",
+      "url": "https://x.com/steipete/status/2136271455218540700",
+      "title": "RT @gitghxst: Sorry, honey, we can't go out today. I'm building an app no one will ever use.",
+      "summary": "RT @gitghxst: Sorry, honey, we can't go out today. I'm building an app no one will ever use.",
+      "content": "RT @gitghxst: Sorry, honey, we can't go out today. I'm building an app no one will ever use.",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T01:22:59Z",
+      "fetched_at": "2026-12-26T15:20:00.782826Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "4495673cc03655e8",
+      "url": "https://x.com/steipete/status/2136258325675475029",
+      "title": "RT @synopsi: As promised, here is the repo with full documentation and working implementation of the...",
+      "summary": "RT @synopsi: As promised, here is the repo with full documentation and working implementation of the whole iMessage protocol back to back.\u2026",
+      "content": "RT @synopsi: As promised, here is the repo with full documentation and working implementation of the whole iMessage protocol back to back.\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T00:30:49Z",
+      "fetched_at": "2026-12-26T15:20:00.782858Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a63e026889c79c41",
+      "url": "https://x.com/steipete/status/2136256667717427215",
+      "title": "RT @lukOlejnik: Backdoor found in Debian Linux\ud83c\udf81. Was there for a year in anacron (runs scheduled job...",
+      "summary": "RT @lukOlejnik: Backdoor found in Debian Linux\ud83c\udf81. Was there for a year in anacron (runs scheduled jobs as root). Nobody knows who\u2019s behind a\u2026",
+      "content": "RT @lukOlejnik: Backdoor found in Debian Linux\ud83c\udf81. Was there for a year in anacron (runs scheduled jobs as root). Nobody knows who\u2019s behind a\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-25T00:24:13Z",
+      "fetched_at": "2026-12-26T15:20:00.782895Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a593bb19a2f41f30",
+      "url": "https://x.com/dani_avila7/status/2136255428787163489",
+      "title": "Don\u2019t forget to use your Claude reset before Christmas\u2026\n\nJust click here https://t.co/p41gm8paoE htt...",
+      "summary": "Don\u2019t forget to use your Claude reset before Christmas\u2026\n\nJust click here https://t.co/p41gm8paoE https://t.co/u6lkYT3pzt",
+      "content": "Don\u2019t forget to use your Claude reset before Christmas\u2026\n\nJust click here https://t.co/p41gm8paoE https://t.co/u6lkYT3pzt",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-25T00:19:18Z",
+      "fetched_at": "2026-12-26T15:19:50.723565Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "767903108c22334a",
+      "url": "https://x.com/simonw/status/2136238267758673933",
+      "title": "Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) ne...",
+      "summary": "Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite https://t.co/Zuw1NazrAe",
+      "content": "Alex Garcia introduces his new service for sharing SQLite databases via the AT Protocol (Bluesky) network, including integration with Datasette Lite https://t.co/Zuw1NazrAe",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-24T23:11:07Z",
+      "fetched_at": "2026-12-26T15:19:49.324204Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "9fc1506f63bcece6",
+      "url": "https://x.com/steipete/status/2136202544720568553",
+      "title": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "summary": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "content": "RT @AndBergmeister: This is how you pace the frontier, @DarioAmodei https://t.co/9VMz65IEvV",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T20:49:10Z",
+      "fetched_at": "2026-12-26T15:20:00.782927Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "f508229b32eaec45",
+      "url": "https://x.com/trq212/status/2136201139758444925",
+      "title": "just like me fr",
+      "summary": "just like me fr",
+      "content": "just like me fr",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-24T20:43:35Z",
+      "fetched_at": "2026-12-26T15:19:45.399353Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ccc0e7d2cfdfa36a",
+      "url": "https://x.com/steipete/status/2136201081411522931",
+      "title": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "summary": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "content": "RT @dbreunig: C\u2019mon https://t.co/CMhwU6JmO7",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T20:43:21Z",
+      "fetched_at": "2026-12-26T15:20:00.782960Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ef06826ec222c56e",
+      "url": "https://x.com/dani_avila7/status/2136171300779373045",
+      "title": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nReme...",
+      "summary": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
+      "content": "My prediction is that AI will replace Blender by 2029 and both Unity and Unreal Engine by 2030\n\nRemember this post",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T18:45:00Z",
+      "fetched_at": "2026-12-26T15:19:50.723591Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2e9427e3fe77870f",
+      "url": "https://x.com/sama/status/2136163636779642958",
+      "title": "Whoa",
+      "summary": "Whoa",
+      "content": "Whoa",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-24T18:14:33Z",
+      "fetched_at": "2026-12-26T15:19:53.594191Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "26abccf5818544f5",
+      "url": "https://x.com/dani_avila7/status/2136152989324959862",
+      "title": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "summary": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "content": "Activating blizzard mode in Claude\u2026 squirrel included https://t.co/1I8Yc8ITDW",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T17:32:15Z",
+      "fetched_at": "2026-12-26T15:19:50.723615Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "92cbe289692910cc",
+      "url": "https://x.com/simonw/status/2136130717159416226",
+      "title": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on ...",
+      "summary": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on it.\n\nSimon Willison says that got him a\u2026",
+      "content": "RT @realpython: Write the README yourself. Then tell Claude Code to implement the software based on it.\n\nSimon Willison says that got him a\u2026",
+      "source_name": "@simonw",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "tooling",
+        "open-source"
+      ],
+      "author": "simonw",
+      "published_at": "2026-12-24T16:03:45Z",
+      "fetched_at": "2026-12-26T15:19:49.324247Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "6fbbcd00cddb97d4",
+      "url": "https://x.com/steipete/status/2136117038989111452",
+      "title": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened i...",
+      "summary": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened it as \"working as designed\". I didn't no\u2026",
+      "content": "RT @IsaacKing314: Updates:\n\n1. The report I made on HackerOne was closed 24 minutes after I opened it as \"working as designed\". I didn't no\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T15:09:23Z",
+      "fetched_at": "2026-12-26T15:20:00.782991Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "62427df41c24a4b9",
+      "url": "https://x.com/steipete/status/2135991298658320879",
+      "title": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. ...",
+      "summary": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. I think the form of regulation that we\u2026",
+      "content": "RT @NaveenGRao: I've generally been in favor little-to-no regulation for AI until we figure it out. I think the form of regulation that we\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:49:45Z",
+      "fetched_at": "2026-12-26T15:20:00.783022Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "488286a0683411c2",
+      "url": "https://x.com/steipete/status/2135990556505653729",
+      "title": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive fe...",
+      "summary": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive feeling that most of what you spend your\u2026",
+      "content": "RT @nicbstme: I think I suffer from what I\u2019d call AGI nihilism.\n\nIt\u2019s this increasingly pervasive feeling that most of what you spend your\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:46:48Z",
+      "fetched_at": "2026-12-26T15:20:00.783053Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "367221ac016702e8",
+      "url": "https://x.com/steipete/status/2135981490005815641",
+      "title": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ES...",
+      "summary": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ESI",
+      "content": "RT @code_kartik: me and my main agent watching the sub agents do all the work https://t.co/eueCqd4ESI",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:10:46Z",
+      "fetched_at": "2026-12-26T15:20:00.783084Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "bedcc5a00eb7ee26",
+      "url": "https://x.com/steipete/status/2135978846604468297",
+      "title": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "summary": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "content": "RT @zephaniahbroe: i would actually like to issue a correction https://t.co/6zBKO2aUde",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:00:16Z",
+      "fetched_at": "2026-12-26T15:20:00.783115Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "ce2c5e9879846570",
+      "url": "https://x.com/steipete/status/2135978803906367982",
+      "title": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced ...",
+      "summary": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. the positions of the errors\u2026",
+      "content": "RT @morqon: \u201can agent sent a wedding vow using an error-correcting code and deliberately introduced 11 errors. the positions of the errors\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T06:00:06Z",
+      "fetched_at": "2026-12-26T15:20:00.783146Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e691f852ebe96927",
+      "url": "https://x.com/steipete/status/2135978440868409450",
+      "title": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal mo...",
+      "summary": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal model *every 4 weeks*(!)\n\nElectra interna\u2026",
+      "content": "RT @deredleritt3r: Confirmed: OpenAI is now able to deploy a significantly more powerful internal model *every 4 weeks*(!)\n\nElectra interna\u2026",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T05:58:39Z",
+      "fetched_at": "2026-12-26T15:20:00.783177Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e5d9253dcb0927a8",
+      "url": "https://x.com/dani_avila7/status/2135968558244868500",
+      "title": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear ...",
+      "summary": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear from someone with a completely different background who knows so much about startups and software\n\nI don\u2019t think SaaS is going away either. I could probably build my own CRM over",
+      "content": "I love reading Ashton Kutcher\u2019s posts. With so many devs on my feed, it\u2019s always refreshing to hear from someone with a completely different background who knows so much about startups and software\n\nI don\u2019t think SaaS is going away either. I could probably build my own CRM over",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T05:19:23Z",
+      "fetched_at": "2026-12-26T15:19:50.723641Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "056f46ce1b5a3b7c",
+      "url": "https://x.com/steipete/status/2135919578891128952",
+      "title": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYq...",
+      "summary": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYqZizXEB",
+      "content": "RT @mattiasgeniar: We're probably looking at the end of running \"stable versions\"\n\nhttps://t.co/StYqZizXEB",
+      "source_name": "@steipete",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openclaw"
+      ],
+      "author": "steipete",
+      "published_at": "2026-12-24T02:04:45Z",
+      "fetched_at": "2026-12-26T15:20:00.783208Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "a5918c722de71d5b",
+      "url": "https://x.com/sama/status/2135919259754942579",
+      "title": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts...",
+      "summary": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generati\u2026",
+      "content": "RT @thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generati\u2026",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-24T02:03:29Z",
+      "fetched_at": "2026-12-26T15:19:53.594279Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2a3d698dff64d5c6",
+      "url": "https://x.com/dani_avila7/status/2135913058480296173",
+      "title": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to ...",
+      "summary": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to have completed tasks they hadn't actually finished\n\nThe experiment is pretty simple, give an agent a coding task and inject failures into its tools (errors, empty responses, https://t.co/1pILB1ooHb",
+      "content": "I tested 5 coding agents by intentionally breaking their tools\n\nEvery single one of them claimed to have completed tasks they hadn't actually finished\n\nThe experiment is pretty simple, give an agent a coding task and inject failures into its tools (errors, empty responses, https://t.co/1pILB1ooHb",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-24T01:38:51Z",
+      "fetched_at": "2026-12-26T15:19:50.723668Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "2a1924a22c6c25b3",
+      "url": "https://x.com/trq212/status/2135902019483480122",
+      "title": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recordin...",
+      "summary": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)",
+      "content": "really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2026-12-24T00:54:59Z",
+      "fetched_at": "2026-12-26T15:19:45.399542Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "39427b6d68391a2e",
+      "url": "https://x.com/AnthropicAI/status/2135847190467641383",
+      "title": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which ...",
+      "summary": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+      "content": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+      "source_name": "@anthropicai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "anthropic",
+        "company"
+      ],
+      "author": "anthropicai",
+      "published_at": "2026-12-23T21:17:06Z",
+      "fetched_at": "2026-12-26T15:19:58.892955Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "eb6937614ac32700",
+      "url": "https://x.com/dani_avila7/status/2135845892569608289",
+      "title": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026...",
+      "summary": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026 the timing was perfect \ud83d\udc4c\nOver 1 million views in two days\n\nLink: https://t.co/siF98TchHw https://t.co/oNj42N7FsJ",
+      "content": "To everyone saying Lex\u2019s interview with Boris and Katelyn was bad timing\n\nLet me tell you something\u2026 the timing was perfect \ud83d\udc4c\nOver 1 million views in two days\n\nLink: https://t.co/siF98TchHw https://t.co/oNj42N7FsJ",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T21:11:57Z",
+      "fetched_at": "2026-12-26T15:19:50.723694Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "24c5a5b894e13d81",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this...",
+      "summary": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI\u2019s commitment to safety does not depend on whether or how governments regulate",
+      "content": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI\u2019s commitment to safety does not depend on whether or how governments regulate",
+      "source_name": "@sama",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "author": "sama",
+      "published_at": "2026-12-23T20:56:00Z",
+      "fetched_at": "2026-12-26T15:19:53.594323Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "e1fb657c4f55c6d5",
+      "url": "https://x.com/dani_avila7/status/2135841108848423101",
+      "title": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone throu...",
+      "summary": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone through a few courses and everything is really well structured and explained\n\nI'd recommend it to anyone curious about Grok and what you can do with it \ud83d\udc47\nhttps://t.co/fRdBSEL6QL https://t.co/9dEnmeCjo4",
+      "content": "I just discovered Grok University and honestly... the content is excellent!\n\nI've already gone through a few courses and everything is really well structured and explained\n\nI'd recommend it to anyone curious about Grok and what you can do with it \ud83d\udc47\nhttps://t.co/fRdBSEL6QL https://t.co/9dEnmeCjo4",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T20:52:57Z",
+      "fetched_at": "2026-12-26T15:19:50.723720Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "17cb8a3ce827b14b",
+      "url": "https://x.com/bcherny/status/2135835756379918367",
+      "title": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, ...",
+      "summary": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another\u2026",
+      "content": "RT @ClaudeDevs: Claude Code Projects can now message each other.\n\nEach project has its own context, so when you need something from another\u2026",
+      "source_name": "@bcherny",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "bcherny",
+      "published_at": "2026-12-23T20:31:40Z",
+      "fetched_at": "2026-12-26T15:19:48.039789Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "76c08f3e39455360",
+      "url": "https://x.com/dani_avila7/status/2135833896126407061",
+      "title": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other proje...",
+      "summary": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other projects\u2026 and it would always give me a Markdown file to copy and paste into the other project\u2019s main agent\n\nThey can finally talk to each other!",
+      "content": "This is awesome!\n\nI\u2019ve lost count of how many times I\u2019ve asked Claude if it could see my other projects\u2026 and it would always give me a Markdown file to copy and paste into the other project\u2019s main agent\n\nThey can finally talk to each other!",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2026-12-23T20:24:17Z",
+      "fetched_at": "2026-12-26T15:19:50.723746Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "0397111c75ff211b",
+      "url": "https://x.com/claudeai/status/2135828725987987575",
+      "title": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to...",
+      "summary": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to match\n\u2022 Add them to your Lock Screen, Control Center, or the Action button on iPhone\n\u2022 Change their settings, like city or \u00b0F/\u00b0C\n\nUpdate the Claude app to try them.",
+      "content": "New in Claude widgets on iPhone and Android:\n\n\u2022 Ask Claude Opus 5.6 for a style, and get a widget to match\n\u2022 Add them to your Lock Screen, Control Center, or the Action button on iPhone\n\u2022 Change their settings, like city or \u00b0F/\u00b0C\n\nUpdate the Claude app to try them.",
+      "source_name": "@claudeai",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "company"
+      ],
+      "author": "claudeai",
+      "published_at": "2026-12-23T20:03:44Z",
+      "fetched_at": "2026-12-26T15:19:52.026863Z",
       "score": null,
       "score_reason": "",
       "tier": "",
