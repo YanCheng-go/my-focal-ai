@@ -129,6 +129,7 @@
                 if (container) container.classList.add('hidden');
                 return null;
             }
+            document.querySelectorAll('.admin-link').forEach(function(el) { el.classList.remove('hidden'); });
 
             var sb = window._sb || supabase.createClient(config.supabase_url, config.supabase_anon_key);
             window._sb = sb;

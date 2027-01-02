@@ -134,8 +134,9 @@ run_once() {
 
     log "==> Committing and pushing updated data..."
     git add static/data.json static/config.json
-    git commit --no-verify -m "Update data.json from local fetch [skip ci]"
-    git push
+    # Loop mode calls run_once in a || list, which disables set -e inside it.
+    git commit --no-verify -m "Update data.json from local fetch [skip ci]" && git push ||
+        { log "WARN: commit or push failed, site not updated"; return 1; }
 
     log "==> Done. Vercel will pick up the new data shortly."
 }
