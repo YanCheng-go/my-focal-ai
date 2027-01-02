@@ -36,9 +36,10 @@
     var closeIcon = '<svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>';
 
     // Nav links: Feeds, Admin, Leaderboard, Trends, CCC, Events, About
+    // Admin starts hidden; auth-nav.js reveals it when Supabase is configured.
     var links =
         '<a href="index.html" class="inline-flex items-center gap-1 py-1 ' + cls('dashboard') + '">Feeds ' + badgeSpan('badge-dashboard') + '</a>' +
-        '<a href="admin.html" class="py-1 ' + cls('admin') + '">Admin</a>' +
+        '<a href="admin.html" class="admin-link hidden py-1 ' + cls('admin') + '">Admin</a>' +
         '<a href="leaderboard.html" class="py-1 ' + cls('leaderboard') + '">Leaderboard</a>' +
         '<a href="trends.html" class="py-1 ' + cls('trends') + '">Trends</a>' +
         '<a href="ccc.html" class="inline-flex items-center gap-1 py-1 ' + cls('ccc') + '">CCC ' + badgeSpan('badge-ccc') + '</a>' +
@@ -49,7 +50,7 @@
     var mobileLink = 'py-2 px-2 rounded-md hover:bg-gray-50 dark:hover:bg-neutral-800';
     var mobileLinks =
         '<a href="index.html" class="inline-flex items-center gap-1 ' + mobileLink + ' ' + cls('dashboard') + '">Feeds ' + badgeSpan('badge-dashboard-m') + '</a>' +
-        '<a href="admin.html" class="' + mobileLink + ' ' + cls('admin') + '">Admin</a>' +
+        '<a href="admin.html" class="admin-link hidden ' + mobileLink + ' ' + cls('admin') + '">Admin</a>' +
         '<a href="leaderboard.html" class="' + mobileLink + ' ' + cls('leaderboard') + '">Leaderboard</a>' +
         '<a href="trends.html" class="' + mobileLink + ' ' + cls('trends') + '">Trends</a>' +
         '<a href="ccc.html" class="inline-flex items-center gap-1 ' + mobileLink + ' ' + cls('ccc') + '">CCC ' + badgeSpan('badge-ccc-m') + '</a>' +
