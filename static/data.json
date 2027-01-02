@@ -1,7 +1,7 @@
 {
-  "exported_at": "2027-01-01T23:51:52.790202+00:00",
+  "exported_at": "2027-01-02T01:52:16.285654+00:00",
   "period_hours": 168,
-  "total": 2360,
+  "total": 2361,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -50416,6 +50416,27 @@
       "author": "steipete",
       "published_at": "2027-01-01T21:52:03Z",
       "fetched_at": "2027-01-01T23:51:48.661401Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "db9dae926d93916d",
+      "url": "https://x.com/trq212/status/2139156505916268610",
+      "title": "happy new year! \n\nintelligence will be abundant, aligned and accessible to everyone",
+      "summary": "happy new year! \n\nintelligence will be abundant, aligned and accessible to everyone",
+      "content": "happy new year! \n\nintelligence will be abundant, aligned and accessible to everyone",
+      "source_name": "@trq212",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering",
+        "claude code"
+      ],
+      "author": "trq212",
+      "published_at": "2027-01-02T00:27:09Z",
+      "fetched_at": "2027-01-02T01:51:59.371630Z",
       "score": null,
       "score_reason": "",
       "tier": "",
