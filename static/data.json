@@ -1,7 +1,7 @@
 {
-  "exported_at": "2027-01-02T15:20:56.444834+00:00",
+  "exported_at": "2027-01-02T15:46:55.589684+00:00",
   "period_hours": 168,
-  "total": 2321,
+  "total": 2319,
   "all_tags": [
     "agent-skills",
     "ai",
@@ -11631,66 +11631,6 @@
       "author": "The Pragmatic Engineer",
       "published_at": "2026-12-26T18:00:17Z",
       "fetched_at": "2026-12-26T18:52:51.279006Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "7accecc367735671",
-      "url": "https://www.youtube.com/shorts/o_ycl56Juzs",
-      "title": "Stop Telling Claude \u201cYou\u2019re an Expert\u201d",
-      "summary": "",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-26T15:14:36Z",
-      "fetched_at": "2026-12-26T18:52:50.468886Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "bcbf5475e9831f22",
-      "url": "https://www.youtube.com/watch?v=WAgDpy3XecM",
-      "title": "Claude Engineering Lead Explains: How the Top 1% Use Claude",
-      "summary": "FREE AI OS Template: https://app.aiautomationsociety.ai/optin/ai-os/?utm_source=youtube&amp;utm_medium=organic&amp;utm_content=felix-rieseberg-podcast&amp;sl=yt_felix-rieseberg-podcast\nHow I built an AI agency from 0 to over $1 million per year: https://www.skool.com/ai-automation-society-plus/about?el=felix-rieseberg-podcast&amp;hcategory=youtube-videos&amp;utm_campaign=plus-group\nMy FREE resources: https://www.skool.com/ai-automation-society/about?el=felix-rieseberg-podcast&amp;hcategory=youtube-videos&amp;utm_campaign=free-group\n\nFelix's article: https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/\n\nMy Tools\ud83d\udcbb\nFREE MONTH voice to text: https://get.glaido.com/nate\nCode NATEHERK for 10% off VPS (annual plan): https://www.hostinger.com/vps/claude-code-hosting\n\nI sat down with Felix Rieseberg, an engineering lead for Claude at Anthropic, to talk about how to be more ambitious with AI. He explains why he gives Claude unreasonable goals, why it shouldn't grade its own work, and why telling it \"you're an expert programmer\" can make the output worse.\n\nSponsorship Inquiries:\n\ud83d\udce7 nate@smoothmedia.co\n\nConnect with me:\nhttps://www.linkedin.com/in/nateherkelman/\nhttps://x.com/nateherk\nhttps://www.instagram.com/nateherk/\n\nTIMESTAMPS\n0:00 Be More Ambitious With AI\n0:58 Meet Felix Rieseberg\n2:12 The Ambition Gap\n5:06 Four Kinds of Ambition\n7:20 The Goal Beyond the Goal\n14:19 Pick Unreasonable Goals\n19:00 Don't Let the Model Grade Itself\n25:07 Replace Nouns With Verbs\n33:36 Where the Real Gap Is",
-      "content": "",
-      "source_name": "Nate Herk | AI Automation",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "automation"
-      ],
-      "author": "Nate Herk | AI Automation",
-      "published_at": "2026-12-26T15:04:24Z",
-      "fetched_at": "2026-12-26T18:52:50.468908Z",
-      "score": null,
-      "score_reason": "",
-      "tier": "",
-      "is_duplicate_of": null
-    },
-    {
-      "id": "77600105e9b89201",
-      "url": "https://www.youtube.com/shorts/CFDid-L4ZOE",
-      "title": "Eight Claude Code Sessions, One Conversation",
-      "summary": "Lydia Hallie (@theavocoder) shows how one Claude Code session can split up the work, launch the others and check their results. From @anthropic-ai.\n\nFull talk from AI Engineer Code Summit\nhttps://youtu.be/vlfCjWuv4es",
-      "content": "",
-      "source_name": "AI Engineer",
-      "source_type": "youtube",
-      "tags": [
-        "ai",
-        "engineering"
-      ],
-      "author": "AI Engineer",
-      "published_at": "2026-12-26T15:00:23Z",
-      "fetched_at": "2026-12-26T18:52:51.077859Z",
       "score": null,
       "score_reason": "",
       "tier": "",
@@ -50560,6 +50500,26 @@
       "author": "dani_avila7",
       "published_at": "2027-01-02T02:00:40Z",
       "fetched_at": "2027-01-02T11:27:50.775783Z",
+      "score": null,
+      "score_reason": "",
+      "tier": "",
+      "is_duplicate_of": null
+    },
+    {
+      "id": "1a9b3df53848d552",
+      "url": "https://x.com/dani_avila7/status/2139380059882356903",
+      "title": "I always have a Master Project where I keep all the shared context, general info, and my main repos\n...",
+      "summary": "I always have a Master Project where I keep all the shared context, general info, and my main repos\n\nThen I have a second layer of projects, each focused on a specific area of work and handling well defined tasks\n\nI think I should write an article about this \ud83e\udd14 https://t.co/BjFVn7rhJ0",
+      "content": "I always have a Master Project where I keep all the shared context, general info, and my main repos\n\nThen I have a second layer of projects, each focused on a specific area of work and handling well defined tasks\n\nI think I should write an article about this \ud83e\udd14 https://t.co/BjFVn7rhJ0",
+      "source_name": "@dani_avila7",
+      "source_type": "twitter",
+      "tags": [
+        "ai",
+        "engineering"
+      ],
+      "author": "dani_avila7",
+      "published_at": "2027-01-02T15:15:28Z",
+      "fetched_at": "2027-01-02T15:46:45.241635Z",
       "score": null,
       "score_reason": "",
       "tier": "",
